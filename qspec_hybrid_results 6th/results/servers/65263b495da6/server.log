@@ -1,0 +1,660 @@
+(APIServer pid=34293) INFO 11-09 16:35:28 [api_utils.py:347] 
+(APIServer pid=34293) INFO 11-09 16:35:28 [api_utils.py:347]        █     █     █▄   ▄█
+(APIServer pid=34293) INFO 11-09 16:35:28 [api_utils.py:347]  ▄▄ ▄█ █     █     █ ▀▄▀ █  version 0.31.0
+(APIServer pid=34293) INFO 11-09 16:35:28 [api_utils.py:347]   █▄█▀ █     █     █     █  model   /marimo/qspec_hybrid_project_57eb3429/models/P1
+(APIServer pid=34293) INFO 11-09 16:35:28 [api_utils.py:347]    ▀▀  ▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀
+(APIServer pid=34293) INFO 11-09 16:35:28 [api_utils.py:347] 
+(APIServer pid=34293) INFO 11-09 16:35:28 [api_utils.py:286] non-default args: {'model_tag': '/marimo/qspec_hybrid_project_57eb3429/models/P1', 'enable_per_request_metrics': True, 'host': '127.0.0.1', 'port': 63290, 'model': '/marimo/qspec_hybrid_project_57eb3429/models/P1', 'dtype': 'bfloat16', 'seed': 20261018, 'max_model_len': 16384, 'served_model_name': ['qspec'], 'worker_extension_cls': 'qspec_hybrid.audit.PrecisionAudit', 'gpu_memory_utilization': 0.85, 'kv_cache_memory_bytes': 2147483648, 'enable_prefix_caching': False, 'limit_mm_per_prompt': {'image': 1, 'video': 0}, 'mm_processor_kwargs': {'max_pixels': 1003520, 'min_pixels': 65536}, 'mm_processor_cache_gb': 0.0, 'max_num_seqs': 1, 'async_scheduling': False}
+(APIServer pid=34293) INFO 11-09 16:35:28 [model.py:699] Resolved architecture: Qwen3_5ForConditionalGeneration
+(APIServer pid=34293) INFO 11-09 16:35:28 [model.py:2109] Using max model len 16384
+(APIServer pid=34293) INFO 11-09 16:35:30 [scheduler.py:308] Chunked prefill is enabled with max_num_batched_tokens=8192.
+(APIServer pid=34293) INFO 11-09 16:35:30 [kernel.py:408] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(APIServer pid=34293) INFO 11-09 16:35:30 [compilation.py:331] Enabled custom fusions: act_quant
+(EngineCore pid=34437) INFO 11-09 16:35:49 [core.py:129] Initializing a V1 LLM engine (v0.31.0) with config: model='/marimo/qspec_hybrid_project_57eb3429/models/P1', speculative_config=None, tokenizer='/marimo/qspec_hybrid_project_57eb3429/models/P1', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=16384, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=modelopt_fp4, quantization_config=None, enforce_eager=False, aux_output_config=AuxOutputConfig(enable_return_routed_experts=False, max_bytes=None), kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, per_request_spec_decode_metrics='none', kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=20261018, served_model_name=qspec, enable_prefix_caching=False, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'ir_enable_torch_wrap': True, 'splitting_ops': ['vllm::unified_attention_with_output', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::qwen4_exp_ple_short_conv', 'vllm::qwen4_exp_qsa_with_output', 'vllm::linear_attention', 'vllm::qwen_gdn_attention_core', 'vllm::qwen_gdn_attention_core_fused_norm_packed', 'vllm::gdn_attention_core_xpu', 'vllm::olmo_hybrid_gdn_full_forward', 'vllm::sparse_attn_indexer', 'vllm::rocm_aiter_sparse_attn_indexer', 'vllm::deepseek_v4_attention', 'vllm::hpc_rope_norm_forward', 'vllm::unified_kv_cache_update', 'vllm::unified_mla_kv_cache_update'], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'compile_sizes': [], 'compile_ranges_endpoints': [8192], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': True, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 2, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native']), enable_flashinfer_autotune=True, enable_cutedsl_warmup=True, enable_jit_warmup=True, moe_backend='auto', sparse_indexer_topk_backend='auto', linear_backend='auto', linear_backend_per_quant=None)
+(EngineCore pid=34437) INFO 11-09 16:35:49 [worker_base.py:310] Injected <class 'qspec_hybrid.audit.PrecisionAudit'> into <class 'vllm.v1.worker.gpu_worker.Worker'> for extended collective_rpc calls ['qspec_audit', 'qspec_memory', 'qspec_profile_begin', 'qspec_profile_end', 'qspec_reset_memory']
+(EngineCore pid=34437) INFO 11-09 16:35:49 [parallel_state.py:1825] world_size=1 rank=0 local_rank=0 distributed_init_method=file:///tmp/vllm_dist_5a900bd98e1c4a2b9aa4912ddedb8914 backend=nccl
+(EngineCore pid=34437) INFO 11-09 16:35:49 [parallel_state.py:2269] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, ETP rank 0, EP rank N/A, EPLB rank N/A
+(EngineCore pid=34437) INFO 11-09 16:35:49 [gpu_worker.py:479] Using V2 Model Runner
+(EngineCore pid=34437) INFO 11-09 16:35:51 [model_runner.py:375] Loading model from scratch...
+(APIServer pid=34293) INFO 11-09 16:35:52 [base.py:255] Multi-modal warmup completed in 13.796s
+(EngineCore pid=34437) INFO 11-09 16:35:52 [cuda.py:585] Using backend AttentionBackendEnum.FLASH_ATTN for vit attention
+(EngineCore pid=34437) INFO 11-09 16:35:52 [mm_encoder_attention.py:372] Using AttentionBackendEnum.FLASH_ATTN for MMEncoderAttention.
+(EngineCore pid=34437) INFO 11-09 16:35:52 [qwen_gdn_linear_attn.py:177] Using FlashInfer GDN prefill kernel (requested=auto, head_k_dim=128).
+(EngineCore pid=34437) INFO 11-09 16:35:52 [qwen_gdn_linear_attn.py:533] GDN decode kernel: cuda
+(EngineCore pid=34437) INFO 11-09 16:35:52 [__init__.py:1186] Using FlashInferCutlassNvFp4LinearKernel for NVFP4 GEMM
+(EngineCore pid=34437) INFO 11-09 16:35:53 [cuda.py:526] Using FLASH_ATTN attention backend out of potential backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION'].
+(EngineCore pid=34437) INFO 11-09 16:35:53 [flash_attn.py:1167] Using FlashAttention version 2
+(EngineCore pid=34437) INFO 11-09 16:35:54 [weight_utils.py:1063] Filesystem type for checkpoints: OVERLAY. Checkpoint size: 11.51 GiB. Available RAM: 153.97 GiB.
+(EngineCore pid=34437) INFO 11-09 16:35:54 [weight_utils.py:1086] Auto-prefetch is disabled because the filesystem (OVERLAY) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.
+Loading safetensors checkpoint shards:   0% Completed | 0/6 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:  17% Completed | 1/6 [00:00<00:01,  2.66it/s]
+Loading safetensors checkpoint shards:  33% Completed | 2/6 [00:00<00:01,  2.54it/s]
+Loading safetensors checkpoint shards:  50% Completed | 3/6 [00:01<00:01,  2.56it/s]
+Loading safetensors checkpoint shards:  67% Completed | 4/6 [00:01<00:00,  2.55it/s]
+Loading safetensors checkpoint shards:  83% Completed | 5/6 [00:01<00:00,  2.51it/s]
+Loading safetensors checkpoint shards: 100% Completed | 6/6 [00:02<00:00,  2.79it/s]
+Loading safetensors checkpoint shards: 100% Completed | 6/6 [00:02<00:00,  2.66it/s]
+
+(EngineCore pid=34437) INFO 11-09 16:35:56 [default_loader.py:484] Loading weights took 2.28 seconds
+(EngineCore pid=34437) INFO 11-09 16:35:57 [model_runner.py:407] Model loading took 11.2 GiB memory and 5.942643 seconds
+(EngineCore pid=34437) INFO 11-09 16:35:57 [topk_topp_sampler.py:124] Using FlashInfer for top-p & top-k sampling.
+(EngineCore pid=34437) WARNING 11-09 16:35:57 [torch_utils.py:274] OMP_NUM_THREADS=20 is set; leaving Torch threads at 20 for serving. Multi-threaded torch CPU ops during serving can degrade performance through spin-wait contention and cgroup CPU-quota throttling.
+(EngineCore pid=34437) INFO 11-09 16:35:57 [interface.py:989] Setting attention block size to 528 tokens to ensure that attention page size is >= mamba page size.
+(EngineCore pid=34437) INFO 11-09 16:35:57 [interface.py:1013] Padding mamba page size by 0.76% to ensure that mamba page size and attention page size are exactly equal.
+(EngineCore pid=34437) INFO 11-09 16:35:57 [utils.py:343] Using LBNHC KV cache layout.
+(EngineCore pid=34437) INFO 11-09 16:36:02 [encoder_runner.py:131] Encoder cache will be initialized with a budget of 8192 tokens, and profiled with 1 image items of the maximum feature size.
+(EngineCore pid=34437) INFO 11-09 16:36:03 [caching.py:342] reconstructed serializable fn from standalone compile artifacts. num_artifacts=13 num_submods=33
+(EngineCore pid=34437) INFO 11-09 16:36:03 [decorators.py:312] Directly load AOT compilation from path /marimo/qspec_hybrid_project_57eb3429/.cache/vllm/206f24f792736c13c4e41284/torch_compile_cache/torch_aot_compile/3ad5f8070545fc7a6657c505597923e581aff021232cf4533a80c92e9c4527c3/rank_0_0/model
+(EngineCore pid=34437) INFO 11-09 16:36:03 [monitor.py:53] torch.compile took 0.43 s in total
+(EngineCore pid=34437) INFO 11-09 16:36:17 [monitor.py:81] Initial profiling/warmup run took 14.14 s
+(EngineCore pid=34437) INFO 11-09 16:36:18 [gpu_worker.py:603] Initial free memory 94.43 GiB, reserved 2.0 GiB memory for KV Cache as specified by kv_cache_memory_bytes config and skipped memory profiling. This does not respect the gpu_memory_utilization config. Only use kv_cache_memory_bytes config when you want manual control of KV cache memory size. If OOM'ed, check the difference of initial free memory between the current run and the previous run where kv_cache_memory_bytes is suggested and update it correspondingly.
+(EngineCore pid=34437) INFO 11-09 16:36:18 [kv_cache_utils.py:2464] GPU KV cache size: 58,046 tokens, Maximum concurrency for 16,384 tokens per request: 3.54x
+(EngineCore pid=34437) INFO 11-09 16:36:18 [kernel_warmup.py:172] JIT kernel warmup starting.
+(EngineCore pid=34437) INFO 11-09 16:36:18 [kernel_warmup.py:185] JIT kernel warmup finished in 0.00s.
+(EngineCore pid=34437) INFO 11-09 16:36:18 [qwen_triton_warmup.py:294] Warming up Qwen GDN Triton kernels for model_type=qwen3_5_text.
+(EngineCore pid=34437) INFO 11-09 16:36:18 [qwen_vl_triton_warmup.py:57] Warmed position embedding and vision rotary kernels on grids=[(1, 16, 16), (1, 16, 2), (1, 2, 16), (1, 2, 2)].
+(EngineCore pid=34437) INFO 11-09 16:36:18 [qwen_vl_triton_warmup.py:98] Warmed M-RoPE Triton kernels.
+(EngineCore pid=34437) INFO 11-09 16:36:18 [mamba_triton_warmup.py:42] Warmed Mamba batch_memcpy_kernel.
+(EngineCore pid=34437) INFO 11-09 16:36:18 [kernel_warmup.py:437] Using FlashInfer autotune cache file: /marimo/qspec_hybrid_project_57eb3429/.cache/vllm/206f24f792736c13c4e41284/flashinfer_autotune_cache/0.7.0.post1/120f/1659db567df637c6251e904be1abf2feb8542c705e2e5adbdec4eccdf2c1087d/autotune_configs.json
+2026-11-09 16:36:18,978 - INFO - autotuner.py:3691 - flashinfer.jit: [Autotuner]: Loaded 42 configs from /marimo/qspec_hybrid_project_57eb3429/.cache/vllm/206f24f792736c13c4e41284/flashinfer_autotune_cache/0.7.0.post1/120f/1659db567df637c6251e904be1abf2feb8542c705e2e5adbdec4eccdf2c1087d/autotune_configs.json
+2026-11-09 16:36:18,979 - INFO - autotuner.py:1046 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+(EngineCore pid=34437) INFO 11-09 16:36:18 [kernel_warmup.py:359] Running FlashInfer autotune with 8192 tokens and token buckets (1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 768, 1024, 1280, 1536, 1792, 2048, 2560, 3072, 3584, 4096, 8192).
+[AutoTuner]: Tuning fp4_gemm:   0%|          | 0/21 [00:00<?, ?profile/s][AutoTuner]: Tuning fp4_gemm:   5%|▍         | 1/21 [00:00<00:03,  5.55profile/s][AutoTuner]: Tuning fp4_gemm:  10%|▉         | 2/21 [00:00<00:03,  6.26profile/s][AutoTuner]: Tuning fp4_gemm:  14%|█▍        | 3/21 [00:00<00:02,  6.58profile/s][AutoTuner]: Tuning fp4_gemm:  19%|█▉        | 4/21 [00:00<00:02,  6.76profile/s][AutoTuner]: Tuning fp4_gemm:  24%|██▍       | 5/21 [00:00<00:02,  6.93profile/s][AutoTuner]: Tuning fp4_gemm:  29%|██▊       | 6/21 [00:00<00:02,  7.08profile/s][AutoTuner]: Tuning fp4_gemm:  33%|███▎      | 7/21 [00:01<00:01,  7.35profile/s][AutoTuner]: Tuning fp4_gemm:  38%|███▊      | 8/21 [00:01<00:01,  7.76profile/s][AutoTuner]: Tuning fp4_gemm:  43%|████▎     | 9/21 [00:01<00:01,  7.83profile/s][AutoTuner]: Tuning fp4_gemm:  48%|████▊     | 10/21 [00:01<00:01,  7.31profile/s][AutoTuner]: Tuning fp4_gemm:  52%|█████▏    | 11/21 [00:01<00:01,  6.49profile/s][AutoTuner]: Tuning fp4_gemm:  57%|█████▋    | 12/21 [00:01<00:01,  5.70profile/s][AutoTuner]: Tuning fp4_gemm:  62%|██████▏   | 13/21 [00:02<00:01,  4.98profile/s][AutoTuner]: Tuning fp4_gemm:  67%|██████▋   | 14/21 [00:02<00:01,  4.39profile/s][AutoTuner]: Tuning fp4_gemm:  71%|███████▏  | 15/21 [00:02<00:01,  3.89profile/s][AutoTuner]: Tuning fp4_gemm:  76%|███████▌  | 16/21 [00:03<00:01,  3.48profile/s][AutoTuner]: Tuning fp4_gemm:  81%|████████  | 17/21 [00:03<00:01,  3.03profile/s][AutoTuner]: Tuning fp4_gemm:  86%|████████▌ | 18/21 [00:03<00:01,  2.64profile/s][AutoTuner]: Tuning fp4_gemm:  90%|█████████ | 19/21 [00:04<00:00,  2.31profile/s][AutoTuner]: Tuning fp4_gemm:  95%|█████████▌| 20/21 [00:05<00:00,  2.03profile/s][AutoTuner]: Tuning fp4_gemm: 100%|██████████| 21/21 [00:06<00:00,  1.44profile/s][AutoTuner]: Tuning fp4_gemm: 100%|██████████| 21/21 [00:06<00:00,  3.32profile/s]
+[AutoTuner]: Tuning fp4_gemm:   0%|          | 0/21 [00:00<?, ?profile/s][AutoTuner]: Tuning fp4_gemm:   5%|▍         | 1/21 [00:00<00:02,  8.62profile/s][AutoTuner]: Tuning fp4_gemm:  10%|▉         | 2/21 [00:00<00:02,  8.69profile/s][AutoTuner]: Tuning fp4_gemm:  14%|█▍        | 3/21 [00:00<00:02,  8.75profile/s][AutoTuner]: Tuning fp4_gemm:  19%|█▉        | 4/21 [00:00<00:01,  8.79profile/s][AutoTuner]: Tuning fp4_gemm:  24%|██▍       | 5/21 [00:00<00:01,  8.82profile/s][AutoTuner]: Tuning fp4_gemm:  29%|██▊       | 6/21 [00:00<00:01,  9.07profile/s][AutoTuner]: Tuning fp4_gemm:  33%|███▎      | 7/21 [00:00<00:01,  9.19profile/s][AutoTuner]: Tuning fp4_gemm:  38%|███▊      | 8/21 [00:00<00:01,  9.24profile/s][AutoTuner]: Tuning fp4_gemm:  43%|████▎     | 9/21 [00:01<00:01,  9.08profile/s][AutoTuner]: Tuning fp4_gemm:  48%|████▊     | 10/21 [00:01<00:01,  8.68profile/s][AutoTuner]: Tuning fp4_gemm:  52%|█████▏    | 11/21 [00:01<00:01,  8.08profile/s][AutoTuner]: Tuning fp4_gemm:  57%|█████▋    | 12/21 [00:01<00:01,  7.35profile/s][AutoTuner]: Tuning fp4_gemm:  62%|██████▏   | 13/21 [00:01<00:01,  6.74profile/s][AutoTuner]: Tuning fp4_gemm:  67%|██████▋   | 14/21 [00:01<00:01,  6.14profile/s][AutoTuner]: Tuning fp4_gemm:  71%|███████▏  | 15/21 [00:02<00:01,  5.60profile/s][AutoTuner]: Tuning fp4_gemm:  76%|███████▌  | 16/21 [00:02<00:00,  5.14profile/s][AutoTuner]: Tuning fp4_gemm:  81%|████████  | 17/21 [00:02<00:00,  4.65profile/s][AutoTuner]: Tuning fp4_gemm:  86%|████████▌ | 18/21 [00:02<00:00,  4.16profile/s][AutoTuner]: Tuning fp4_gemm:  90%|█████████ | 19/21 [00:03<00:00,  3.73profile/s][AutoTuner]: Tuning fp4_gemm:  95%|█████████▌| 20/21 [00:03<00:00,  3.37profile/s][AutoTuner]: Tuning fp4_gemm: 100%|██████████| 21/21 [00:04<00:00,  2.51profile/s][AutoTuner]: Tuning fp4_gemm: 100%|██████████| 21/21 [00:04<00:00,  5.06profile/s]
+2026-11-09 16:36:29,714 - INFO - autotuner.py:1069 - flashinfer.jit: [Autotuner]: Autotuning process ends
+2026-11-09 16:36:29,716 - INFO - autotuner.py:3554 - flashinfer.jit: [Autotuner]: Saved 42 configs to /marimo/qspec_hybrid_project_57eb3429/.cache/vllm/206f24f792736c13c4e41284/flashinfer_autotune_cache/0.7.0.post1/120f/1659db567df637c6251e904be1abf2feb8542c705e2e5adbdec4eccdf2c1087d/autotune_configs.json (0 new, 42 from previous config)
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/2 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE):  50%|█████     | 1/2 [00:00<00:00, 10.00it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 2/2 [00:00<00:00, 12.59it/s]
+Capturing CUDA graphs (FULL):   0%|          | 0/1 [00:00<?, ?it/s]Capturing CUDA graphs (FULL): 100%|██████████| 1/1 [00:00<00:00, 19.65it/s]
+(EngineCore pid=34437) INFO 11-09 16:36:31 [model_runner.py:1087] Graph capturing finished in 1 secs, took 0.06 GiB
+(EngineCore pid=34437) INFO 11-09 16:36:32 [jit_monitor.py:84] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.
+(EngineCore pid=34437) INFO 11-09 16:36:32 [core.py:373] init engine (profile, create kv cache, warmup model) took 35.12 s (compilation: 0.43 s)
+(EngineCore pid=34437) INFO 11-09 16:36:32 [kv_cache_utils.py:772] kv cache group sizes [16384, 16384, 16384, 528]
+(EngineCore pid=34437) INFO 11-09 16:36:32 [kv_cache_utils.py:773] kv lcm block sizes 540672
+(EngineCore pid=34437) INFO 11-09 16:36:32 [kernel.py:408] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(EngineCore pid=34437) INFO 11-09 16:36:32 [compilation.py:331] Enabled custom fusions: act_quant
+(APIServer pid=34293) INFO 11-09 16:36:32 [entry.py:132] Supported tasks: ['generate']
+(APIServer pid=34293) WARNING 11-09 16:36:33 [__init__.py:44] SECURITY WARNING: Development endpoints are enabled! This should NOT be used in production!
+(APIServer pid=34293) INFO 11-09 16:36:33 [factories.py:76] Scale-out endpoints are disabled. Set --enable-scale-out to enable them.
+(APIServer pid=34293) INFO 11-09 16:36:33 [hf.py:646] Detected the chat template content format to be 'openai'. You can set `--chat-template-content-format` to override this.
+(APIServer pid=34293) WARNING 11-09 16:36:33 [serving.py:221] The chat template requires system-first ordering, so inline system messages in /v1/messages requests (e.g. Claude Code's per-turn reminders) are merged into the leading system prompt. Each new one changes the prompt prefix, so the rest of the conversation misses the prefix cache. Pass a --chat-template that accepts non-leading system messages to avoid this.
+(APIServer pid=34293) WARNING 11-09 16:36:33 [serving.py:221] The chat template requires system-first ordering, so inline system messages in /v1/messages requests (e.g. Claude Code's per-turn reminders) are merged into the leading system prompt. Each new one changes the prompt prefix, so the rest of the conversation misses the prefix cache. Pass a --chat-template that accepts non-leading system messages to avoid this.
+(APIServer pid=34293) INFO 11-09 16:36:33 [entry.py:136] Starting vLLM server on http://127.0.0.1:63290
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:60] Available routes are:
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /openapi.json, Methods: HEAD, GET
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /docs, Methods: HEAD, GET
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /docs/oauth2-redirect, Methods: HEAD, GET
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /redoc, Methods: HEAD, GET
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /load, Methods: GET
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /version, Methods: GET
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /kv_event_sources, Methods: GET
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /health, Methods: GET
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /metrics, Methods: GET
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /tokenize, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /detokenize, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /v1/models, Methods: GET
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /ping, Methods: GET
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /ping, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /invocations, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /reset_prefix_cache, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /reset_mm_cache, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /reset_encoder_cache, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /pause, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /resume, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /abort_requests, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /is_paused, Methods: GET
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /init_weight_transfer_engine, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /start_weight_update, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /start_draft_weight_update, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /update_weights, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /finish_weight_update, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /update_weight_version, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /weight_info, Methods: GET
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /get_world_size, Methods: GET
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /collective_rpc, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /server_info, Methods: GET
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /sleep, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /release_kv_cache_memory, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /wake_up, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /is_sleeping, Methods: GET
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /v1/chat/completions, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /v1/chat/completions/batch, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /v1/responses, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /v1/responses/{response_id}, Methods: GET
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /v1/responses/{response_id}/cancel, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /v1/completions, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /v1/messages, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /v1/messages/count_tokens, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /generative_scoring, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /scale_elastic_ep, Methods: POST
+(APIServer pid=34293) INFO 11-09 16:36:33 [launcher.py:69] Route: /is_scaling_elastic_ep, Methods: POST
+INFO:     Started server process [34293]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:54025 - "GET /v1/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41711 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:20319 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46606 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59793 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64932 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44938 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61680 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:28829 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:27931 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37542 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:17205 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56897 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:25590 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47032 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46963 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35461 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42311 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59505 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46441 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58705 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57869 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58844 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19748 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:30071 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64673 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41174 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53913 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46214 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:30882 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23651 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36591 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:16336 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18539 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54271 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59651 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58002 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34967 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36814 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:20569 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32054 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44894 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19625 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34579 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53852 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55868 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36320 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43620 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40723 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42333 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:25347 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:16335 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60803 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50274 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:20274 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:27910 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47731 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:29966 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60232 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45643 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22495 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:28752 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55168 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37563 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33861 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:24768 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34478 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18041 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:24096 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64445 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:17204 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53061 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46090 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23621 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:27711 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48189 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57903 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58656 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23961 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53120 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19035 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36549 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48702 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54957 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26486 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57427 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:30216 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38513 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46611 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41965 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45700 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60246 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48155 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55780 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48424 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18156 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:24918 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58464 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:24597 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46465 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54852 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:25794 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34088 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47516 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38508 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46506 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:24740 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61267 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53261 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60234 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19088 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60836 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:17799 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41010 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:20188 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:24458 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35510 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23520 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19697 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39559 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:24563 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57427 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62836 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23372 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57918 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32696 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45276 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54491 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59341 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46471 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33849 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45980 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:28949 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:17727 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:25756 - "POST /collective_rpc HTTP/1.1" 200 OK
+(APIServer pid=34293) INFO 11-09 16:36:44 [loggers.py:320] Engine 000: Avg prompt throughput: 2738.3 tokens/s, Avg generation throughput: 15.7 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:57710 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:20299 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42728 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50046 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53312 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47954 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34052 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36266 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45171 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59653 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:24725 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32226 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52212 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45555 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57762 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40623 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34963 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65166 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54321 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40212 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50983 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64978 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56007 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51076 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49610 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44809 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61267 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38690 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52553 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39836 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55905 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:29580 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47103 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59702 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:17507 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57643 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23251 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32190 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47077 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:27173 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42528 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19553 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56914 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23909 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:17798 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:17699 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33181 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18324 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62322 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35140 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19046 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32504 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45890 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43964 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56593 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42805 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:29782 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49761 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47325 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54220 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53419 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33690 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64145 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54091 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63635 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46637 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:27302 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52867 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60671 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:30875 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18627 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45660 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55071 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50419 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60052 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63142 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:20369 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43909 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41895 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50452 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:31241 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:17609 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51125 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61308 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41917 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51407 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:21095 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63784 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38046 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38801 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35287 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65229 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51546 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43166 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60068 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:20700 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35054 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60973 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39042 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61215 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41159 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38673 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55360 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39423 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23956 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41725 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26047 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41391 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41755 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40250 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62763 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64971 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63413 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23647 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26702 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:30456 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:20887 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61426 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63071 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18366 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51106 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56314 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63953 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64616 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34266 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:28892 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59828 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:17252 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51489 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38942 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39786 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=34293) INFO 11-09 16:36:54 [loggers.py:320] Engine 000: Avg prompt throughput: 2107.6 tokens/s, Avg generation throughput: 30.9 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.3%
+INFO:     127.0.0.1:27072 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51279 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55663 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37696 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19164 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41771 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:21992 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26015 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:24062 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39149 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:25124 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58203 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:30496 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60863 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38199 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62769 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54397 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23182 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49852 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56110 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53795 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18485 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54322 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23498 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36870 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:20283 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:30719 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26111 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:31617 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32304 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36157 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32914 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42040 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:27626 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:21857 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26437 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:25388 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61967 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:17946 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57390 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:17011 - "POST /collective_rpc HTTP/1.1" 200 OK
+(APIServer pid=34293) INFO 11-09 16:37:04 [loggers.py:320] Engine 000: Avg prompt throughput: 430.8 tokens/s, Avg generation throughput: 78.6 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:21709 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61429 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49921 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56756 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62899 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22378 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64897 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55975 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46050 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:17451 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36143 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:25821 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45279 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65071 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:24817 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41172 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45287 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:16201 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63571 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:25598 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65435 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:28632 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57290 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34361 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:29692 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22534 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56293 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37623 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26896 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26090 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35555 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18820 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55779 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:24432 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:17711 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23611 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39069 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:29090 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55536 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37628 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55632 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43005 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19934 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:25990 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64115 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52713 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:27775 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45026 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38261 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:29250 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38971 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38026 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57791 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18535 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38066 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:21232 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53841 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43001 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=34293) INFO 11-09 16:37:14 [loggers.py:320] Engine 000: Avg prompt throughput: 443.0 tokens/s, Avg generation throughput: 65.5 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.3%
+INFO:     127.0.0.1:56596 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:30089 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41424 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63158 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:25018 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23804 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23721 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56909 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42148 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58829 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23714 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41182 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22496 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55123 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33226 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44723 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42023 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26410 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38336 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:31511 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54981 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=34293) INFO 11-09 16:37:24 [loggers.py:320] Engine 000: Avg prompt throughput: 291.5 tokens/s, Avg generation throughput: 74.5 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.3%
+INFO:     127.0.0.1:40594 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:17217 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46396 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56151 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36162 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40759 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61078 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:16054 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64949 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44492 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43466 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18095 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58030 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36985 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57106 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54650 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23724 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:24331 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:28947 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52695 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38790 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:16698 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:21163 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:17697 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=34293) INFO 11-09 16:37:34 [loggers.py:320] Engine 000: Avg prompt throughput: 196.3 tokens/s, Avg generation throughput: 83.6 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.3%
+INFO:     127.0.0.1:61079 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35254 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60953 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42839 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61297 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40979 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39078 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45772 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:28431 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63658 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65314 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63928 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61043 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:28657 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50591 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23561 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19311 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62109 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56037 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47273 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37745 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51026 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38200 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19958 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33097 - "POST /collective_rpc HTTP/1.1" 200 OK
+(APIServer pid=34293) INFO 11-09 16:37:44 [loggers.py:320] Engine 000: Avg prompt throughput: 231.1 tokens/s, Avg generation throughput: 78.7 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:26743 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53346 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54397 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:30411 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40293 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48526 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49523 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22915 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61764 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:31256 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54211 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=34293) INFO 11-09 16:37:54 [loggers.py:320] Engine 000: Avg prompt throughput: 250.1 tokens/s, Avg generation throughput: 86.1 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.3%
+INFO:     127.0.0.1:31762 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34374 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44627 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18524 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47497 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19291 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57204 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62537 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54809 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54842 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26021 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44097 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18203 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45004 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37367 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=34293) INFO 11-09 16:38:04 [loggers.py:320] Engine 000: Avg prompt throughput: 141.4 tokens/s, Avg generation throughput: 87.8 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.3%
+INFO:     127.0.0.1:25008 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34114 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43405 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22747 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39034 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65223 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53361 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58622 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59600 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41963 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:21814 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37345 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43601 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:29763 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41750 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:20345 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:30801 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40261 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57932 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48907 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52460 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=34293) INFO 11-09 16:38:14 [loggers.py:320] Engine 000: Avg prompt throughput: 483.7 tokens/s, Avg generation throughput: 83.1 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:49538 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:16071 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42145 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22348 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50379 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58268 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55843 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54137 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47558 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52080 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40317 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37103 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=34293) INFO 11-09 16:38:24 [loggers.py:320] Engine 000: Avg prompt throughput: 229.8 tokens/s, Avg generation throughput: 82.2 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:61992 - "POST /collective_rpc HTTP/1.1" 200 OK
+(EngineCore pid=34437) INFO 11-09 16:38:25 [core.py:1409] [shutdown] EngineCore: trigger received signal=SIGTERM
+(APIServer pid=34293) INFO 11-09 16:38:25 [launcher.py:128] [shutdown] API server: shutdown triggered
+(EngineCore pid=34437) INFO 11-09 16:38:25 [core.py:1558] [shutdown] EngineCore: start mode=abort timeout=0s
+(APIServer pid=34293) INFO 11-09 16:38:25 [launcher.py:144] [shutdown] API server: stopping engine client mode=abort timeout=0s
+(EngineCore pid=34437) INFO 11-09 16:38:25 [core.py:1589] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=34437) INFO 11-09 16:38:25 [core.py:1422] [shutdown] EngineCore: exiting busy loop
+(APIServer pid=34293) INFO 11-09 16:38:25 [core_client.py:762] [shutdown] MPClient: start timeout=0s
+(APIServer pid=34293) INFO 11-09 16:38:25 [core_client.py:764] [shutdown] MPClient: stopping engine manager
+(APIServer pid=34293) INFO 11-09 16:38:25 [utils.py:638] [shutdown] Process manager: send sigterm to process EngineCore
+(APIServer pid=34293) WARNING 11-09 16:38:25 [utils.py:658] [shutdown] Process manager: force killing remaining processes count=1
+(APIServer pid=34293) WARNING 11-09 16:38:25 [utils.py:663] [shutdown] Process manager: force killing remaining process EngineCore pid 34437
+(APIServer pid=34293) INFO 11-09 16:38:25 [core_client.py:766] [shutdown] MPClient: engine manager stopped
+(APIServer pid=34293) INFO 11-09 16:38:25 [core_client.py:767] [shutdown] MPClient: cleaning up background resources
+(APIServer pid=34293) INFO 11-09 16:38:25 [core_client.py:769] [shutdown] MPClient: complete
+(APIServer pid=34293) INFO 11-09 16:38:25 [launcher.py:153] [shutdown] API server: engine client stopped
+(APIServer pid=34293) INFO 11-09 16:38:25 [launcher.py:156] [shutdown] API server: signalling HTTP server shutdown
+(APIServer pid=34293) INFO 11-09 16:38:25 [launcher.py:178] [shutdown] API server: shutting down FastAPI HTTP server
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+/home/marimo/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
