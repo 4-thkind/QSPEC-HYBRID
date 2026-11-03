@@ -1,0 +1,15 @@
+{
+  "identity": "cbb424c7184eabce74ae6f0ea904f6798a652558d681f754e0d6f8709242bf62",
+  "gpu": {
+    "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "memory": 101975851008,
+    "capability": [
+      12,
+      0
+    ],
+    "torch": "2.13.0+cu130",
+    "cuda": "13.0",
+    "driver": "595.71.05"
+  },
+  "driver": "595.71.05"
+}
