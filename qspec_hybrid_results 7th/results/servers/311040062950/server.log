@@ -1,0 +1,1220 @@
+(APIServer pid=17524) INFO 11-09 21:42:33 [api_utils.py:347] 
+(APIServer pid=17524) INFO 11-09 21:42:33 [api_utils.py:347]        █     █     █▄   ▄█
+(APIServer pid=17524) INFO 11-09 21:42:33 [api_utils.py:347]  ▄▄ ▄█ █     █     █ ▀▄▀ █  version 0.31.0
+(APIServer pid=17524) INFO 11-09 21:42:33 [api_utils.py:347]   █▄█▀ █     █     █     █  model   /marimo/qspec_hybrid_project_8e523c89/models/P7
+(APIServer pid=17524) INFO 11-09 21:42:33 [api_utils.py:347]    ▀▀  ▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀
+(APIServer pid=17524) INFO 11-09 21:42:33 [api_utils.py:347] 
+(APIServer pid=17524) INFO 11-09 21:42:33 [api_utils.py:286] non-default args: {'model_tag': '/marimo/qspec_hybrid_project_8e523c89/models/P7', 'enable_per_request_metrics': True, 'host': '127.0.0.1', 'port': 25849, 'model': '/marimo/qspec_hybrid_project_8e523c89/models/P7', 'dtype': 'bfloat16', 'seed': 20261018, 'max_model_len': 16384, 'served_model_name': ['qspec'], 'worker_extension_cls': 'qspec_hybrid.audit.PrecisionAudit', 'gpu_memory_utilization': 0.85, 'kv_cache_memory_bytes': 2147483648, 'enable_prefix_caching': False, 'limit_mm_per_prompt': {'image': 1, 'video': 0}, 'mm_processor_kwargs': {'max_pixels': 1003520, 'min_pixels': 65536}, 'mm_processor_cache_gb': 0.0, 'max_num_seqs': 1, 'async_scheduling': False, 'profiler_config': ProfilerConfig(profiler='torch', torch_profiler_dir='/marimo/qspec_hybrid_project_8e523c89/results/ext/traces', torch_profiler_activities=None, proton_profiler_dir='', proton_context='shadow', proton_data='tree', proton_backend=None, proton_mode=None, proton_hook=None, proton_output_format=None, proton_graph_attribution=False, torch_profiler_with_stack=False, torch_profiler_with_flops=False, torch_profiler_use_gzip=True, torch_profiler_dump_cuda_time_total=True, torch_profiler_record_shapes=False, torch_profiler_with_memory=False, capture_torch_profiler=False, detailed_trace_annotation=False, ignore_frontend=True, delay_iterations=0, max_iterations=0, warmup_iterations=0, active_iterations=5, wait_iterations=0)}
+(APIServer pid=17524) INFO 11-09 21:42:44 [model.py:699] Resolved architecture: Qwen3_5ForConditionalGeneration
+(APIServer pid=17524) INFO 11-09 21:42:44 [model.py:2109] Using max model len 16384
+(APIServer pid=17524) INFO 11-09 21:42:46 [scheduler.py:308] Chunked prefill is enabled with max_num_batched_tokens=8192.
+(APIServer pid=17524) INFO 11-09 21:42:46 [kernel.py:408] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(EngineCore pid=17781) INFO 11-09 21:43:02 [core.py:129] Initializing a V1 LLM engine (v0.31.0) with config: model='/marimo/qspec_hybrid_project_8e523c89/models/P7', speculative_config=None, tokenizer='/marimo/qspec_hybrid_project_8e523c89/models/P7', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=16384, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=modelopt_mixed, quantization_config=None, enforce_eager=False, aux_output_config=AuxOutputConfig(enable_return_routed_experts=False, max_bytes=None), kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, per_request_spec_decode_metrics='none', kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=20261018, served_model_name=qspec, enable_prefix_caching=False, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'ir_enable_torch_wrap': True, 'splitting_ops': ['vllm::unified_attention_with_output', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::qwen4_exp_ple_short_conv', 'vllm::qwen4_exp_qsa_with_output', 'vllm::linear_attention', 'vllm::qwen_gdn_attention_core', 'vllm::qwen_gdn_attention_core_fused_norm_packed', 'vllm::gdn_attention_core_xpu', 'vllm::olmo_hybrid_gdn_full_forward', 'vllm::sparse_attn_indexer', 'vllm::rocm_aiter_sparse_attn_indexer', 'vllm::deepseek_v4_attention', 'vllm::hpc_rope_norm_forward', 'vllm::unified_kv_cache_update', 'vllm::unified_mla_kv_cache_update'], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'compile_sizes': [], 'compile_ranges_endpoints': [8192], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 2, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native']), enable_flashinfer_autotune=True, enable_cutedsl_warmup=True, enable_jit_warmup=True, moe_backend='auto', sparse_indexer_topk_backend='auto', linear_backend='auto', linear_backend_per_quant=None)
+(EngineCore pid=17781) INFO 11-09 21:43:02 [worker_base.py:310] Injected <class 'qspec_hybrid.audit.PrecisionAudit'> into <class 'vllm.v1.worker.gpu_worker.Worker'> for extended collective_rpc calls ['qspec_audit', 'qspec_memory', 'qspec_profile_begin', 'qspec_profile_end', 'qspec_reset_memory']
+(EngineCore pid=17781) INFO 11-09 21:43:02 [parallel_state.py:1825] world_size=1 rank=0 local_rank=0 distributed_init_method=file:///tmp/vllm_dist_53b9f2c720c2410d90fdec8bcbfbac23 backend=nccl
+(EngineCore pid=17781) INFO 11-09 21:43:02 [parallel_state.py:2269] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, ETP rank 0, EP rank N/A, EPLB rank N/A
+(EngineCore pid=17781) INFO 11-09 21:43:02 [gpu_worker.py:479] Using V2 Model Runner
+(APIServer pid=17524) INFO 11-09 21:43:03 [base.py:255] Multi-modal warmup completed in 11.452s
+(EngineCore pid=17781) INFO 11-09 21:43:04 [model_runner.py:375] Loading model from scratch...
+(EngineCore pid=17781) INFO 11-09 21:43:04 [cuda.py:585] Using backend AttentionBackendEnum.FLASH_ATTN for vit attention
+(EngineCore pid=17781) INFO 11-09 21:43:04 [mm_encoder_attention.py:372] Using AttentionBackendEnum.FLASH_ATTN for MMEncoderAttention.
+(EngineCore pid=17781) INFO 11-09 21:43:04 [__init__.py:758] Selected FlashInferFP8ScaledMMLinearKernel for MergedColumnParallelLinear
+(EngineCore pid=17781) INFO 11-09 21:43:05 [deep_gemm.py:197] deep_gemm not found in site-packages, trying vendored vllm.third_party.deep_gemm
+(EngineCore pid=17781) INFO 11-09 21:43:05 [deep_gemm.py:224] DeepGEMM PDL enabled on vllm.third_party.deep_gemm.
+(EngineCore pid=17781) INFO 11-09 21:43:05 [deep_gemm.py:136] DeepGEMM E8M0 enabled on current platform.
+(EngineCore pid=17781) INFO 11-09 21:43:05 [__init__.py:758] Selected FlashInferFP8ScaledMMLinearKernel for RowParallelLinear
+(EngineCore pid=17781) INFO 11-09 21:43:05 [qwen_gdn_linear_attn.py:177] Using FlashInfer GDN prefill kernel (requested=auto, head_k_dim=128).
+(EngineCore pid=17781) INFO 11-09 21:43:05 [qwen_gdn_linear_attn.py:533] GDN decode kernel: cuda
+(EngineCore pid=17781) INFO 11-09 21:43:05 [__init__.py:1186] Using FlashInferCutlassNvFp4LinearKernel for NVFP4 GEMM
+(EngineCore pid=17781) INFO 11-09 21:43:05 [__init__.py:758] Selected FlashInferFP8ScaledMMLinearKernel for QKVParallelLinear
+(EngineCore pid=17781) INFO 11-09 21:43:05 [cuda.py:526] Using FLASH_ATTN attention backend out of potential backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION'].
+(EngineCore pid=17781) INFO 11-09 21:43:05 [flash_attn.py:1167] Using FlashAttention version 2
+(EngineCore pid=17781) INFO 11-09 21:43:06 [weight_utils.py:1063] Filesystem type for checkpoints: OVERLAY. Checkpoint size: 9.57 GiB. Available RAM: 153.40 GiB.
+(EngineCore pid=17781) INFO 11-09 21:43:06 [weight_utils.py:1086] Auto-prefetch is disabled because the filesystem (OVERLAY) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.
+Loading safetensors checkpoint shards:   0% Completed | 0/5 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:  20% Completed | 1/5 [00:00<00:01,  3.40it/s]
+Loading safetensors checkpoint shards:  40% Completed | 2/5 [00:00<00:00,  3.37it/s]
+Loading safetensors checkpoint shards:  60% Completed | 3/5 [00:00<00:00,  3.30it/s]
+Loading safetensors checkpoint shards:  80% Completed | 4/5 [00:01<00:00,  3.28it/s]
+Loading safetensors checkpoint shards: 100% Completed | 5/5 [00:01<00:00,  3.67it/s]
+Loading safetensors checkpoint shards: 100% Completed | 5/5 [00:01<00:00,  3.51it/s]
+
+(EngineCore pid=17781) INFO 11-09 21:43:07 [default_loader.py:484] Loading weights took 1.44 seconds
+(EngineCore pid=17781) INFO 11-09 21:43:08 [model_runner.py:407] Model loading took 9.26 GiB memory and 4.558003 seconds
+(EngineCore pid=17781) INFO 11-09 21:43:08 [topk_topp_sampler.py:124] Using FlashInfer for top-p & top-k sampling.
+(EngineCore pid=17781) WARNING 11-09 21:43:08 [torch_utils.py:274] OMP_NUM_THREADS=20 is set; leaving Torch threads at 20 for serving. Multi-threaded torch CPU ops during serving can degrade performance through spin-wait contention and cgroup CPU-quota throttling.
+(EngineCore pid=17781) INFO 11-09 21:43:08 [interface.py:989] Setting attention block size to 528 tokens to ensure that attention page size is >= mamba page size.
+(EngineCore pid=17781) INFO 11-09 21:43:08 [interface.py:1013] Padding mamba page size by 0.76% to ensure that mamba page size and attention page size are exactly equal.
+(EngineCore pid=17781) INFO 11-09 21:43:08 [utils.py:343] Using LBNHC KV cache layout.
+(EngineCore pid=17781) INFO 11-09 21:43:11 [encoder_runner.py:131] Encoder cache will be initialized with a budget of 8192 tokens, and profiled with 1 image items of the maximum feature size.
+(EngineCore pid=17781) INFO 11-09 21:43:20 [backends.py:1090] Using cache directory: /marimo/qspec_hybrid_project_8e523c89/.cache/vllm/634886f77e57bdd3828fe621/torch_compile_cache/bd5ea12e05/rank_0_0/backbone for vLLM's torch.compile
+(EngineCore pid=17781) INFO 11-09 21:43:20 [backends.py:1151] Dynamo bytecode transform time: 8.14 s
+(EngineCore pid=17781) INFO 11-09 21:43:36 [backends.py:391] Compiling a graph for compile range (1, 8192) takes 14.99 s
+(EngineCore pid=17781) INFO 11-09 21:43:39 [backends.py:916] collected artifacts: 33 entries, 13 artifacts, 20640777 bytes total
+(EngineCore pid=17781) INFO 11-09 21:43:39 [decorators.py:717] saved AOT compiled function to /marimo/qspec_hybrid_project_8e523c89/.cache/vllm/634886f77e57bdd3828fe621/torch_compile_cache/torch_aot_compile/59902cbe6230de8f206962285cd126e04cf3854f4e6a8bd6a0ce0d2ca393bce8/rank_0_0/model
+(EngineCore pid=17781) INFO 11-09 21:43:39 [monitor.py:53] torch.compile took 27.24 s in total
+Skipping cuDNN in bmm_fp8 auto candidates on SM12x: override_shape unavailable (cuDNN backend < 9.23.1); policy=ALL per-shape build is unbounded at serving time.
+2026-11-09 21:43:39,924 - INFO - core.py:564 - flashinfer.jit: Building JIT module gemm_sm120; this can take several minutes on first use.
+2026-11-09 21:46:26,306 - INFO - core.py:564 - flashinfer.jit: Building JIT module gemm; this can take several minutes on first use.
+2026-11-09 21:46:59,071 - INFO - core.py:564 - flashinfer.jit: Building JIT module fp4_gemm_cutlass_sm120; this can take several minutes on first use.
+(EngineCore pid=17781) INFO 11-09 21:48:36 [monitor.py:81] Initial profiling/warmup run took 296.37 s
+(EngineCore pid=17781) INFO 11-09 21:48:37 [gpu_worker.py:603] Initial free memory 94.43 GiB, reserved 2.0 GiB memory for KV Cache as specified by kv_cache_memory_bytes config and skipped memory profiling. This does not respect the gpu_memory_utilization config. Only use kv_cache_memory_bytes config when you want manual control of KV cache memory size. If OOM'ed, check the difference of initial free memory between the current run and the previous run where kv_cache_memory_bytes is suggested and update it correspondingly.
+(EngineCore pid=17781) INFO 11-09 21:48:37 [kv_cache_utils.py:2464] GPU KV cache size: 58,046 tokens, Maximum concurrency for 16,384 tokens per request: 3.54x
+(EngineCore pid=17781) INFO 11-09 21:48:37 [kernel_warmup.py:172] JIT kernel warmup starting.
+(EngineCore pid=17781) INFO 11-09 21:48:37 [kernel_warmup.py:185] JIT kernel warmup finished in 0.00s.
+(EngineCore pid=17781) INFO 11-09 21:48:37 [qwen_triton_warmup.py:294] Warming up Qwen GDN Triton kernels for model_type=qwen3_5_text.
+(EngineCore pid=17781) INFO 11-09 21:48:38 [qwen_vl_triton_warmup.py:57] Warmed position embedding and vision rotary kernels on grids=[(1, 16, 16), (1, 16, 2), (1, 2, 16), (1, 2, 2)].
+(EngineCore pid=17781) INFO 11-09 21:48:38 [qwen_vl_triton_warmup.py:98] Warmed M-RoPE Triton kernels.
+(EngineCore pid=17781) INFO 11-09 21:48:38 [mamba_triton_warmup.py:42] Warmed Mamba batch_memcpy_kernel.
+(EngineCore pid=17781) INFO 11-09 21:48:39 [kernel_warmup.py:437] Using FlashInfer autotune cache file: /marimo/qspec_hybrid_project_8e523c89/.cache/vllm/634886f77e57bdd3828fe621/flashinfer_autotune_cache/0.7.0.post1/120f/979111e73a10c2b5cf5089bd3439f709411129dfdf9787ad59f85b66b78cd6fb/autotune_configs.json
+2026-11-09 21:48:39,374 - INFO - autotuner.py:1046 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+(EngineCore pid=17781) INFO 11-09 21:48:39 [kernel_warmup.py:359] Running FlashInfer autotune with 8192 tokens and token buckets (1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 768, 1024, 1280, 1536, 1792, 2048, 2560, 3072, 3584, 4096, 8192).
+[AutoTuner]: Tuning fp8_gemm:   0%|          | 0/21 [00:00<?, ?profile/s]2026-11-09 21:48:39,398 - INFO - core.py:564 - flashinfer.jit: Building JIT module trtllm_utils; this can take several minutes on first use.
+[AutoTuner]: Tuning fp8_gemm:   5%|▍         | 1/21 [00:05<01:57,  5.87s/profile][AutoTuner]: Tuning fp8_gemm:  14%|█▍        | 3/21 [00:05<00:28,  1.56s/profile][AutoTuner]: Tuning fp8_gemm:  24%|██▍       | 5/21 [00:06<00:12,  1.27profile/s][AutoTuner]: Tuning fp8_gemm:  33%|███▎      | 7/21 [00:06<00:06,  2.11profile/s][AutoTuner]: Tuning fp8_gemm:  43%|████▎     | 9/21 [00:06<00:03,  3.16profile/s][AutoTuner]: Tuning fp8_gemm:  52%|█████▏    | 11/21 [00:06<00:02,  4.37profile/s][AutoTuner]: Tuning fp8_gemm:  62%|██████▏   | 13/21 [00:06<00:01,  5.60profile/s][AutoTuner]: Tuning fp8_gemm:  71%|███████▏  | 15/21 [00:06<00:00,  6.68profile/s][AutoTuner]: Tuning fp8_gemm:  81%|████████  | 17/21 [00:06<00:00,  7.38profile/s][AutoTuner]: Tuning fp8_gemm:  90%|█████████ | 19/21 [00:07<00:00,  7.52profile/s][AutoTuner]: Tuning fp8_gemm: 100%|██████████| 21/21 [00:07<00:00,  6.62profile/s][AutoTuner]: Tuning fp8_gemm: 100%|██████████| 21/21 [00:07<00:00,  2.76profile/s]
+[AutoTuner]: Tuning fp8_gemm:   0%|          | 0/21 [00:00<?, ?profile/s][AutoTuner]: Tuning fp8_gemm:  14%|█▍        | 3/21 [00:00<00:00, 20.35profile/s][AutoTuner]: Tuning fp8_gemm:  29%|██▊       | 6/21 [00:00<00:00, 20.28profile/s][AutoTuner]: Tuning fp8_gemm:  43%|████▎     | 9/21 [00:00<00:00, 20.07profile/s][AutoTuner]: Tuning fp8_gemm:  57%|█████▋    | 12/21 [00:00<00:00, 19.05profile/s][AutoTuner]: Tuning fp8_gemm:  67%|██████▋   | 14/21 [00:00<00:00, 18.15profile/s][AutoTuner]: Tuning fp8_gemm:  76%|███████▌  | 16/21 [00:00<00:00, 17.06profile/s][AutoTuner]: Tuning fp8_gemm:  86%|████████▌ | 18/21 [00:01<00:00, 15.98profile/s][AutoTuner]: Tuning fp8_gemm:  95%|█████████▌| 20/21 [00:01<00:00, 14.75profile/s][AutoTuner]: Tuning fp8_gemm: 100%|██████████| 21/21 [00:01<00:00, 16.19profile/s]
+[AutoTuner]: Tuning fp4_gemm:   0%|          | 0/21 [00:00<?, ?profile/s][AutoTuner]: Tuning fp4_gemm:   5%|▍         | 1/21 [00:00<00:03,  6.54profile/s][AutoTuner]: Tuning fp4_gemm:  10%|▉         | 2/21 [00:00<00:02,  7.10profile/s][AutoTuner]: Tuning fp4_gemm:  14%|█▍        | 3/21 [00:00<00:02,  7.35profile/s][AutoTuner]: Tuning fp4_gemm:  19%|█▉        | 4/21 [00:00<00:02,  7.34profile/s][AutoTuner]: Tuning fp4_gemm:  24%|██▍       | 5/21 [00:00<00:02,  7.54profile/s][AutoTuner]: Tuning fp4_gemm:  29%|██▊       | 6/21 [00:00<00:01,  7.61profile/s][AutoTuner]: Tuning fp4_gemm:  33%|███▎      | 7/21 [00:00<00:01,  7.88profile/s][AutoTuner]: Tuning fp4_gemm:  38%|███▊      | 8/21 [00:01<00:01,  8.24profile/s][AutoTuner]: Tuning fp4_gemm:  43%|████▎     | 9/21 [00:01<00:01,  8.25profile/s][AutoTuner]: Tuning fp4_gemm:  48%|████▊     | 10/21 [00:01<00:01,  7.52profile/s][AutoTuner]: Tuning fp4_gemm:  52%|█████▏    | 11/21 [00:01<00:01,  6.65profile/s][AutoTuner]: Tuning fp4_gemm:  57%|█████▋    | 12/21 [00:01<00:01,  5.81profile/s][AutoTuner]: Tuning fp4_gemm:  62%|██████▏   | 13/21 [00:01<00:01,  5.06profile/s][AutoTuner]: Tuning fp4_gemm:  67%|██████▋   | 14/21 [00:02<00:01,  4.45profile/s][AutoTuner]: Tuning fp4_gemm:  71%|███████▏  | 15/21 [00:02<00:01,  3.94profile/s][AutoTuner]: Tuning fp4_gemm:  76%|███████▌  | 16/21 [00:02<00:01,  3.51profile/s][AutoTuner]: Tuning fp4_gemm:  81%|████████  | 17/21 [00:03<00:01,  3.06profile/s][AutoTuner]: Tuning fp4_gemm:  86%|████████▌ | 18/21 [00:03<00:01,  2.67profile/s][AutoTuner]: Tuning fp4_gemm:  90%|█████████ | 19/21 [00:04<00:00,  2.33profile/s][AutoTuner]: Tuning fp4_gemm:  95%|█████████▌| 20/21 [00:05<00:00,  2.05profile/s][AutoTuner]: Tuning fp4_gemm: 100%|██████████| 21/21 [00:06<00:00,  1.45profile/s][AutoTuner]: Tuning fp4_gemm: 100%|██████████| 21/21 [00:06<00:00,  3.39profile/s]
+[AutoTuner]: Tuning fp4_gemm:   0%|          | 0/21 [00:00<?, ?profile/s][AutoTuner]: Tuning fp4_gemm:   5%|▍         | 1/21 [00:00<00:02,  8.83profile/s][AutoTuner]: Tuning fp4_gemm:  10%|▉         | 2/21 [00:00<00:02,  8.89profile/s][AutoTuner]: Tuning fp4_gemm:  14%|█▍        | 3/21 [00:00<00:02,  8.82profile/s][AutoTuner]: Tuning fp4_gemm:  19%|█▉        | 4/21 [00:00<00:01,  8.81profile/s][AutoTuner]: Tuning fp4_gemm:  24%|██▍       | 5/21 [00:00<00:01,  8.90profile/s][AutoTuner]: Tuning fp4_gemm:  29%|██▊       | 6/21 [00:00<00:01,  9.06profile/s][AutoTuner]: Tuning fp4_gemm:  33%|███▎      | 7/21 [00:00<00:01,  9.28profile/s][AutoTuner]: Tuning fp4_gemm:  38%|███▊      | 8/21 [00:00<00:01,  9.39profile/s][AutoTuner]: Tuning fp4_gemm:  43%|████▎     | 9/21 [00:00<00:01,  9.27profile/s][AutoTuner]: Tuning fp4_gemm:  48%|████▊     | 10/21 [00:01<00:01,  8.84profile/s][AutoTuner]: Tuning fp4_gemm:  52%|█████▏    | 11/21 [00:01<00:01,  8.23profile/s][AutoTuner]: Tuning fp4_gemm:  57%|█████▋    | 12/21 [00:01<00:01,  7.52profile/s][AutoTuner]: Tuning fp4_gemm:  62%|██████▏   | 13/21 [00:01<00:01,  6.88profile/s][AutoTuner]: Tuning fp4_gemm:  67%|██████▋   | 14/21 [00:01<00:01,  6.24profile/s][AutoTuner]: Tuning fp4_gemm:  71%|███████▏  | 15/21 [00:01<00:01,  5.69profile/s][AutoTuner]: Tuning fp4_gemm:  76%|███████▌  | 16/21 [00:02<00:00,  5.23profile/s][AutoTuner]: Tuning fp4_gemm:  81%|████████  | 17/21 [00:02<00:00,  4.72profile/s][AutoTuner]: Tuning fp4_gemm:  86%|████████▌ | 18/21 [00:02<00:00,  4.21profile/s][AutoTuner]: Tuning fp4_gemm:  90%|█████████ | 19/21 [00:03<00:00,  3.78profile/s][AutoTuner]: Tuning fp4_gemm:  95%|█████████▌| 20/21 [00:03<00:00,  3.41profile/s][AutoTuner]: Tuning fp4_gemm: 100%|██████████| 21/21 [00:04<00:00,  2.54profile/s][AutoTuner]: Tuning fp4_gemm: 100%|██████████| 21/21 [00:04<00:00,  5.13profile/s]
+[AutoTuner]: Tuning fp8_gemm:   0%|          | 0/21 [00:00<?, ?profile/s][AutoTuner]: Tuning fp8_gemm:  10%|▉         | 2/21 [00:00<00:00, 19.90profile/s][AutoTuner]: Tuning fp8_gemm:  19%|█▉        | 4/21 [00:00<00:00, 19.80profile/s][AutoTuner]: Tuning fp8_gemm:  29%|██▊       | 6/21 [00:00<00:00, 19.72profile/s][AutoTuner]: Tuning fp8_gemm:  38%|███▊      | 8/21 [00:00<00:00, 19.59profile/s][AutoTuner]: Tuning fp8_gemm:  48%|████▊     | 10/21 [00:00<00:00, 18.71profile/s][AutoTuner]: Tuning fp8_gemm:  57%|█████▋    | 12/21 [00:00<00:00, 17.02profile/s][AutoTuner]: Tuning fp8_gemm:  67%|██████▋   | 14/21 [00:00<00:00, 15.32profile/s][AutoTuner]: Tuning fp8_gemm:  76%|███████▌  | 16/21 [00:00<00:00, 13.84profile/s][AutoTuner]: Tuning fp8_gemm:  86%|████████▌ | 18/21 [00:01<00:00, 12.09profile/s][AutoTuner]: Tuning fp8_gemm:  95%|█████████▌| 20/21 [00:01<00:00, 10.48profile/s][AutoTuner]: Tuning fp8_gemm: 100%|██████████| 21/21 [00:01<00:00, 12.67profile/s]
+2026-11-09 21:49:00,628 - INFO - autotuner.py:1069 - flashinfer.jit: [Autotuner]: Autotuning process ends
+2026-11-09 21:49:00,821 - INFO - autotuner.py:3554 - flashinfer.jit: [Autotuner]: Saved 105 configs to /marimo/qspec_hybrid_project_8e523c89/.cache/vllm/634886f77e57bdd3828fe621/flashinfer_autotune_cache/0.7.0.post1/120f/979111e73a10c2b5cf5089bd3439f709411129dfdf9787ad59f85b66b78cd6fb/autotune_configs.json (105 new, 0 from previous config)
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/2 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE):  50%|█████     | 1/2 [00:00<00:00,  8.35it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 2/2 [00:00<00:00,  9.78it/s]
+Capturing CUDA graphs (FULL):   0%|          | 0/1 [00:00<?, ?it/s]Capturing CUDA graphs (FULL): 100%|██████████| 1/1 [00:00<00:00, 14.00it/s]
+(EngineCore pid=17781) INFO 11-09 21:49:05 [model_runner.py:1087] Graph capturing finished in 1 secs, took 0.06 GiB
+(EngineCore pid=17781) INFO 11-09 21:49:05 [jit_monitor.py:84] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.
+(EngineCore pid=17781) INFO 11-09 21:49:06 [core.py:373] init engine (profile, create kv cache, warmup model) took 357.94 s (compilation: 27.24 s)
+(EngineCore pid=17781) INFO 11-09 21:49:06 [kv_cache_utils.py:772] kv cache group sizes [16384, 16384, 16384, 528]
+(EngineCore pid=17781) INFO 11-09 21:49:06 [kv_cache_utils.py:773] kv lcm block sizes 540672
+(EngineCore pid=17781) INFO 11-09 21:49:06 [kernel.py:408] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(APIServer pid=17524) INFO 11-09 21:49:06 [entry.py:132] Supported tasks: ['generate']
+(APIServer pid=17524) WARNING 11-09 21:49:06 [api_router.py:41] Profiler with mode 'torch' is enabled in the API server. This should ONLY be used for local development!
+(APIServer pid=17524) WARNING 11-09 21:49:06 [__init__.py:44] SECURITY WARNING: Development endpoints are enabled! This should NOT be used in production!
+(APIServer pid=17524) INFO 11-09 21:49:06 [factories.py:76] Scale-out endpoints are disabled. Set --enable-scale-out to enable them.
+(APIServer pid=17524) INFO 11-09 21:49:06 [hf.py:646] Detected the chat template content format to be 'openai'. You can set `--chat-template-content-format` to override this.
+(APIServer pid=17524) WARNING 11-09 21:49:06 [serving.py:221] The chat template requires system-first ordering, so inline system messages in /v1/messages requests (e.g. Claude Code's per-turn reminders) are merged into the leading system prompt. Each new one changes the prompt prefix, so the rest of the conversation misses the prefix cache. Pass a --chat-template that accepts non-leading system messages to avoid this.
+(APIServer pid=17524) WARNING 11-09 21:49:06 [serving.py:221] The chat template requires system-first ordering, so inline system messages in /v1/messages requests (e.g. Claude Code's per-turn reminders) are merged into the leading system prompt. Each new one changes the prompt prefix, so the rest of the conversation misses the prefix cache. Pass a --chat-template that accepts non-leading system messages to avoid this.
+(APIServer pid=17524) INFO 11-09 21:49:06 [entry.py:136] Starting vLLM server on http://127.0.0.1:25849
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:60] Available routes are:
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /openapi.json, Methods: GET, HEAD
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /docs, Methods: GET, HEAD
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /docs/oauth2-redirect, Methods: GET, HEAD
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /redoc, Methods: GET, HEAD
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /load, Methods: GET
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /version, Methods: GET
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /kv_event_sources, Methods: GET
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /health, Methods: GET
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /metrics, Methods: GET
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /start_profile, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /stop_profile, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /tokenize, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /detokenize, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /v1/models, Methods: GET
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /ping, Methods: GET
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /ping, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /invocations, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /reset_prefix_cache, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /reset_mm_cache, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /reset_encoder_cache, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /pause, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /resume, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /abort_requests, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /is_paused, Methods: GET
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /init_weight_transfer_engine, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /start_weight_update, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /start_draft_weight_update, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /update_weights, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /finish_weight_update, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /update_weight_version, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /weight_info, Methods: GET
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /get_world_size, Methods: GET
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /collective_rpc, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /server_info, Methods: GET
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /sleep, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /release_kv_cache_memory, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /wake_up, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /is_sleeping, Methods: GET
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /v1/chat/completions, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /v1/chat/completions/batch, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /v1/responses, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /v1/responses/{response_id}, Methods: GET
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /v1/responses/{response_id}/cancel, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /v1/completions, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /v1/messages, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /v1/messages/count_tokens, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /generative_scoring, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /scale_elastic_ep, Methods: POST
+(APIServer pid=17524) INFO 11-09 21:49:06 [launcher.py:69] Route: /is_scaling_elastic_ep, Methods: POST
+INFO:     Started server process [17524]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:43013 - "GET /v1/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55372 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55027 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:17196 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35742 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:21251 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60432 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52937 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45852 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63091 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:20996 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46593 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47599 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57349 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19928 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32712 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52573 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(EngineCore pid=17781) WARNING 11-09 21:49:08 [jit_monitor.py:140] Triton kernel JIT compilation during inference: _gumbel_sample_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.
+INFO:     127.0.0.1:55866 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51712 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:16155 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26397 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45847 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45236 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34668 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46452 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44246 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:49:17 [loggers.py:320] Engine 000: Avg prompt throughput: 197.1 tokens/s, Avg generation throughput: 86.2 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:17737 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33836 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:31635 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:16039 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59253 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65298 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45853 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:24471 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42735 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37488 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38710 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51022 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:49:27 [loggers.py:320] Engine 000: Avg prompt throughput: 60.1 tokens/s, Avg generation throughput: 106.7 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.3%
+INFO:     127.0.0.1:46427 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45576 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:21064 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:49:37 [loggers.py:320] Engine 000: Avg prompt throughput: 16.8 tokens/s, Avg generation throughput: 110.1 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.9%
+INFO:     127.0.0.1:46218 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64277 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:16479 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44903 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:31722 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:16383 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43906 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62437 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33226 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:16768 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47323 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48954 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51161 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26117 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:30608 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:49:47 [loggers.py:320] Engine 000: Avg prompt throughput: 128.8 tokens/s, Avg generation throughput: 105.9 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:24548 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63033 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48213 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62286 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45843 - "POST /collective_rpc HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:49:57 [loggers.py:320] Engine 000: Avg prompt throughput: 28.0 tokens/s, Avg generation throughput: 109.8 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:62432 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22927 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63317 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43036 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32495 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55645 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47512 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58526 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55211 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60801 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:50:07 [loggers.py:320] Engine 000: Avg prompt throughput: 238.8 tokens/s, Avg generation throughput: 106.6 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.9%
+INFO:     127.0.0.1:35832 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39819 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58695 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36577 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46030 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22741 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57713 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:16488 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19797 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48998 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:29605 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22371 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:50:17 [loggers.py:320] Engine 000: Avg prompt throughput: 354.3 tokens/s, Avg generation throughput: 105.3 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.9%
+INFO:     127.0.0.1:34856 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41090 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23397 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:24379 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57511 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48679 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:50:27 [loggers.py:320] Engine 000: Avg prompt throughput: 196.4 tokens/s, Avg generation throughput: 108.3 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:47626 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42074 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:27793 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26109 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52644 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48763 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65430 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37644 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42576 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44844 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48047 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:16791 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:50:37 [loggers.py:320] Engine 000: Avg prompt throughput: 42.0 tokens/s, Avg generation throughput: 107.1 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.3%
+INFO:     127.0.0.1:44171 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34049 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49096 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61816 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48813 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59677 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57876 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60566 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33360 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:20525 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35030 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:25693 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:50:47 [loggers.py:320] Engine 000: Avg prompt throughput: 45.5 tokens/s, Avg generation throughput: 105.5 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:62610 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58224 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36383 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:50:57 [loggers.py:320] Engine 000: Avg prompt throughput: 35.0 tokens/s, Avg generation throughput: 110.3 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:59122 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49494 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:29641 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34210 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19062 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36156 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38159 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41904 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38586 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56081 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22928 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:27211 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18862 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49268 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54576 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:51:07 [loggers.py:320] Engine 000: Avg prompt throughput: 121.1 tokens/s, Avg generation throughput: 105.2 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.3%
+INFO:     127.0.0.1:41048 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:16080 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55556 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:51:17 [loggers.py:320] Engine 000: Avg prompt throughput: 25.9 tokens/s, Avg generation throughput: 110.4 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:50146 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54280 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:16870 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32190 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42647 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22398 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19501 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40620 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:28905 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48434 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38484 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46547 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:51:27 [loggers.py:320] Engine 000: Avg prompt throughput: 246.0 tokens/s, Avg generation throughput: 106.8 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.9%
+INFO:     127.0.0.1:36152 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35243 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:24462 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53102 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18751 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53769 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46485 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:31957 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:29072 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59061 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48144 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53123 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41355 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41253 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32898 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:51:37 [loggers.py:320] Engine 000: Avg prompt throughput: 436.3 tokens/s, Avg generation throughput: 104.5 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.9%
+INFO:     127.0.0.1:61943 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50526 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:24405 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:51:47 [loggers.py:320] Engine 000: Avg prompt throughput: 93.7 tokens/s, Avg generation throughput: 110.2 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.9%
+INFO:     127.0.0.1:45251 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52356 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:16720 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37357 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26360 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52511 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57866 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41486 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19211 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32820 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41941 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44713 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:51:57 [loggers.py:320] Engine 000: Avg prompt throughput: 40.0 tokens/s, Avg generation throughput: 107.8 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:61538 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33938 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:21915 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:52:07 [loggers.py:320] Engine 000: Avg prompt throughput: 10.0 tokens/s, Avg generation throughput: 111.2 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:24567 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54950 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34900 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:27548 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53911 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37659 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63440 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19825 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37824 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48600 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51568 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46114 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:52:17 [loggers.py:320] Engine 000: Avg prompt throughput: 71.6 tokens/s, Avg generation throughput: 107.8 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:24468 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22280 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26805 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26767 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44896 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35277 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58631 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:28419 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45002 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:52:27 [loggers.py:320] Engine 000: Avg prompt throughput: 75.1 tokens/s, Avg generation throughput: 108.5 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.3%
+INFO:     127.0.0.1:54767 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64325 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:24046 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:31708 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34465 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41365 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:52:37 [loggers.py:320] Engine 000: Avg prompt throughput: 57.2 tokens/s, Avg generation throughput: 109.7 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.9%
+INFO:     127.0.0.1:47882 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:27666 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61265 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38855 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47345 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56202 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:27046 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58739 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59023 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:52:47 [loggers.py:320] Engine 000: Avg prompt throughput: 145.4 tokens/s, Avg generation throughput: 108.1 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:19082 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42498 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22992 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57848 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33513 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54944 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:52:57 [loggers.py:320] Engine 000: Avg prompt throughput: 116.8 tokens/s, Avg generation throughput: 109.4 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.9%
+INFO:     127.0.0.1:17435 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47511 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47528 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:53:07 [loggers.py:320] Engine 000: Avg prompt throughput: 58.4 tokens/s, Avg generation throughput: 110.7 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.9%
+INFO:     127.0.0.1:38328 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53833 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:25792 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39246 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:27012 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38915 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41143 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33520 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43224 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58444 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54330 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46564 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:53:17 [loggers.py:320] Engine 000: Avg prompt throughput: 390.8 tokens/s, Avg generation throughput: 106.1 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.9%
+INFO:     127.0.0.1:16757 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23182 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45536 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:53:27 [loggers.py:320] Engine 000: Avg prompt throughput: 97.7 tokens/s, Avg generation throughput: 110.2 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 5.7%
+INFO:     127.0.0.1:41649 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56031 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36000 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49771 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44901 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47019 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65103 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34283 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55014 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34605 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44085 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59443 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:53:37 [loggers.py:320] Engine 000: Avg prompt throughput: 43.6 tokens/s, Avg generation throughput: 107.4 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:51058 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19583 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58536 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40005 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44193 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48271 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:20207 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23321 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50288 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32768 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49806 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40200 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:53:47 [loggers.py:320] Engine 000: Avg prompt throughput: 63.4 tokens/s, Avg generation throughput: 107.3 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.3%
+INFO:     127.0.0.1:24836 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56088 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:25036 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:53:57 [loggers.py:320] Engine 000: Avg prompt throughput: 17.5 tokens/s, Avg generation throughput: 110.4 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.9%
+INFO:     127.0.0.1:47504 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54335 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:27329 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58316 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59293 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:29655 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:29706 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26653 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37988 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58873 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41659 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32168 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:54:07 [loggers.py:320] Engine 000: Avg prompt throughput: 97.0 tokens/s, Avg generation throughput: 107.4 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.3%
+INFO:     127.0.0.1:27140 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23655 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23549 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:17670 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:31822 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58036 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:54:17 [loggers.py:320] Engine 000: Avg prompt throughput: 53.0 tokens/s, Avg generation throughput: 109.1 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.3%
+INFO:     127.0.0.1:59891 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19096 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48313 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38670 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40072 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56522 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53127 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46534 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51987 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:25132 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55428 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41357 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:54:27 [loggers.py:320] Engine 000: Avg prompt throughput: 229.6 tokens/s, Avg generation throughput: 106.7 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:60316 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:24960 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46262 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:54:37 [loggers.py:320] Engine 000: Avg prompt throughput: 57.4 tokens/s, Avg generation throughput: 108.8 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:52193 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60829 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44684 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44041 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59942 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46908 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33211 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59595 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33625 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19669 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19878 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54813 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:54:47 [loggers.py:320] Engine 000: Avg prompt throughput: 384.4 tokens/s, Avg generation throughput: 105.7 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.9%
+INFO:     127.0.0.1:37225 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59822 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:28824 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:54:57 [loggers.py:320] Engine 000: Avg prompt throughput: 96.1 tokens/s, Avg generation throughput: 110.4 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.9%
+INFO:     127.0.0.1:18399 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56794 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37834 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:28773 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:31895 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43369 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:30322 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:16798 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40512 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54659 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:30851 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61183 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:55:07 [loggers.py:320] Engine 000: Avg prompt throughput: 38.0 tokens/s, Avg generation throughput: 107.6 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:43854 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:21798 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60668 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:55:17 [loggers.py:320] Engine 000: Avg prompt throughput: 9.5 tokens/s, Avg generation throughput: 107.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:33523 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55777 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63749 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64330 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22091 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22468 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:28347 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51274 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:31184 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49726 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:21664 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41993 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:55:27 [loggers.py:320] Engine 000: Avg prompt throughput: 66.0 tokens/s, Avg generation throughput: 106.4 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:28727 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43506 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45092 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:55:37 [loggers.py:320] Engine 000: Avg prompt throughput: 16.5 tokens/s, Avg generation throughput: 110.6 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:39595 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56730 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55526 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34025 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43979 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45305 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:25127 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:29726 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33051 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55807 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34409 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38045 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:55:47 [loggers.py:320] Engine 000: Avg prompt throughput: 108.8 tokens/s, Avg generation throughput: 107.3 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:39056 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34736 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36773 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:24711 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23861 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50206 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18926 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33918 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42526 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49941 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23256 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55292 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:55:57 [loggers.py:320] Engine 000: Avg prompt throughput: 208.7 tokens/s, Avg generation throughput: 107.2 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:58848 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48898 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:29992 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:56:07 [loggers.py:320] Engine 000: Avg prompt throughput: 60.5 tokens/s, Avg generation throughput: 110.5 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.9%
+INFO:     127.0.0.1:31440 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36229 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53540 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54352 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44126 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23467 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35745 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60567 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63295 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:28356 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:30176 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40057 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:21759 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36622 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53266 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:56:17 [loggers.py:320] Engine 000: Avg prompt throughput: 455.3 tokens/s, Avg generation throughput: 105.1 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:54782 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41159 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32340 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:56:27 [loggers.py:320] Engine 000: Avg prompt throughput: 98.7 tokens/s, Avg generation throughput: 109.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.9%
+INFO:     127.0.0.1:58612 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64019 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46749 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:30055 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51890 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58861 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56303 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19092 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36888 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46105 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22585 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:30970 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:56:37 [loggers.py:320] Engine 000: Avg prompt throughput: 38.0 tokens/s, Avg generation throughput: 107.7 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.3%
+INFO:     127.0.0.1:45237 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62840 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33190 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:56:47 [loggers.py:320] Engine 000: Avg prompt throughput: 9.5 tokens/s, Avg generation throughput: 111.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.3%
+INFO:     127.0.0.1:27314 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:31692 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65428 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37245 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50823 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62251 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:30392 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35071 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37424 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:30404 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47599 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52178 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:56:57 [loggers.py:320] Engine 000: Avg prompt throughput: 66.0 tokens/s, Avg generation throughput: 107.7 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.3%
+INFO:     127.0.0.1:16544 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:29673 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:28546 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:57:07 [loggers.py:320] Engine 000: Avg prompt throughput: 16.5 tokens/s, Avg generation throughput: 111.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:18583 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59068 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:16231 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:17968 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:25707 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34703 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:27447 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36664 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49130 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63352 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50877 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37936 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:57:17 [loggers.py:320] Engine 000: Avg prompt throughput: 108.8 tokens/s, Avg generation throughput: 107.7 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.3%
+INFO:     127.0.0.1:42501 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42813 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52969 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:57:27 [loggers.py:320] Engine 000: Avg prompt throughput: 27.2 tokens/s, Avg generation throughput: 110.8 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.3%
+INFO:     127.0.0.1:41965 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56252 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63725 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47251 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23726 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23099 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:27315 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64917 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34431 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:31637 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46137 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51855 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:57:37 [loggers.py:320] Engine 000: Avg prompt throughput: 242.0 tokens/s, Avg generation throughput: 106.9 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:41588 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34606 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26763 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:57:47 [loggers.py:320] Engine 000: Avg prompt throughput: 60.5 tokens/s, Avg generation throughput: 110.6 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:24076 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55657 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64581 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:31516 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40560 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19198 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36968 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60246 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26968 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:31805 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61278 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22763 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:57:57 [loggers.py:320] Engine 000: Avg prompt throughput: 394.7 tokens/s, Avg generation throughput: 106.8 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.9%
+INFO:     127.0.0.1:38921 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56179 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49566 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:58:07 [loggers.py:320] Engine 000: Avg prompt throughput: 98.7 tokens/s, Avg generation throughput: 110.3 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.9%
+INFO:     127.0.0.1:27321 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34187 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53717 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58032 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54519 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42912 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:27252 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51389 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:28941 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60477 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55053 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63832 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:58:17 [loggers.py:320] Engine 000: Avg prompt throughput: 38.0 tokens/s, Avg generation throughput: 107.3 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.3%
+INFO:     127.0.0.1:62733 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62450 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:29331 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:58:27 [loggers.py:320] Engine 000: Avg prompt throughput: 9.5 tokens/s, Avg generation throughput: 111.1 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.3%
+INFO:     127.0.0.1:47537 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64471 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59712 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39113 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:31467 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46070 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40707 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:29389 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51850 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51279 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50884 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47264 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:58:37 [loggers.py:320] Engine 000: Avg prompt throughput: 66.0 tokens/s, Avg generation throughput: 107.7 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:20462 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:27529 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56668 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:24304 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56074 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47819 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26353 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44792 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32273 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:58:47 [loggers.py:320] Engine 000: Avg prompt throughput: 70.9 tokens/s, Avg generation throughput: 108.7 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.3%
+INFO:     127.0.0.1:35236 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:17807 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64565 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48446 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60769 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37490 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:58:57 [loggers.py:320] Engine 000: Avg prompt throughput: 54.4 tokens/s, Avg generation throughput: 109.9 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.9%
+INFO:     127.0.0.1:27548 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41039 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33822 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61371 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35428 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34388 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38549 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:28418 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19953 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:27739 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40515 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18525 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:59:07 [loggers.py:320] Engine 000: Avg prompt throughput: 208.7 tokens/s, Avg generation throughput: 107.3 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:55405 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62242 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60959 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51358 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18988 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54435 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:59:17 [loggers.py:320] Engine 000: Avg prompt throughput: 121.0 tokens/s, Avg generation throughput: 109.6 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:19108 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61321 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53023 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47961 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47444 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:24644 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48625 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46877 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:24372 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39823 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59595 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23997 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:59:27 [loggers.py:320] Engine 000: Avg prompt throughput: 394.8 tokens/s, Avg generation throughput: 106.9 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.9%
+INFO:     127.0.0.1:32985 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49018 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33556 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:59:37 [loggers.py:320] Engine 000: Avg prompt throughput: 98.7 tokens/s, Avg generation throughput: 110.5 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.9%
+INFO:     127.0.0.1:61305 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59598 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53587 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:20047 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52654 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49557 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46583 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60642 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18477 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32656 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61032 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42586 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:59:47 [loggers.py:320] Engine 000: Avg prompt throughput: 35.6 tokens/s, Avg generation throughput: 108.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:61090 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41952 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59136 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18101 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64778 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35608 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53270 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44098 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55257 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 21:59:57 [loggers.py:320] Engine 000: Avg prompt throughput: 42.7 tokens/s, Avg generation throughput: 109.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.3%
+INFO:     127.0.0.1:44840 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56953 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58495 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:17625 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:27688 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22800 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 22:00:07 [loggers.py:320] Engine 000: Avg prompt throughput: 33.8 tokens/s, Avg generation throughput: 109.9 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:27339 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62397 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23331 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60640 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35104 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37499 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41441 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61513 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40280 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 22:00:17 [loggers.py:320] Engine 000: Avg prompt throughput: 73.1 tokens/s, Avg generation throughput: 108.7 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.3%
+INFO:     127.0.0.1:57863 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44097 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40558 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60754 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60060 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50900 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 22:00:27 [loggers.py:320] Engine 000: Avg prompt throughput: 56.2 tokens/s, Avg generation throughput: 110.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.9%
+INFO:     127.0.0.1:27843 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51060 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23808 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61017 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60825 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55418 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:17400 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32310 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54653 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63911 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38901 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53883 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 22:00:37 [loggers.py:320] Engine 000: Avg prompt throughput: 208.1 tokens/s, Avg generation throughput: 107.6 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:17171 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62382 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:27696 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 22:00:47 [loggers.py:320] Engine 000: Avg prompt throughput: 60.0 tokens/s, Avg generation throughput: 110.5 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.9%
+INFO:     127.0.0.1:22075 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44037 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59714 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47774 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48875 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65045 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:21957 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33164 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54179 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23644 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57345 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56854 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47450 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41361 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37851 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 22:00:57 [loggers.py:320] Engine 000: Avg prompt throughput: 454.0 tokens/s, Avg generation throughput: 105.5 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:17960 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:24536 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59087 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 22:01:07 [loggers.py:320] Engine 000: Avg prompt throughput: 98.5 tokens/s, Avg generation throughput: 110.5 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.9%
+INFO:     127.0.0.1:33776 - "POST /collective_rpc HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 22:01:13 [api_router.py:23] Starting profiler...
+(EngineCore pid=17781) INFO 11-09 22:01:13 [wrapper.py:206] Torch profiling enabled. Traces will be saved to: /marimo/qspec_hybrid_project_8e523c89/results/ext/traces
+USDT:2026-11-09 22:01:13 17781:17781 SyncActivityProfilerHandler.cpp:52] profiler_start
+(APIServer pid=17524) INFO 11-09 22:01:13 [api_router.py:25] Profiler started.
+INFO:     127.0.0.1:37976 - "POST /start_profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54304 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44131 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60306 - "POST /collective_rpc HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 22:01:15 [api_router.py:31] Stopping profiler...
+USDT:2026-11-09 22:01:15 17781:17781 SyncActivityProfilerHandler.cpp:59] profiler_stop
+(APIServer pid=17524) INFO 11-09 22:01:17 [loggers.py:320] Engine 000: Avg prompt throughput: 9.7 tokens/s, Avg generation throughput: 91.3 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%
+(APIServer pid=17524) INFO 11-09 22:01:27 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                   execute_context_0(0)_generation_1(1)         0.00%       0.000us         0.00%       0.000us       0.000us        1.821s        94.95%        1.821s       7.140ms           255  
+sm89_xmma_gemm_e4m3bf16_e4m3f32_f32_tn_n_tilesize32x...         0.00%       0.000us         0.00%       0.000us       0.000us     480.855ms        25.08%     480.855ms      29.464us         16320  
+_ZN7cutlass13device_kernelINS_4gemm6kernel13GemmUniv...         0.00%       0.000us         0.00%       0.000us       0.000us     433.908ms        22.63%     433.908ms      53.175us          8160  
+                                               aten::mm         0.31%       7.227ms         0.38%       8.876ms      31.701us     406.820ms        21.22%     406.820ms       1.453ms           280  
+std::enable_if<!(false), void>::type internal::gemvx...         0.00%       0.000us         0.00%       0.000us       0.000us     406.682ms        21.21%     406.682ms       1.589ms           256  
+_ZN7cutlass13device_kernelINS_4gemm6kernel13GemmUniv...         0.00%       0.000us         0.00%       0.000us       0.000us     284.094ms        14.82%     284.094ms      34.815us          8160  
+                  execute_context_1(97)_generation_0(0)         0.00%       0.000us         0.00%       0.000us       0.000us      84.872ms         4.43%      84.872ms      84.872ms             1  
+void flash::flash_fwd_splitkv_combine_kernel<Flash_f...         0.00%       0.000us         0.00%       0.000us       0.000us      44.847ms         2.34%      44.847ms      21.984us          2040  
+fused_recurrent_gated_delta_rule_packed_decode_kerne...         0.00%       0.000us         0.00%       0.000us       0.000us      36.533ms         1.91%      36.533ms       5.970us          6120  
+void vllm::cvt_fp16_to_fp4<__nv_bfloat16, false, fal...         0.00%       0.000us         0.00%       0.000us       0.000us      33.823ms         1.76%      33.823ms       2.064us         16384  
+triton_red_fused__to_copy_add_clamp_fused_add_rms_no...         0.00%       0.000us         0.00%       0.000us       0.000us      29.066ms         1.52%      29.066ms       3.663us          7936  
+std::enable_if<!(false), void>::type internal::gemvx...         0.00%       0.000us         0.00%       0.000us       0.000us      24.715ms         1.29%      24.715ms       4.038us          6120  
+triton_red_fused__to_copy_add_fused_add_rms_norm_sca...         0.00%       0.000us         0.00%       0.000us       0.000us      19.118ms         1.00%      19.118ms       2.334us          8192  
+                           _causal_conv1d_update_kernel         0.00%       0.000us         0.00%       0.000us       0.000us      16.088ms         0.84%      16.088ms       2.629us          6120  
+                                        Memset (Device)         0.00%       0.000us         0.00%       0.000us       0.000us      14.063ms         0.73%      14.063ms       0.857us         16413  
+void flash::flash_fwd_splitkv_kernel<Flash_fwd_kerne...         0.00%       0.000us         0.00%       0.000us       0.000us      14.017ms         0.73%      14.017ms       6.871us          2040  
+     triton_poi_fused_mul_scaled_fp4_quant_silu_slice_2         0.00%       0.000us         0.00%       0.000us       0.000us       9.952ms         0.52%       9.952ms       1.215us          8192  
+                                  layer_norm_fwd_kernel         0.00%       0.000us         0.00%       0.000us       0.000us       9.809ms         0.51%       9.809ms       1.596us          6144  
+triton_poi_fused__to_copy_clamp_mul_reciprocal_view_...         0.00%       0.000us         0.00%       0.000us       0.000us       7.969ms         0.42%       7.969ms       1.297us          6144  
+                               cudaEventRecordWithFlags         0.09%       2.114ms         0.09%       2.114ms       1.365us       6.420ms         0.33%       6.420ms       4.144us          1549  
+                     _fused_qk_rmsnorm_rope_gate_kernel         0.00%       0.000us         0.00%       0.000us       0.000us       6.392ms         0.33%       6.392ms       3.121us          2048  
+                               triton_poi_fused_zeros_4         0.00%       0.000us         0.00%       0.000us       0.000us       4.694ms         0.24%       4.694ms       0.797us          5888  
+void vllm::reshape_and_cache_flash_kernel<__nv_bfloa...         0.00%       0.000us         0.00%       0.000us       0.000us       4.666ms         0.24%       4.666ms       2.278us          2048  
+                                            aten::copy_         0.59%      13.867ms         1.45%      33.856ms       7.011us       3.989ms         0.21%       3.991ms       0.826us          4829  
+                                            aten::index         0.44%      10.213ms         0.71%      16.743ms      21.087us       3.341ms         0.17%       3.379ms       4.255us           794  
+                                       cuLaunchKernelEx         0.45%      10.650ms         0.46%      10.754ms       4.019us       3.299ms         0.17%       3.299ms       1.233us          2676  
+                                vllm::flashinfer_mm_fp4         0.35%       8.142ms         0.43%      10.115ms     158.046us       3.062ms         0.16%       3.062ms      47.839us            64  
+triton_poi_fused__to_copy_clamp_mul_reciprocal_sigmo...         0.00%       0.000us         0.00%       0.000us       0.000us       2.753ms         0.14%       2.753ms       1.344us          2048  
+                                            aten::addmm         0.06%       1.449ms         0.08%       1.986ms      17.891us       2.462ms         0.13%       2.462ms      22.181us           111  
+                                          memcpy32_post         0.00%       0.000us         0.00%       0.000us       0.000us       2.437ms         0.13%       2.437ms       1.062us          2295  
+                                          vllm::bmm_fp8         0.59%      13.759ms         0.67%      15.801ms     246.885us       2.298ms         0.12%       2.298ms      35.900us            64  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us       2.038ms         0.11%       2.038ms      25.156us            81  
+_ZN7cutlass13device_kernelINS_4gemm6kernel13GemmUniv...         0.00%       0.000us         0.00%       0.000us       0.000us       1.812ms         0.09%       1.812ms      56.621us            32  
+                                  _gumbel_sample_kernel         0.00%       0.000us         0.00%       0.000us       0.000us       1.772ms         0.09%       1.772ms       6.921us           256  
+void at::native::index_elementwise_kernel<128, 4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.760ms         0.09%       1.760ms       6.822us           258  
+                         Memcpy DtoD (Device -> Device)         0.00%       0.000us         0.00%       0.000us       0.000us       1.752ms         0.09%       1.752ms       1.345us          1303  
+                                        cudaGraphLaunch         6.04%     141.359ms         6.53%     153.016ms     600.062us       1.602ms         0.08%       1.602ms       6.281us           255  
+        vllm::qwen_gdn_attention_core_fused_norm_packed         0.63%      14.680ms         1.00%      23.317ms     971.543us       1.569ms         0.08%       2.384ms      99.351us            24  
+                                           _bias_kernel         0.00%       0.000us         0.00%       0.000us       0.000us       1.288ms         0.07%       1.288ms       5.030us           256  
+sm89_xmma_gemm_e4m3bf16_e4m3f32_f32_tn_n_tilesize128...         0.00%       0.000us         0.00%       0.000us       0.000us       1.220ms         0.06%       1.220ms      50.849us            24  
+_ZN7cutlass13device_kernelINS_4gemm6kernel13GemmUniv...         0.00%       0.000us         0.00%       0.000us       0.000us       1.213ms         0.06%       1.213ms      37.910us            32  
+sm89_xmma_gemm_e4m3bf16_e4m3f32_f32_tn_n_tilesize64x...         0.00%       0.000us         0.00%       0.000us       0.000us       1.077ms         0.06%       1.077ms      26.930us            40  
+                                           aten::argmax         0.12%       2.878ms         0.17%       3.957ms      15.457us       1.034ms         0.05%       1.034ms       4.038us           256  
+void at::native::reduce_kernel<512, 1, at::native::R...         0.00%       0.000us         0.00%       0.000us       0.000us       1.034ms         0.05%       1.034ms       4.038us           256  
+                            _gather_block_tables_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     954.880us         0.05%     954.880us       3.730us           256  
+                                    _post_update_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     926.852us         0.05%     926.852us       3.621us           256  
+void at::native::index_elementwise_kernel<128, 4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     890.849us         0.05%     890.849us       3.182us           280  
+                                            aten::fill_         0.26%       6.160ms         0.54%      12.579ms       5.453us     827.192us         0.04%     827.192us       0.359us          2307  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us     742.144us         0.04%     742.144us       2.899us           256  
+                          _compute_slot_mappings_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     736.449us         0.04%     736.449us       2.877us           256  
+                         _prepare_rope_positions_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     712.696us         0.04%     712.696us       2.784us           256  
+               _combine_sampled_and_draft_tokens_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     701.435us         0.04%     701.435us       2.740us           256  
+void at::native::index_elementwise_kernel<128, 4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     690.247us         0.04%     690.247us       2.696us           256  
+                   _get_num_sampled_and_rejected_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     689.251us         0.04%     689.251us       2.692us           256  
+kernel_cutlass_kernel_flashinfergdn_kernelsdelta_rul...         0.00%       0.000us         0.00%       0.000us       0.000us     620.705us         0.03%     620.705us      25.863us            24  
+triton_red_fused__to_copy_add_clamp_mul_reciprocal_r...         0.00%       0.000us         0.00%       0.000us       0.000us     604.679us         0.03%     604.679us       2.362us           256  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     552.886us         0.03%     552.886us       1.074us           515  
+triton_red_fused__to_copy_add_fused_add_rms_norm_vie...         0.00%       0.000us         0.00%       0.000us       0.000us     530.623us         0.03%     530.623us       2.073us           256  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us     507.164us         0.03%     507.164us       1.546us           328  
+                                           aten::gather         0.10%       2.387ms         0.16%       3.637ms      14.153us     502.705us         0.03%     502.705us       1.956us           257  
+void at::native::_scatter_gather_elementwise_kernel<...         0.00%       0.000us         0.00%       0.000us       0.000us     500.402us         0.03%     500.402us       1.955us           256  
+                                     aten::index_select         0.10%       2.413ms         0.21%       4.953ms      19.348us     485.724us         0.03%     488.027us       1.906us           256  
+void at::native::(anonymous namespace)::indexSelectS...         0.00%       0.000us         0.00%       0.000us       0.000us     485.724us         0.03%     485.724us       1.905us           255  
+                         Memcpy DtoH (Device -> Pinned)         0.00%       0.000us         0.00%       0.000us       0.000us     445.693us         0.02%     445.693us       0.870us           512  
+                                _vllm_fa2_C::varlen_fwd         0.03%     699.686us         0.06%       1.356ms      38.754us     424.513us         0.02%     424.513us      12.129us            35  
+kernel_cutlass_kernel_flashinfergdn_kernelsdelta_rul...         0.00%       0.000us         0.00%       0.000us       0.000us     366.750us         0.02%     366.750us      15.281us            24  
+void flash::flash_fwd_kernel<Flash_fwd_kernel_traits...         0.00%       0.000us         0.00%       0.000us       0.000us     346.688us         0.02%     346.688us      12.840us            27  
+                           _prepare_pos_seq_lens_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     342.433us         0.02%     342.433us       1.338us           256  
+                           _scatter_num_accepted_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     317.602us         0.02%     317.602us       1.241us           256  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us     317.153us         0.02%     317.153us      11.327us            28  
+                         Memcpy HtoD (Pinned -> Device)         0.00%       0.000us         0.00%       0.000us       0.000us     293.824us         0.02%     293.824us       0.560us           525  
+                                aten::native_layer_norm         0.02%     389.674us         0.04%     971.105us      17.656us     279.070us         0.01%     279.070us       5.074us            55  
+void at::native::(anonymous namespace)::vectorized_l...         0.00%       0.000us         0.00%       0.000us       0.000us     279.070us         0.01%     279.070us       5.074us            55  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     274.306us         0.01%     274.306us       1.072us           256  
+                                           aten::arange         0.10%       2.428ms         0.43%      10.127ms      19.703us     262.879us         0.01%     525.758us       1.023us           514  
+void (anonymous namespace)::elementwise_kernel_with_...         0.00%       0.000us         0.00%       0.000us       0.000us     262.879us         0.01%     262.879us       1.027us           256  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us     250.561us         0.01%     250.561us       2.531us            99  
+kernel_cutlass_kernel_flashinfergdn_kernelsdelta_rul...         0.00%       0.000us         0.00%       0.000us       0.000us     233.153us         0.01%     233.153us       9.715us            24  
+                               triton_poi_fused_zeros_1         0.00%       0.000us         0.00%       0.000us       0.000us     202.654us         0.01%     202.654us       0.792us           256  
+                                 aten::_index_put_impl_         0.02%     381.226us         0.07%       1.597ms      32.601us     167.141us         0.01%     279.911us       5.712us            49  
+void at::native::index_elementwise_kernel<128, 4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     160.805us         0.01%     160.805us       6.700us            24  
+                                   _C::scaled_fp4_quant         0.02%     362.684us         0.03%     674.869us      10.545us     148.989us         0.01%     148.989us       2.328us            64  
+triton_red_fused__to_copy_add_clamp_fused_add_rms_no...         0.02%     453.373us         0.03%     588.785us      18.993us     145.890us         0.01%     145.890us       4.706us            31  
+                              _causal_conv1d_fwd_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     133.886us         0.01%     133.886us       5.579us            24  
+triton_red_fused__to_copy_add_fused_add_rms_norm_sca...         0.02%     413.831us         0.02%     565.437us      17.670us     115.807us         0.01%     115.807us       3.619us            32  
+kernel_cutlass_kernel_flashinfergdn_kernelsdelta_rul...         0.00%       0.000us         0.00%       0.000us       0.000us      90.786us         0.00%      90.786us       3.783us            24  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us      87.008us         0.00%      87.008us      43.504us             2  
+                                  cudaStreamIsCapturing         0.04%       1.010ms         0.04%       1.010ms       0.352us      85.599us         0.00%      85.599us       0.030us          2869  
+     triton_poi_fused_mul_scaled_fp4_quant_silu_slice_2         0.01%     323.678us         0.02%     464.545us      14.517us      84.607us         0.00%      84.607us       2.644us            32  
+                                              aten::add         0.01%     324.276us         0.02%     535.187us       9.389us      83.877us         0.00%      83.877us       1.472us            57  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us      83.877us         0.00%      83.877us       1.525us            55  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us      83.136us         0.00%      83.136us       3.464us            24  
+                                         ApplyRotaryEmb         0.07%       1.621ms         0.08%       1.840ms      68.152us      81.248us         0.00%      81.248us       3.009us            27  
+                                          rotary_kernel         0.00%       0.000us         0.00%       0.000us       0.000us      81.248us         0.00%      81.248us       3.009us            27  
+void flash::flash_fwd_splitkv_kernel<Flash_fwd_kerne...         0.00%       0.000us         0.00%       0.000us       0.000us      77.825us         0.00%      77.825us       9.728us             8  
+                                     aten::masked_fill_         0.01%     320.701us         0.02%     468.849us      19.535us      75.171us         0.00%      75.171us       3.132us            24  
+void at::native::elementwise_kernel<128, 2, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us      75.171us         0.00%      75.171us       3.132us            24  
+                                             aten::gelu         0.01%     167.577us         0.01%     276.094us       9.861us      68.735us         0.00%      68.735us       2.455us            28  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us      67.135us         0.00%      67.135us       2.486us            27  
+                                _fused_post_conv_kernel         0.00%       0.000us         0.00%       0.000us       0.000us      59.713us         0.00%      59.713us       2.488us            24  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 2.342s
+Self CUDA time total: 1.917s
+
+(EngineCore pid=17781) INFO 11-09 22:01:33 [wrapper.py:86] Profiler stopped successfully.
+(APIServer pid=17524) INFO 11-09 22:01:33 [api_router.py:33] Profiler stopped.
+INFO:     127.0.0.1:42966 - "POST /stop_profile HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 22:01:40 [api_router.py:23] Starting profiler...
+USDT:2026-11-09 22:01:40 17781:17781 SyncActivityProfilerHandler.cpp:52] profiler_start
+(APIServer pid=17524) INFO 11-09 22:01:40 [api_router.py:25] Profiler started.
+INFO:     127.0.0.1:63619 - "POST /start_profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:23619 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35814 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33276 - "POST /collective_rpc HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 22:01:43 [api_router.py:31] Stopping profiler...
+USDT:2026-11-09 22:01:43 17781:17781 SyncActivityProfilerHandler.cpp:59] profiler_stop
+(APIServer pid=17524) INFO 11-09 22:01:47 [loggers.py:320] Engine 000: Avg prompt throughput: 98.2 tokens/s, Avg generation throughput: 25.6 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%
+(APIServer pid=17524) INFO 11-09 22:01:57 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                   execute_context_0(0)_generation_1(1)         0.00%       0.000us         0.00%       0.000us       0.000us        1.795s        92.19%        1.795s       7.039ms           255  
+sm89_xmma_gemm_e4m3bf16_e4m3f32_f32_tn_n_tilesize32x...         0.00%       0.000us         0.00%       0.000us       0.000us     475.622ms        24.43%     475.622ms      29.144us         16320  
+_ZN7cutlass13device_kernelINS_4gemm6kernel13GemmUniv...         0.00%       0.000us         0.00%       0.000us       0.000us     429.991ms        22.08%     429.991ms      52.695us          8160  
+                                               aten::mm         0.31%       7.214ms         0.38%       8.795ms      31.410us     404.921ms        20.80%     404.921ms       1.446ms           280  
+std::enable_if<!(false), void>::type internal::gemvx...         0.00%       0.000us         0.00%       0.000us       0.000us     404.710ms        20.79%     404.710ms       1.581ms           256  
+_ZN7cutlass13device_kernelINS_4gemm6kernel13GemmUniv...         0.00%       0.000us         0.00%       0.000us       0.000us     281.346ms        14.45%     281.346ms      34.479us          8160  
+                 execute_context_1(982)_generation_0(0)         0.00%       0.000us         0.00%       0.000us       0.000us      79.306ms         4.07%      79.306ms      79.306ms             1  
+void flash::flash_fwd_splitkv_combine_kernel<Flash_f...         0.00%       0.000us         0.00%       0.000us       0.000us      44.906ms         2.31%      44.906ms      22.013us          2040  
+fused_recurrent_gated_delta_rule_packed_decode_kerne...         0.00%       0.000us         0.00%       0.000us       0.000us      36.555ms         1.88%      36.555ms       5.973us          6120  
+void vllm::cvt_fp16_to_fp4<__nv_bfloat16, false, fal...         0.00%       0.000us         0.00%       0.000us       0.000us      34.149ms         1.75%      34.149ms       2.084us         16384  
+triton_red_fused__to_copy_add_clamp_fused_add_rms_no...         0.00%       0.000us         0.00%       0.000us       0.000us      29.496ms         1.51%      29.496ms       3.717us          7936  
+std::enable_if<!(false), void>::type internal::gemvx...         0.00%       0.000us         0.00%       0.000us       0.000us      24.807ms         1.27%      24.807ms       4.053us          6120  
+triton_red_fused__to_copy_add_fused_add_rms_norm_sca...         0.00%       0.000us         0.00%       0.000us       0.000us      19.470ms         1.00%      19.470ms       2.377us          8192  
+void flash::flash_fwd_splitkv_kernel<Flash_fwd_kerne...         0.00%       0.000us         0.00%       0.000us       0.000us      17.849ms         0.92%      17.849ms       8.750us          2040  
+                           _causal_conv1d_update_kernel         0.00%       0.000us         0.00%       0.000us       0.000us      16.105ms         0.83%      16.105ms       2.632us          6120  
+                                        Memset (Device)         0.00%       0.000us         0.00%       0.000us       0.000us      14.052ms         0.72%      14.052ms       0.858us         16376  
+                                            aten::addmm         0.06%       1.369ms         0.08%       1.930ms      17.392us      13.828ms         0.71%      13.828ms     124.576us           111  
+     triton_poi_fused_mul_scaled_fp4_quant_silu_slice_2         0.00%       0.000us         0.00%       0.000us       0.000us      10.462ms         0.54%      10.462ms       1.277us          8192  
+                                  layer_norm_fwd_kernel         0.00%       0.000us         0.00%       0.000us       0.000us       9.924ms         0.51%       9.924ms       1.615us          6144  
+                                vllm::flashinfer_mm_fp4         0.33%       7.642ms         0.40%       9.201ms     143.765us       9.736ms         0.50%       9.736ms     152.122us            64  
+_ZN7cutlass13device_kernelINS_4gemm6kernel13GemmUniv...         0.00%       0.000us         0.00%       0.000us       0.000us       9.736ms         0.50%       9.736ms     152.122us            64  
+                                _vllm_fa2_C::varlen_fwd         0.03%     650.084us         0.05%       1.262ms      36.065us       9.274ms         0.48%       9.274ms     264.964us            35  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us       8.829ms         0.45%       8.829ms     163.497us            54  
+void flash::flash_fwd_kernel<Flash_fwd_kernel_traits...         0.00%       0.000us         0.00%       0.000us       0.000us       8.728ms         0.45%       8.728ms     323.245us            27  
+triton_poi_fused__to_copy_clamp_mul_reciprocal_view_...         0.00%       0.000us         0.00%       0.000us       0.000us       8.058ms         0.41%       8.058ms       1.312us          6144  
+                                          vllm::bmm_fp8         0.58%      13.354ms         0.67%      15.387ms     240.419us       8.052ms         0.41%       8.052ms     125.806us            64  
+                     _fused_qk_rmsnorm_rope_gate_kernel         0.00%       0.000us         0.00%       0.000us       0.000us       6.533ms         0.34%       6.533ms       3.190us          2048  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us       4.939ms         0.25%       4.939ms      86.656us            57  
+                                            aten::copy_         0.60%      13.919ms         1.43%      32.894ms       6.809us       4.930ms         0.25%       4.932ms       1.021us          4831  
+sm89_xmma_gemm_e4m3bf16_e4m3f32_f32_tn_n_tilesize128...         0.00%       0.000us         0.00%       0.000us       0.000us       4.771ms         0.25%       4.771ms     198.788us            24  
+                               triton_poi_fused_zeros_4         0.00%       0.000us         0.00%       0.000us       0.000us       4.766ms         0.24%       4.766ms       0.809us          5888  
+void vllm::reshape_and_cache_flash_kernel<__nv_bfloa...         0.00%       0.000us         0.00%       0.000us       0.000us       4.706ms         0.24%       4.706ms       2.298us          2048  
+        vllm::qwen_gdn_attention_core_fused_norm_packed         0.60%      13.726ms         0.93%      21.363ms     890.115us       3.972ms         0.20%       5.069ms     211.229us            24  
+                                            aten::index         0.40%       9.250ms         0.68%      15.578ms      19.620us       3.344ms         0.17%       3.381ms       4.258us           794  
+sm89_xmma_gemm_e4m3bf16_e4m3f32_f32_tn_n_tilesize256...         0.00%       0.000us         0.00%       0.000us       0.000us       3.281ms         0.17%       3.281ms      82.018us            40  
+triton_poi_fused__to_copy_clamp_mul_reciprocal_sigmo...         0.00%       0.000us         0.00%       0.000us       0.000us       2.804ms         0.14%       2.804ms       1.369us          2048  
+                                          memcpy32_post         0.00%       0.000us         0.00%       0.000us       0.000us       2.446ms         0.13%       2.446ms       1.066us          2295  
+                         Memcpy DtoD (Device -> Device)         0.00%       0.000us         0.00%       0.000us       0.000us       1.847ms         0.09%       1.847ms       1.418us          1303  
+void at::native::index_elementwise_kernel<128, 4, at...         0.00%       0.000us         0.00%       0.000us       0.000us       1.759ms         0.09%       1.759ms       6.817us           258  
+                                  _gumbel_sample_kernel         0.00%       0.000us         0.00%       0.000us       0.000us       1.700ms         0.09%       1.700ms       6.640us           256  
+kernel_cutlass_kernel_flashinfergdn_kernelsdelta_rul...         0.00%       0.000us         0.00%       0.000us       0.000us       1.516ms         0.08%       1.516ms      63.155us            24  
+                                           _bias_kernel         0.00%       0.000us         0.00%       0.000us       0.000us       1.283ms         0.07%       1.283ms       5.011us           256  
+                                           aten::argmax         0.12%       2.772ms         0.17%       3.823ms      14.932us       1.033ms         0.05%       1.033ms       4.034us           256  
+void at::native::reduce_kernel<512, 1, at::native::R...         0.00%       0.000us         0.00%       0.000us       0.000us       1.033ms         0.05%       1.033ms       4.034us           256  
+kernel_cutlass_kernel_flashinfergdn_kernelsdelta_rul...         0.00%       0.000us         0.00%       0.000us       0.000us       1.001ms         0.05%       1.001ms      41.713us            24  
+                            _gather_block_tables_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     947.427us         0.05%     947.427us       3.701us           256  
+                                    _post_update_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     922.496us         0.05%     922.496us       3.603us           256  
+void at::native::index_elementwise_kernel<128, 4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     896.616us         0.05%     896.616us       3.202us           280  
+                                            aten::fill_         0.27%       6.235ms         0.54%      12.514ms       5.424us     825.389us         0.04%     825.389us       0.358us          2307  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us     808.225us         0.04%     808.225us       8.164us            99  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us     742.052us         0.04%     742.052us       2.899us           256  
+                          _compute_slot_mappings_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     736.613us         0.04%     736.613us       2.877us           256  
+                         _prepare_rope_positions_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     705.917us         0.04%     705.917us       2.757us           256  
+               _combine_sampled_and_draft_tokens_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     700.510us         0.04%     700.510us       2.736us           256  
+                   _get_num_sampled_and_rejected_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     688.512us         0.04%     688.512us       2.689us           256  
+void at::native::index_elementwise_kernel<128, 4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     688.062us         0.04%     688.062us       2.688us           256  
+                                aten::native_layer_norm         0.02%     380.386us         0.04%     943.955us      17.163us     672.734us         0.03%     672.734us      12.232us            55  
+void at::native::(anonymous namespace)::vectorized_l...         0.00%       0.000us         0.00%       0.000us       0.000us     672.734us         0.03%     672.734us      12.232us            55  
+triton_red_fused__to_copy_add_clamp_mul_reciprocal_r...         0.00%       0.000us         0.00%       0.000us       0.000us     607.864us         0.03%     607.864us       2.374us           256  
+                         Memcpy HtoD (Pinned -> Device)         0.00%       0.000us         0.00%       0.000us       0.000us     599.011us         0.03%     599.011us       1.137us           527  
+     triton_poi_fused_mul_scaled_fp4_quant_silu_slice_2         0.01%     294.849us         0.02%     425.472us      13.296us     571.103us         0.03%     571.103us      17.847us            32  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     550.439us         0.03%     550.439us       1.069us           515  
+void flash::flash_fwd_splitkv_kernel<Flash_fwd_kerne...         0.00%       0.000us         0.00%       0.000us       0.000us     546.144us         0.03%     546.144us      68.268us             8  
+triton_red_fused__to_copy_add_fused_add_rms_norm_vie...         0.00%       0.000us         0.00%       0.000us       0.000us     538.431us         0.03%     538.431us       2.103us           256  
+                                         ApplyRotaryEmb         0.06%       1.478ms         0.07%       1.694ms      62.749us     531.648us         0.03%     531.648us      19.691us            27  
+                                          rotary_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     531.648us         0.03%     531.648us      19.691us            27  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us     508.568us         0.03%     508.568us       1.551us           328  
+                                           aten::gather         0.10%       2.315ms         0.15%       3.497ms      13.608us     506.760us         0.03%     506.760us       1.972us           257  
+void at::native::_scatter_gather_elementwise_kernel<...         0.00%       0.000us         0.00%       0.000us       0.000us     501.032us         0.03%     501.032us       1.957us           256  
+                                     aten::index_select         0.10%       2.374ms         0.21%       4.865ms      19.005us     485.408us         0.02%     491.136us       1.918us           256  
+void at::native::(anonymous namespace)::indexSelectS...         0.00%       0.000us         0.00%       0.000us       0.000us     485.408us         0.02%     485.408us       1.904us           255  
+                                             aten::gelu         0.01%     162.428us         0.01%     256.843us       9.173us     463.553us         0.02%     463.553us      16.555us            28  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     457.697us         0.02%     457.697us      16.952us            27  
+triton_red_fused__to_copy_add_clamp_fused_add_rms_no...         0.02%     412.567us         0.02%     538.565us      17.373us     444.447us         0.02%     444.447us      14.337us            31  
+                         Memcpy DtoH (Device -> Pinned)         0.00%       0.000us         0.00%       0.000us       0.000us     441.182us         0.02%     441.182us       0.862us           512  
+triton_red_fused__to_copy_add_fused_add_rms_norm_sca...         0.02%     400.633us         0.02%     551.467us      17.233us     437.025us         0.02%     437.025us      13.657us            32  
+                                   _C::scaled_fp4_quant         0.02%     370.029us         0.03%     670.089us      10.470us     430.942us         0.02%     430.942us       6.733us            64  
+kernel_cutlass_kernel_flashinfergdn_kernelsdelta_rul...         0.00%       0.000us         0.00%       0.000us       0.000us     381.153us         0.02%     381.153us      15.881us            24  
+                              _causal_conv1d_fwd_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     370.432us         0.02%     370.432us      15.435us            24  
+                                              aten::add         0.01%     321.260us         0.02%     508.119us       8.914us     348.419us         0.02%     348.419us       6.113us            57  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     348.419us         0.02%     348.419us       6.335us            55  
+                           _prepare_pos_seq_lens_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     341.627us         0.02%     341.627us       1.334us           256  
+                           _scatter_num_accepted_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     318.100us         0.02%     318.100us       1.243us           256  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     274.950us         0.01%     274.950us       1.074us           256  
+                                _fused_post_conv_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     273.788us         0.01%     273.788us      11.408us            24  
+                                           aten::arange         0.09%       2.177ms         0.42%       9.692ms      18.855us     259.713us         0.01%     519.426us       1.011us           514  
+void (anonymous namespace)::elementwise_kernel_with_...         0.00%       0.000us         0.00%       0.000us       0.000us     259.713us         0.01%     259.713us       1.015us           256  
+kernel_cutlass_kernel_flashinfergdn_kernelsdelta_rul...         0.00%       0.000us         0.00%       0.000us       0.000us     217.471us         0.01%     217.471us       9.061us            24  
+                               triton_poi_fused_zeros_1         0.00%       0.000us         0.00%       0.000us       0.000us     205.628us         0.01%     205.628us       0.803us           256  
+                                 aten::_index_put_impl_         0.02%     360.070us         0.06%       1.274ms      26.000us     178.305us         0.01%     294.944us       6.019us            49  
+                   _fused_qk_rmsnorm_rope_gate_kernel_0         0.01%     188.444us         0.01%     228.583us      28.573us     168.000us         0.01%     168.000us      21.000us             8  
+void at::native::index_elementwise_kernel<128, 4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     162.273us         0.01%     162.273us       6.761us            24  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us     161.376us         0.01%     161.376us       6.724us            24  
+triton_poi_fused__to_copy_clamp_mul_reciprocal_view_...         0.01%     293.660us         0.02%     385.981us      16.083us     115.133us         0.01%     115.133us       4.797us            24  
+                               triton_poi_fused_zeros_4         0.01%     215.558us         0.01%     298.835us      12.993us      91.776us         0.00%      91.776us       3.990us            23  
+                                     aten::masked_fill_         0.01%     190.813us         0.01%     322.037us      13.418us      76.991us         0.00%      76.991us       3.208us            24  
+void at::native::elementwise_kernel<128, 2, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us      76.991us         0.00%      76.991us       3.208us            24  
+triton_poi_fused__to_copy_clamp_mul_reciprocal_sigmo...         0.00%     103.239us         0.01%     138.748us      17.344us      72.129us         0.00%      72.129us       9.016us             8  
+void cublasLt::splitKreduce_kernel<32, 16, int, __nv...         0.00%       0.000us         0.00%       0.000us       0.000us      49.789us         0.00%      49.789us       2.075us            24  
+                  _C_cache_ops::reshape_and_cache_flash         0.00%      70.246us         0.01%     119.449us      14.931us      47.712us         0.00%      47.712us       5.964us             8  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 2.305s
+Self CUDA time total: 1.947s
+
+(APIServer pid=17524) INFO 11-09 22:02:00 [api_router.py:33] Profiler stopped.
+INFO:     127.0.0.1:65513 - "POST /stop_profile HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 22:02:07 [api_router.py:23] Starting profiler...
+USDT:2026-11-09 22:02:07 17781:17781 SyncActivityProfilerHandler.cpp:52] profiler_start
+(APIServer pid=17524) INFO 11-09 22:02:07 [api_router.py:25] Profiler started.
+INFO:     127.0.0.1:53778 - "POST /start_profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:24642 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40803 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58890 - "POST /collective_rpc HTTP/1.1" 200 OK
+(APIServer pid=17524) INFO 11-09 22:02:07 [api_router.py:31] Stopping profiler...
+USDT:2026-11-09 22:02:07 17781:17781 SyncActivityProfilerHandler.cpp:59] profiler_stop
+(APIServer pid=17524) INFO 11-09 22:02:07 [loggers.py:320] Engine 000: Avg prompt throughput: 98.2 tokens/s, Avg generation throughput: 1.6 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                   execute_context_0(0)_generation_1(1)         0.00%       0.000us         0.00%       0.000us       0.000us     105.961ms        64.34%     105.961ms       7.064ms            15  
+                 execute_context_1(982)_generation_0(0)         0.00%       0.000us         0.00%       0.000us       0.000us      79.560ms        48.31%      79.560ms      79.560ms             1  
+sm89_xmma_gemm_e4m3bf16_e4m3f32_f32_tn_n_tilesize32x...         0.00%       0.000us         0.00%       0.000us       0.000us      27.976ms        16.99%      27.976ms      29.141us           960  
+                                               aten::mm         0.48%       1.030ms         0.63%       1.337ms      33.429us      25.519ms        15.50%      25.519ms     637.980us            40  
+_ZN7cutlass13device_kernelINS_4gemm6kernel13GemmUniv...         0.00%       0.000us         0.00%       0.000us       0.000us      25.323ms        15.38%      25.323ms      52.757us           480  
+std::enable_if<!(false), void>::type internal::gemvx...         0.00%       0.000us         0.00%       0.000us       0.000us      25.308ms        15.37%      25.308ms       1.582ms            16  
+_ZN7cutlass13device_kernelINS_4gemm6kernel13GemmUniv...         0.00%       0.000us         0.00%       0.000us       0.000us      16.589ms        10.07%      16.589ms      34.560us           480  
+                                            aten::addmm         0.63%       1.351ms         0.90%       1.917ms      17.270us      13.818ms         8.39%      13.818ms     124.484us           111  
+                                vllm::flashinfer_mm_fp4         3.61%       7.726ms         4.35%       9.293ms     145.205us       9.725ms         5.90%       9.725ms     151.947us            64  
+_ZN7cutlass13device_kernelINS_4gemm6kernel13GemmUniv...         0.00%       0.000us         0.00%       0.000us       0.000us       9.725ms         5.90%       9.725ms     151.947us            64  
+                                _vllm_fa2_C::varlen_fwd         0.30%     641.277us         0.58%       1.248ms      35.652us       9.231ms         5.61%       9.231ms     263.744us            35  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us       8.829ms         5.36%       8.829ms     163.504us            54  
+void flash::flash_fwd_kernel<Flash_fwd_kernel_traits...         0.00%       0.000us         0.00%       0.000us       0.000us       8.683ms         5.27%       8.683ms     321.575us            27  
+                                          vllm::bmm_fp8         6.28%      13.423ms         7.23%      15.451ms     241.424us       8.024ms         4.87%       8.024ms     125.383us            64  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us       4.924ms         2.99%       4.924ms      86.393us            57  
+sm89_xmma_gemm_e4m3bf16_e4m3f32_f32_tn_n_tilesize128...         0.00%       0.000us         0.00%       0.000us       0.000us       4.745ms         2.88%       4.745ms     197.711us            24  
+        vllm::qwen_gdn_attention_core_fused_norm_packed         6.40%      13.689ms        10.02%      21.428ms     892.840us       3.989ms         2.42%       5.084ms     211.815us            24  
+sm89_xmma_gemm_e4m3bf16_e4m3f32_f32_tn_n_tilesize256...         0.00%       0.000us         0.00%       0.000us       0.000us       3.279ms         1.99%       3.279ms      81.986us            40  
+void flash::flash_fwd_splitkv_combine_kernel<Flash_f...         0.00%       0.000us         0.00%       0.000us       0.000us       2.633ms         1.60%       2.633ms      21.938us           120  
+void vllm::cvt_fp16_to_fp4<__nv_bfloat16, false, fal...         0.00%       0.000us         0.00%       0.000us       0.000us       2.418ms         1.47%       2.418ms       2.362us          1024  
+triton_red_fused__to_copy_add_clamp_fused_add_rms_no...         0.00%       0.000us         0.00%       0.000us       0.000us       2.193ms         1.33%       2.193ms       4.422us           496  
+fused_recurrent_gated_delta_rule_packed_decode_kerne...         0.00%       0.000us         0.00%       0.000us       0.000us       2.143ms         1.30%       2.143ms       5.953us           360  
+                                            aten::copy_         1.02%       2.189ms         2.06%       4.395ms       8.634us       1.629ms         0.99%       1.631ms       3.205us           509  
+triton_red_fused__to_copy_add_fused_add_rms_norm_sca...         0.00%       0.000us         0.00%       0.000us       0.000us       1.580ms         0.96%       1.580ms       3.087us           512  
+kernel_cutlass_kernel_flashinfergdn_kernelsdelta_rul...         0.00%       0.000us         0.00%       0.000us       0.000us       1.529ms         0.93%       1.529ms      63.689us            24  
+std::enable_if<!(false), void>::type internal::gemvx...         0.00%       0.000us         0.00%       0.000us       0.000us       1.455ms         0.88%       1.455ms       4.041us           360  
+     triton_poi_fused_mul_scaled_fp4_quant_silu_slice_2         0.00%       0.000us         0.00%       0.000us       0.000us       1.152ms         0.70%       1.152ms       2.250us           512  
+kernel_cutlass_kernel_flashinfergdn_kernelsdelta_rul...         0.00%       0.000us         0.00%       0.000us       0.000us       1.006ms         0.61%       1.006ms      41.898us            24  
+void flash::flash_fwd_splitkv_kernel<Flash_fwd_kerne...         0.00%       0.000us         0.00%       0.000us       0.000us     996.202us         0.60%     996.202us       8.302us           120  
+                           _causal_conv1d_update_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     942.270us         0.57%     942.270us       2.617us           360  
+                                        Memset (Device)         0.00%       0.000us         0.00%       0.000us       0.000us     891.063us         0.54%     891.063us       0.877us          1016  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us     799.691us         0.49%     799.691us       8.078us            99  
+                                  layer_norm_fwd_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     782.633us         0.48%     782.633us       2.038us           384  
+                                aten::native_layer_norm         0.17%     371.950us         0.44%     931.609us      16.938us     653.737us         0.40%     653.737us      11.886us            55  
+void at::native::(anonymous namespace)::vectorized_l...         0.00%       0.000us         0.00%       0.000us       0.000us     653.737us         0.40%     653.737us      11.886us            55  
+triton_poi_fused__to_copy_clamp_mul_reciprocal_view_...         0.00%       0.000us         0.00%       0.000us       0.000us     580.415us         0.35%     580.415us       1.511us           384  
+     triton_poi_fused_mul_scaled_fp4_quant_silu_slice_2         0.14%     299.348us         0.20%     428.372us      13.387us     572.295us         0.35%     572.295us      17.884us            32  
+void flash::flash_fwd_splitkv_kernel<Flash_fwd_kerne...         0.00%       0.000us         0.00%       0.000us       0.000us     548.518us         0.33%     548.518us      68.565us             8  
+                     _fused_qk_rmsnorm_rope_gate_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     541.254us         0.33%     541.254us       4.229us           128  
+                                         ApplyRotaryEmb         0.68%       1.464ms         0.78%       1.676ms      62.079us     535.975us         0.33%     535.975us      19.851us            27  
+                                          rotary_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     535.975us         0.33%     535.975us      19.851us            27  
+                                             aten::gelu         0.07%     154.393us         0.12%     252.623us       9.022us     463.528us         0.28%     463.528us      16.555us            28  
+triton_red_fused__to_copy_add_clamp_fused_add_rms_no...         0.20%     422.930us         0.26%     556.189us      17.942us     457.963us         0.28%     457.963us      14.773us            31  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     457.544us         0.28%     457.544us      16.946us            27  
+                                   _C::scaled_fp4_quant         0.18%     376.234us         0.32%     679.410us      10.616us     437.162us         0.27%     437.162us       6.831us            64  
+triton_red_fused__to_copy_add_fused_add_rms_norm_sca...         0.19%     405.206us         0.26%     549.758us      17.180us     431.813us         0.26%     431.813us      13.494us            32  
+                                            aten::index         0.47%       1.011ms         0.93%       1.990ms      26.893us     412.034us         0.25%     449.477us       6.074us            74  
+                         Memcpy HtoD (Pinned -> Device)         0.00%       0.000us         0.00%       0.000us       0.000us     381.828us         0.23%     381.828us       8.485us            45  
+kernel_cutlass_kernel_flashinfergdn_kernelsdelta_rul...         0.00%       0.000us         0.00%       0.000us       0.000us     380.582us         0.23%     380.582us      15.858us            24  
+                              _causal_conv1d_fwd_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     369.926us         0.22%     369.926us      15.414us            24  
+                               triton_poi_fused_zeros_4         0.00%       0.000us         0.00%       0.000us       0.000us     365.828us         0.22%     365.828us       0.994us           368  
+                                              aten::add         0.15%     311.374us         0.24%     503.027us       8.825us     357.030us         0.22%     357.030us       6.264us            57  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     357.030us         0.22%     357.030us       6.491us            55  
+void vllm::reshape_and_cache_flash_kernel<__nv_bfloa...         0.00%       0.000us         0.00%       0.000us       0.000us     320.258us         0.19%     320.258us       2.502us           128  
+                                _fused_post_conv_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     274.818us         0.17%     274.818us      11.451us            24  
+void at::native::index_elementwise_kernel<128, 4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     252.706us         0.15%     252.706us       6.318us            40  
+                         Memcpy DtoD (Device -> Device)         0.00%       0.000us         0.00%       0.000us       0.000us     251.367us         0.15%     251.367us       2.440us           103  
+triton_poi_fused__to_copy_clamp_mul_reciprocal_sigmo...         0.00%       0.000us         0.00%       0.000us       0.000us     233.086us         0.14%     233.086us       1.821us           128  
+                                  _gumbel_sample_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     223.012us         0.14%     223.012us      13.938us            16  
+kernel_cutlass_kernel_flashinfergdn_kernelsdelta_rul...         0.00%       0.000us         0.00%       0.000us       0.000us     216.899us         0.13%     216.899us       9.037us            24  
+                                 aten::_index_put_impl_         0.18%     375.930us         0.60%       1.290ms      26.326us     179.329us         0.11%     296.163us       6.044us            49  
+                   _fused_qk_rmsnorm_rope_gate_kernel_0         0.09%     190.166us         0.11%     230.610us      28.826us     166.819us         0.10%     166.819us      20.852us             8  
+void at::native::index_elementwise_kernel<128, 4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     163.041us         0.10%     163.041us       6.793us            24  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us     161.504us         0.10%     161.504us       6.729us            24  
+                                          memcpy32_post         0.00%       0.000us         0.00%       0.000us       0.000us     143.139us         0.09%     143.139us       1.060us           135  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us     138.980us         0.08%     138.980us       1.579us            88  
+void at::native::index_elementwise_kernel<128, 4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     116.513us         0.07%     116.513us       6.473us            18  
+triton_poi_fused__to_copy_clamp_mul_reciprocal_view_...         0.14%     294.258us         0.18%     385.770us      16.074us     114.785us         0.07%     114.785us       4.783us            24  
+                               triton_poi_fused_zeros_4         0.10%     214.216us         0.14%     298.650us      12.985us      91.650us         0.06%      91.650us       3.985us            23  
+                                           _bias_kernel         0.00%       0.000us         0.00%       0.000us       0.000us      81.920us         0.05%      81.920us       5.120us            16  
+                                     aten::masked_fill_         0.09%     184.473us         0.15%     316.938us      13.206us      76.898us         0.05%      76.898us       3.204us            24  
+void at::native::elementwise_kernel<128, 2, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us      76.898us         0.05%      76.898us       3.204us            24  
+triton_poi_fused__to_copy_clamp_mul_reciprocal_sigmo...         0.05%     104.422us         0.07%     141.081us      17.635us      72.545us         0.04%      72.545us       9.068us             8  
+                                           aten::argmax         0.08%     179.984us         0.12%     249.772us      15.611us      64.386us         0.04%      64.386us       4.024us            16  
+void at::native::reduce_kernel<512, 1, at::native::R...         0.00%       0.000us         0.00%       0.000us       0.000us      64.386us         0.04%      64.386us       4.024us            16  
+                            _gather_block_tables_kernel         0.00%       0.000us         0.00%       0.000us       0.000us      59.266us         0.04%      59.266us       3.704us            16  
+                                    _post_update_kernel         0.00%       0.000us         0.00%       0.000us       0.000us      57.216us         0.03%      57.216us       3.576us            16  
+                                            aten::fill_         0.19%     416.155us         0.52%       1.108ms       7.540us      54.562us         0.03%      54.562us       0.371us           147  
+void cublasLt::splitKreduce_kernel<32, 16, int, __nv...         0.00%       0.000us         0.00%       0.000us       0.000us      49.409us         0.03%      49.409us       2.059us            24  
+                  _C_cache_ops::reshape_and_cache_flash         0.03%      71.165us         0.05%     113.984us      14.248us      47.809us         0.03%      47.809us       5.976us             8  
+                         _prepare_rope_positions_kernel         0.00%       0.000us         0.00%       0.000us       0.000us      47.808us         0.03%      47.808us       2.988us            16  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us      46.177us         0.03%      46.177us       2.886us            16  
+                          _compute_slot_mappings_kernel         0.00%       0.000us         0.00%       0.000us       0.000us      45.857us         0.03%      45.857us       2.866us            16  
+triton_red_fused__to_copy_add_clamp_mul_reciprocal_r...         0.00%       0.000us         0.00%       0.000us       0.000us      44.482us         0.03%      44.482us       2.780us            16  
+               _combine_sampled_and_draft_tokens_kernel         0.00%       0.000us         0.00%       0.000us       0.000us      43.265us         0.03%      43.265us       2.704us            16  
+void at::native::index_elementwise_kernel<128, 4, at...         0.00%       0.000us         0.00%       0.000us       0.000us      42.815us         0.03%      42.815us       2.676us            16  
+                   _get_num_sampled_and_rejected_kernel         0.00%       0.000us         0.00%       0.000us       0.000us      42.465us         0.03%      42.465us       2.654us            16  
+triton_red_fused__to_copy_add_fused_add_rms_norm_vie...         0.00%       0.000us         0.00%       0.000us       0.000us      41.248us         0.03%      41.248us       2.578us            16  
+                                              aten::exp         0.07%     158.059us         0.11%     241.514us      10.063us      38.945us         0.02%      38.945us       1.623us            24  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us      38.945us         0.02%      38.945us       1.623us            24  
+                                           aten::gather         0.08%     168.014us         0.12%     249.927us      14.702us      37.213us         0.02%      37.213us       2.189us            17  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us      37.089us         0.02%      37.089us       1.060us            35  
+                                      aten::bitwise_not         0.07%     140.202us         0.11%     231.834us       9.660us      33.602us         0.02%      33.602us       1.400us            24  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us      33.602us         0.02%      33.602us       1.400us            24  
+void at::native::_scatter_gather_elementwise_kernel<...         0.00%       0.000us         0.00%       0.000us       0.000us      31.325us         0.02%      31.325us       1.958us            16  
+                                     aten::index_select         0.07%     152.616us         0.15%     325.890us      20.368us      28.706us         0.02%      34.594us       2.162us            16  
+void at::native::(anonymous namespace)::indexSelectS...         0.00%       0.000us         0.00%       0.000us       0.000us      28.706us         0.02%      28.706us       1.914us            15  
+                         Memcpy DtoH (Device -> Pinned)         0.00%       0.000us         0.00%       0.000us       0.000us      27.746us         0.02%      27.746us       0.867us            32  
+                                    _apply_write_kernel         0.00%       0.000us         0.00%       0.000us       0.000us      25.824us         0.02%      25.824us       4.304us             6  
+                           _prepare_pos_seq_lens_kernel         0.00%       0.000us         0.00%       0.000us       0.000us      21.504us         0.01%      21.504us       1.344us            16  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 213.782ms
+Self CUDA time total: 164.691ms
+
+(APIServer pid=17524) INFO 11-09 22:02:08 [api_router.py:33] Profiler stopped.
+INFO:     127.0.0.1:56540 - "POST /stop_profile HTTP/1.1" 200 OK
+(EngineCore pid=17781) INFO 11-09 22:02:13 [core.py:1409] [shutdown] EngineCore: trigger received signal=SIGTERM
+(APIServer pid=17524) INFO 11-09 22:02:13 [launcher.py:128] [shutdown] API server: shutdown triggered
+(EngineCore pid=17781) INFO 11-09 22:02:13 [core.py:1558] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=17781) INFO 11-09 22:02:13 [core.py:1589] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=17781) INFO 11-09 22:02:13 [core.py:1422] [shutdown] EngineCore: exiting busy loop
+(APIServer pid=17524) INFO 11-09 22:02:13 [launcher.py:144] [shutdown] API server: stopping engine client mode=abort timeout=0s
+(EngineCore pid=17781) INFO 11-09 22:02:13 [wrapper.py:165] Shutting down profiler
+(APIServer pid=17524) INFO 11-09 22:02:13 [core_client.py:762] [shutdown] MPClient: start timeout=0s
+(APIServer pid=17524) INFO 11-09 22:02:13 [core_client.py:764] [shutdown] MPClient: stopping engine manager
+(APIServer pid=17524) INFO 11-09 22:02:13 [utils.py:638] [shutdown] Process manager: send sigterm to process EngineCore
+(APIServer pid=17524) WARNING 11-09 22:02:13 [utils.py:658] [shutdown] Process manager: force killing remaining processes count=1
+(APIServer pid=17524) WARNING 11-09 22:02:13 [utils.py:663] [shutdown] Process manager: force killing remaining process EngineCore pid 17781
+(APIServer pid=17524) INFO 11-09 22:02:13 [core_client.py:766] [shutdown] MPClient: engine manager stopped
+(APIServer pid=17524) INFO 11-09 22:02:13 [core_client.py:767] [shutdown] MPClient: cleaning up background resources
+(APIServer pid=17524) INFO 11-09 22:02:13 [core_client.py:769] [shutdown] MPClient: complete
+(APIServer pid=17524) INFO 11-09 22:02:13 [launcher.py:153] [shutdown] API server: engine client stopped
+(APIServer pid=17524) INFO 11-09 22:02:13 [launcher.py:156] [shutdown] API server: signalling HTTP server shutdown
+(APIServer pid=17524) INFO 11-09 22:02:13 [launcher.py:178] [shutdown] API server: shutting down FastAPI HTTP server
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+/home/marimo/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
