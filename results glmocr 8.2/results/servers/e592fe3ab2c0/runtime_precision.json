@@ -1,0 +1,5002 @@
+[
+  {
+    "pid": 14167,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "kv_cache_dtype": "torch.bfloat16",
+    "capability": [
+      12,
+      0
+    ],
+    "modules": [
+      {
+        "scope": "target",
+        "name": "visual.blocks.0.attn.qkv",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.0.attn.proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.0.mlp.gate_up_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.0.mlp.down_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              4096
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.1.attn.qkv",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.1.attn.proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.1.mlp.gate_up_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.1.mlp.down_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              4096
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.2.attn.qkv",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.2.attn.proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.2.mlp.gate_up_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.2.mlp.down_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              4096
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.3.attn.qkv",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.3.attn.proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.3.mlp.gate_up_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.3.mlp.down_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              4096
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.4.attn.qkv",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.4.attn.proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.4.mlp.gate_up_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.4.mlp.down_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              4096
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.5.attn.qkv",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.5.attn.proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.5.mlp.gate_up_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.5.mlp.down_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              4096
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.6.attn.qkv",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.6.attn.proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.6.mlp.gate_up_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.6.mlp.down_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              4096
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.7.attn.qkv",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.7.attn.proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.7.mlp.gate_up_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.7.mlp.down_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              4096
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.8.attn.qkv",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.8.attn.proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.8.mlp.gate_up_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.8.mlp.down_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              4096
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.9.attn.qkv",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.9.attn.proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.9.mlp.gate_up_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.9.mlp.down_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              4096
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.10.attn.qkv",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.10.attn.proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.10.mlp.gate_up_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.10.mlp.down_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              4096
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.11.attn.qkv",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.11.attn.proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.11.mlp.gate_up_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.11.mlp.down_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              4096
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.12.attn.qkv",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.12.attn.proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.12.mlp.gate_up_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.12.mlp.down_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              4096
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.13.attn.qkv",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.13.attn.proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.13.mlp.gate_up_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.13.mlp.down_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              4096
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.14.attn.qkv",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.14.attn.proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.14.mlp.gate_up_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.14.mlp.down_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              4096
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.15.attn.qkv",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.15.attn.proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.15.mlp.gate_up_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.15.mlp.down_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              4096
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.16.attn.qkv",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.16.attn.proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.16.mlp.gate_up_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.16.mlp.down_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              4096
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.17.attn.qkv",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.17.attn.proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.17.mlp.gate_up_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.17.mlp.down_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              4096
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.18.attn.qkv",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.18.attn.proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.18.mlp.gate_up_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.18.mlp.down_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              4096
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.19.attn.qkv",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.19.attn.proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.19.mlp.gate_up_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.19.mlp.down_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              4096
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.20.attn.qkv",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.20.attn.proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.20.mlp.gate_up_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.20.mlp.down_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              4096
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.21.attn.qkv",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.21.attn.proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.21.mlp.gate_up_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.21.mlp.down_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              4096
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.22.attn.qkv",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.22.attn.proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.22.mlp.gate_up_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.22.mlp.down_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              4096
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.23.attn.qkv",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              3072
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.23.attn.proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.23.mlp.gate_up_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192,
+              1024
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              8192
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.blocks.23.mlp.down_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024,
+              4096
+            ]
+          },
+          "bias": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1024
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.merger.proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1536,
+              1536
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.merger.gate_up_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              9216,
+              1536
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "visual.merger.down_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1536,
+              4608
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.embed_tokens",
+        "group": "protected",
+        "method": "UnquantizedEmbeddingMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              59392,
+              1536
+            ]
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.0.self_attn.qkv_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              4096
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.0.self_attn.o_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              2048,
+              1536
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.0.mlp.gate_up_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              9216,
+              768
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              9216,
+              96
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.0.mlp.down_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              1536,
+              2304
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              288
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.1.self_attn.qkv_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              4096
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.1.self_attn.o_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              2048,
+              1536
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.1.mlp.gate_up_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              9216,
+              768
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              9216,
+              96
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.1.mlp.down_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              1536,
+              2304
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              288
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.2.self_attn.qkv_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              4096
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.2.self_attn.o_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              2048,
+              1536
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.2.mlp.gate_up_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              9216,
+              768
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              9216,
+              96
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.2.mlp.down_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              1536,
+              2304
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              288
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.3.self_attn.qkv_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              4096
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.3.self_attn.o_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              2048,
+              1536
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.3.mlp.gate_up_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              9216,
+              768
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              9216,
+              96
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.3.mlp.down_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              1536,
+              2304
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              288
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.4.self_attn.qkv_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              4096
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.4.self_attn.o_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              2048,
+              1536
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.4.mlp.gate_up_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              9216,
+              768
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              9216,
+              96
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.4.mlp.down_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              1536,
+              2304
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              288
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.5.self_attn.qkv_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              4096
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.5.self_attn.o_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              2048,
+              1536
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.5.mlp.gate_up_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              9216,
+              768
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              9216,
+              96
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.5.mlp.down_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              1536,
+              2304
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              288
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.6.self_attn.qkv_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              4096
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.6.self_attn.o_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              2048,
+              1536
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.6.mlp.gate_up_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              9216,
+              768
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              9216,
+              96
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.6.mlp.down_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              1536,
+              2304
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              288
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.7.self_attn.qkv_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              4096
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.7.self_attn.o_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              2048,
+              1536
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.7.mlp.gate_up_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              9216,
+              768
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              9216,
+              96
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.7.mlp.down_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              1536,
+              2304
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              288
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.8.self_attn.qkv_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              4096
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.8.self_attn.o_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              2048,
+              1536
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.8.mlp.gate_up_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              9216,
+              768
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              9216,
+              96
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.8.mlp.down_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              1536,
+              2304
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              288
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.9.self_attn.qkv_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              4096
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.9.self_attn.o_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              2048,
+              1536
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.9.mlp.gate_up_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              9216,
+              768
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              9216,
+              96
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.9.mlp.down_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              1536,
+              2304
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              288
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.10.self_attn.qkv_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              4096
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.10.self_attn.o_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              2048,
+              1536
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.10.mlp.gate_up_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              9216,
+              768
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              9216,
+              96
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.10.mlp.down_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              1536,
+              2304
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              288
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.11.self_attn.qkv_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              4096
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.11.self_attn.o_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              2048,
+              1536
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.11.mlp.gate_up_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              9216,
+              768
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              9216,
+              96
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.11.mlp.down_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              1536,
+              2304
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              288
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.12.self_attn.qkv_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              4096
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.12.self_attn.o_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              2048,
+              1536
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.12.mlp.gate_up_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              9216,
+              768
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              9216,
+              96
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.12.mlp.down_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              1536,
+              2304
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              288
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.13.self_attn.qkv_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              4096
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.13.self_attn.o_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              2048,
+              1536
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.13.mlp.gate_up_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              9216,
+              768
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              9216,
+              96
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.13.mlp.down_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              1536,
+              2304
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              288
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.14.self_attn.qkv_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              4096
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.14.self_attn.o_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              2048,
+              1536
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.14.mlp.gate_up_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              9216,
+              768
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              9216,
+              96
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.14.mlp.down_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              1536,
+              2304
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              288
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.15.self_attn.qkv_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              4096
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.15.self_attn.o_proj",
+        "group": "A",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferFP8ScaledMMLinearKernel",
+        "quant_spec": "fp8_per_tensor_static",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              2048,
+              1536
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.15.mlp.gate_up_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              9216,
+              768
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              9216,
+              96
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.model.layers.15.mlp.down_proj",
+        "group": "D",
+        "method": "ModelOptLinearMethod",
+        "quantized": true,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "FlashInferCutlassNvFp4LinearKernel",
+        "quant_spec": "QuantKey(u8,scale(f8e4m3fn,static,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric)",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.uint8",
+            "shape": [
+              1536,
+              2304
+            ]
+          },
+          "weight_scale": {
+            "dtype": "torch.float8_e4m3fn",
+            "shape": [
+              1536,
+              288
+            ]
+          },
+          "weight_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "input_global_scale_inv": {
+            "dtype": "torch.float32",
+            "shape": []
+          },
+          "alpha": {
+            "dtype": "torch.float32",
+            "shape": []
+          }
+        }
+      },
+      {
+        "scope": "target",
+        "name": "language_model.lm_head",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              59392,
+              1536
+            ]
+          }
+        }
+      },
+      {
+        "scope": "mtp",
+        "name": "model.layers.16.shared_head.head",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              59392,
+              1536
+            ]
+          }
+        }
+      },
+      {
+        "scope": "mtp",
+        "name": "model.layers.16.mtp_block.self_attn.qkv_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              4096,
+              1536
+            ]
+          }
+        }
+      },
+      {
+        "scope": "mtp",
+        "name": "model.layers.16.mtp_block.self_attn.o_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1536,
+              2048
+            ]
+          }
+        }
+      },
+      {
+        "scope": "mtp",
+        "name": "model.layers.16.mtp_block.mlp.gate_up_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              9216,
+              1536
+            ]
+          }
+        }
+      },
+      {
+        "scope": "mtp",
+        "name": "model.layers.16.mtp_block.mlp.down_proj",
+        "group": "protected",
+        "method": "UnquantizedLinearMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1536,
+              4608
+            ]
+          }
+        }
+      },
+      {
+        "scope": "mtp",
+        "name": "model.embed_tokens",
+        "group": "protected",
+        "method": "UnquantizedEmbeddingMethod",
+        "quantized": false,
+        "kv_cache_adapter": false,
+        "module_cache_dtype": null,
+        "kernel": "NoneType",
+        "quant_spec": "not applicable",
+        "parameters": {
+          "weight": {
+            "dtype": "torch.bfloat16",
+            "shape": [
+              59392,
+              1536
+            ]
+          }
+        }
+      }
+    ],
+    "mtp_found": true
+  }
+]
