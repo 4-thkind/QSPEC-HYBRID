@@ -1,0 +1,6 @@
+{
+  "state": "partial",
+  "mode": "fam_exaone",
+  "stage": "Finished with 6 job(s) not done: ['X0:K0:fam', 'X0:K2:fam', 'X1:K2:fam', 'X1:K0:fam', 'XF1:K0:fam', 'XF1:K2:fam']",
+  "saved_records": 32
+}
