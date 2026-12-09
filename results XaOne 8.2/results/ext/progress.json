@@ -1,0 +1,32 @@
+{
+  "X0:K0:fam": {
+    "state": "failed",
+    "time": 1794375947.209799,
+    "error": "gate X0 K=0: FAIL | textvqa 0.00 cap 88% FAIL | chartqa 0.00 cap 100% FAIL | mmstar 0.25 cap 75% FAIL | omnidoc_ocr 0.96 cap 62% FAIL"
+  },
+  "X0:K2:fam": {
+    "state": "failed",
+    "time": 1794375947.8878403,
+    "error": "skipped by the quality gate: gate X0 K=0: FAIL | textvqa 0.00 cap 88% FAIL | chartqa 0.00 cap 100% FAIL | mmstar 0.25 cap 75% FAIL | omnidoc_ocr 0.96 cap 62% FAIL"
+  },
+  "X1:K2:fam": {
+    "state": "failed",
+    "time": 1794375947.8893235,
+    "error": "skipped by the quality gate: gate X0 K=0: FAIL | textvqa 0.00 cap 88% FAIL | chartqa 0.00 cap 100% FAIL | mmstar 0.25 cap 75% FAIL | omnidoc_ocr 0.96 cap 62% FAIL"
+  },
+  "X1:K0:fam": {
+    "state": "failed",
+    "time": 1794375947.890555,
+    "error": "skipped by the quality gate: gate X0 K=0: FAIL | textvqa 0.00 cap 88% FAIL | chartqa 0.00 cap 100% FAIL | mmstar 0.25 cap 75% FAIL | omnidoc_ocr 0.96 cap 62% FAIL"
+  },
+  "XF1:K0:fam": {
+    "state": "failed",
+    "time": 1794375947.8923178,
+    "error": "skipped by the quality gate: gate X0 K=0: FAIL | textvqa 0.00 cap 88% FAIL | chartqa 0.00 cap 100% FAIL | mmstar 0.25 cap 75% FAIL | omnidoc_ocr 0.96 cap 62% FAIL"
+  },
+  "XF1:K2:fam": {
+    "state": "failed",
+    "time": 1794375947.893659,
+    "error": "skipped by the quality gate: gate X0 K=0: FAIL | textvqa 0.00 cap 88% FAIL | chartqa 0.00 cap 100% FAIL | mmstar 0.25 cap 75% FAIL | omnidoc_ocr 0.96 cap 62% FAIL"
+  }
+}
