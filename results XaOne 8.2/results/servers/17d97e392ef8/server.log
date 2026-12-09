@@ -1,0 +1,350 @@
+(APIServer pid=3422) INFO 11-11 05:26:39 [api_utils.py:347] 
+(APIServer pid=3422) INFO 11-11 05:26:39 [api_utils.py:347]        █     █     █▄   ▄█
+(APIServer pid=3422) INFO 11-11 05:26:39 [api_utils.py:347]  ▄▄ ▄█ █     █     █ ▀▄▀ █  version 0.31.0
+(APIServer pid=3422) INFO 11-11 05:26:39 [api_utils.py:347]   █▄█▀ █     █     █     █  model   /home/marimo/.cache/huggingface/hub/models--LGAI-EXAONE--EXAONE-4.5-33B/snapshots/570aa4b15a4f45ba1133072b45f50198f6e3b4fd
+(APIServer pid=3422) INFO 11-11 05:26:39 [api_utils.py:347]    ▀▀  ▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀
+(APIServer pid=3422) INFO 11-11 05:26:39 [api_utils.py:347] 
+(APIServer pid=3422) INFO 11-11 05:26:39 [api_utils.py:286] non-default args: {'model_tag': '/home/marimo/.cache/huggingface/hub/models--LGAI-EXAONE--EXAONE-4.5-33B/snapshots/570aa4b15a4f45ba1133072b45f50198f6e3b4fd', 'enable_per_request_metrics': True, 'host': '127.0.0.1', 'port': 46054, 'model': '/home/marimo/.cache/huggingface/hub/models--LGAI-EXAONE--EXAONE-4.5-33B/snapshots/570aa4b15a4f45ba1133072b45f50198f6e3b4fd', 'dtype': 'bfloat16', 'seed': 20261018, 'max_model_len': 16384, 'served_model_name': ['qspec'], 'worker_extension_cls': 'qspec_hybrid.audit.PrecisionAudit', 'gpu_memory_utilization': 0.9, 'kv_cache_memory_bytes': 8589934592, 'enable_prefix_caching': False, 'limit_mm_per_prompt': {'image': 1, 'video': 0}, 'mm_processor_kwargs': {'max_pixels': 1003520, 'min_pixels': 65536}, 'mm_processor_cache_gb': 0.0, 'max_num_seqs': 1, 'async_scheduling': False, 'profiler_config': ProfilerConfig(profiler='torch', torch_profiler_dir='/marimo/qspec_hybrid_project_241f15ff/results/ext/traces', torch_profiler_activities=None, proton_profiler_dir='', proton_context='shadow', proton_data='tree', proton_backend=None, proton_mode=None, proton_hook=None, proton_output_format=None, proton_graph_attribution=False, torch_profiler_with_stack=False, torch_profiler_with_flops=False, torch_profiler_use_gzip=True, torch_profiler_dump_cuda_time_total=True, torch_profiler_record_shapes=False, torch_profiler_with_memory=False, capture_torch_profiler=False, detailed_trace_annotation=False, ignore_frontend=True, delay_iterations=0, max_iterations=0, warmup_iterations=0, active_iterations=5, wait_iterations=0)}
+(APIServer pid=3422) INFO 11-11 05:26:50 [model.py:699] Resolved architecture: Exaone4_5_ForConditionalGeneration
+(APIServer pid=3422) INFO 11-11 05:26:50 [model.py:2109] Using max model len 16384
+(APIServer pid=3422) INFO 11-11 05:26:51 [scheduler.py:308] Chunked prefill is enabled with max_num_batched_tokens=8192.
+(APIServer pid=3422) INFO 11-11 05:26:51 [kernel.py:408] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(APIServer pid=3422) WARNING 11-11 05:26:52 [multimodal.py:543] mm_device_do_normalize is enabled; ignoring per-request mm_processor_kwargs['do_normalize'].
+(APIServer pid=3422) WARNING 11-11 05:26:52 [multimodal.py:543] mm_device_do_normalize is enabled; ignoring per-request mm_processor_kwargs['do_rescale'].
+(APIServer pid=3422) INFO 11-11 05:27:03 [base.py:255] Multi-modal warmup completed in 6.918s
+(EngineCore pid=3588) INFO 11-11 05:27:04 [core.py:129] Initializing a V1 LLM engine (v0.31.0) with config: model='/home/marimo/.cache/huggingface/hub/models--LGAI-EXAONE--EXAONE-4.5-33B/snapshots/570aa4b15a4f45ba1133072b45f50198f6e3b4fd', speculative_config=None, tokenizer='/home/marimo/.cache/huggingface/hub/models--LGAI-EXAONE--EXAONE-4.5-33B/snapshots/570aa4b15a4f45ba1133072b45f50198f6e3b4fd', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=16384, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=False, aux_output_config=AuxOutputConfig(enable_return_routed_experts=False, max_bytes=None), kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, per_request_spec_decode_metrics='none', kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=20261018, served_model_name=qspec, enable_prefix_caching=False, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'ir_enable_torch_wrap': True, 'splitting_ops': ['vllm::unified_attention_with_output', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::qwen4_exp_ple_short_conv', 'vllm::qwen4_exp_qsa_with_output', 'vllm::linear_attention', 'vllm::qwen_gdn_attention_core', 'vllm::qwen_gdn_attention_core_fused_norm_packed', 'vllm::gdn_attention_core_xpu', 'vllm::olmo_hybrid_gdn_full_forward', 'vllm::sparse_attn_indexer', 'vllm::rocm_aiter_sparse_attn_indexer', 'vllm::deepseek_v4_attention', 'vllm::hpc_rope_norm_forward', 'vllm::unified_kv_cache_update', 'vllm::unified_mla_kv_cache_update'], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'compile_sizes': [], 'compile_ranges_endpoints': [8192], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 2, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native']), enable_flashinfer_autotune=True, enable_cutedsl_warmup=True, enable_jit_warmup=True, moe_backend='auto', sparse_indexer_topk_backend='auto', linear_backend='auto', linear_backend_per_quant=None)
+(EngineCore pid=3588) INFO 11-11 05:27:06 [worker_base.py:310] Injected <class 'qspec_hybrid.audit.PrecisionAudit'> into <class 'vllm.v1.worker.gpu_worker.Worker'> for extended collective_rpc calls ['qspec_audit', 'qspec_memory', 'qspec_profile_begin', 'qspec_profile_end', 'qspec_reset_memory']
+(EngineCore pid=3588) INFO 11-11 05:27:06 [parallel_state.py:1825] world_size=1 rank=0 local_rank=0 distributed_init_method=file:///tmp/vllm_dist_76b26669fcfe4018adc98957700e98df backend=nccl
+(EngineCore pid=3588) INFO 11-11 05:27:06 [parallel_state.py:2269] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, ETP rank 0, EP rank N/A, EPLB rank N/A
+(EngineCore pid=3588) INFO 11-11 05:27:06 [gpu_worker.py:479] Using V2 Model Runner
+(EngineCore pid=3588) INFO 11-11 05:27:07 [model_runner.py:375] Loading model from scratch...
+(EngineCore pid=3588) INFO 11-11 05:27:07 [cuda.py:585] Using backend AttentionBackendEnum.FLASH_ATTN for vit attention
+(EngineCore pid=3588) INFO 11-11 05:27:07 [mm_encoder_attention.py:372] Using AttentionBackendEnum.FLASH_ATTN for MMEncoderAttention.
+(EngineCore pid=3588) INFO 11-11 05:27:09 [cuda.py:526] Using FLASH_ATTN attention backend out of potential backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION'].
+(EngineCore pid=3588) INFO 11-11 05:27:09 [flash_attn.py:1167] Using FlashAttention version 2
+(EngineCore pid=3588) INFO 11-11 05:27:10 [weight_utils.py:1063] Filesystem type for checkpoints: OVERLAY. Checkpoint size: 63.98 GiB. Available RAM: 153.85 GiB.
+(EngineCore pid=3588) INFO 11-11 05:27:10 [weight_utils.py:1086] Auto-prefetch is disabled because the filesystem (OVERLAY) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.
+Loading safetensors checkpoint shards:   0% Completed | 0/2 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:  50% Completed | 1/2 [00:07<00:07,  7.61s/it]
+Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:09<00:00,  4.49s/it]
+Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:09<00:00,  4.96s/it]
+
+(EngineCore pid=3588) INFO 11-11 05:27:20 [default_loader.py:484] Loading weights took 9.94 seconds
+(EngineCore pid=3588) INFO 11-11 05:27:20 [model_runner.py:407] Model loading took 63.17 GiB memory and 13.313177 seconds
+(EngineCore pid=3588) INFO 11-11 05:27:20 [topk_topp_sampler.py:124] Using FlashInfer for top-p & top-k sampling.
+(EngineCore pid=3588) WARNING 11-11 05:27:20 [torch_utils.py:274] OMP_NUM_THREADS=20 is set; leaving Torch threads at 20 for serving. Multi-threaded torch CPU ops during serving can degrade performance through spin-wait contention and cgroup CPU-quota throttling.
+(EngineCore pid=3588) INFO 11-11 05:27:20 [utils.py:343] Using LBNHC KV cache layout.
+(EngineCore pid=3588) WARNING 11-11 05:27:21 [multimodal.py:543] mm_device_do_normalize is enabled; ignoring per-request mm_processor_kwargs['do_normalize'].
+(EngineCore pid=3588) WARNING 11-11 05:27:21 [multimodal.py:543] mm_device_do_normalize is enabled; ignoring per-request mm_processor_kwargs['do_rescale'].
+(EngineCore pid=3588) INFO 11-11 05:27:24 [encoder_runner.py:131] Encoder cache will be initialized with a budget of 8192 tokens, and profiled with 1 image items of the maximum feature size.
+(EngineCore pid=3588) INFO 11-11 05:27:51 [backends.py:1090] Using cache directory: /marimo/qspec_hybrid_project_241f15ff/.cache/vllm/85a89adb8ec9f95b479f5e10/torch_compile_cache/6318e545a2/rank_0_0/backbone for vLLM's torch.compile
+(EngineCore pid=3588) INFO 11-11 05:27:51 [backends.py:1151] Dynamo bytecode transform time: 10.62 s
+(EngineCore pid=3588) INFO 11-11 05:28:15 [backends.py:391] Compiling a graph for compile range (1, 8192) takes 23.28 s
+(EngineCore pid=3588) INFO 11-11 05:28:21 [backends.py:916] collected artifacts: 65 entries, 5 artifacts, 11489301 bytes total
+(EngineCore pid=3588) INFO 11-11 05:28:21 [decorators.py:717] saved AOT compiled function to /marimo/qspec_hybrid_project_241f15ff/.cache/vllm/85a89adb8ec9f95b479f5e10/torch_compile_cache/torch_aot_compile/c3e9d2ae6592ff77459db6e402919245504945b154d1e413aaafdda89cd18797/rank_0_0/model
+(EngineCore pid=3588) INFO 11-11 05:28:21 [monitor.py:53] torch.compile took 40.30 s in total
+(EngineCore pid=3588) INFO 11-11 05:28:22 [monitor.py:81] Initial profiling/warmup run took 1.45 s
+(EngineCore pid=3588) INFO 11-11 05:28:23 [gpu_worker.py:603] Initial free memory 94.43 GiB, reserved 8.0 GiB memory for KV Cache as specified by kv_cache_memory_bytes config and skipped memory profiling. This does not respect the gpu_memory_utilization config. Only use kv_cache_memory_bytes config when you want manual control of KV cache memory size. If OOM'ed, check the difference of initial free memory between the current run and the previous run where kv_cache_memory_bytes is suggested and update it correspondingly.
+(EngineCore pid=3588) INFO 11-11 05:28:23 [kv_cache_utils.py:2464] GPU KV cache size: 40,293 tokens, Maximum concurrency for 16,384 tokens per request: 2.46x
+(EngineCore pid=3588) INFO 11-11 05:28:23 [kernel_warmup.py:172] JIT kernel warmup starting.
+(EngineCore pid=3588) INFO 11-11 05:28:23 [kernel_warmup.py:185] JIT kernel warmup finished in 0.00s.
+(EngineCore pid=3588) INFO 11-11 05:28:24 [kernel_warmup.py:437] Using FlashInfer autotune cache file: /marimo/qspec_hybrid_project_241f15ff/.cache/vllm/85a89adb8ec9f95b479f5e10/flashinfer_autotune_cache/0.7.0.post1/120f/58147225cd7648929c1c075c1cb4823375f19ca81fe3d2d524a251e105e67aaa/autotune_configs.json
+2026-11-11 05:28:24,382 - INFO - autotuner.py:1046 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+(EngineCore pid=3588) INFO 11-11 05:28:24 [kernel_warmup.py:359] Running FlashInfer autotune with 8192 tokens and token buckets (1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 768, 1024, 1280, 1536, 1792, 2048, 2560, 3072, 3584, 4096, 8192).
+2026-11-11 05:29:50,306 - INFO - autotuner.py:1069 - flashinfer.jit: [Autotuner]: Autotuning process ends
+2026-11-11 05:29:50,452 - INFO - autotuner.py:3554 - flashinfer.jit: [Autotuner]: Saved 0 configs to /marimo/qspec_hybrid_project_241f15ff/.cache/vllm/85a89adb8ec9f95b479f5e10/flashinfer_autotune_cache/0.7.0.post1/120f/58147225cd7648929c1c075c1cb4823375f19ca81fe3d2d524a251e105e67aaa/autotune_configs.json (0 new, 0 from previous config)
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/2 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 2/2 [00:00<00:00, 11.74it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 2/2 [00:00<00:00, 11.72it/s]
+Capturing CUDA graphs (FULL):   0%|          | 0/1 [00:00<?, ?it/s]Capturing CUDA graphs (FULL): 100%|██████████| 1/1 [00:00<00:00, 15.34it/s]
+(EngineCore pid=3588) INFO 11-11 05:30:21 [model_runner.py:1087] Graph capturing finished in 1 secs, took 0.05 GiB
+(EngineCore pid=3588) INFO 11-11 05:30:22 [jit_monitor.py:84] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.
+(EngineCore pid=3588) INFO 11-11 05:30:22 [core.py:373] init engine (profile, create kv cache, warmup model) took 182.25 s (compilation: 40.30 s)
+(EngineCore pid=3588) INFO 11-11 05:30:22 [kv_cache_utils.py:772] kv cache group sizes [16, 16, 16, 16]
+(EngineCore pid=3588) INFO 11-11 05:30:22 [kv_cache_utils.py:773] kv lcm block sizes 16
+(EngineCore pid=3588) INFO 11-11 05:30:22 [kernel.py:408] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(APIServer pid=3422) INFO 11-11 05:30:22 [entry.py:132] Supported tasks: ['generate']
+(APIServer pid=3422) WARNING 11-11 05:30:22 [api_router.py:41] Profiler with mode 'torch' is enabled in the API server. This should ONLY be used for local development!
+(APIServer pid=3422) WARNING 11-11 05:30:23 [__init__.py:44] SECURITY WARNING: Development endpoints are enabled! This should NOT be used in production!
+(APIServer pid=3422) INFO 11-11 05:30:23 [factories.py:76] Scale-out endpoints are disabled. Set --enable-scale-out to enable them.
+(APIServer pid=3422) INFO 11-11 05:30:24 [hf.py:646] Detected the chat template content format to be 'string'. You can set `--chat-template-content-format` to override this.
+(APIServer pid=3422) WARNING 11-11 05:30:24 [model.py:1850] Default vLLM sampling parameters have been overridden by the model's `generation_config.json`: `{'temperature': 1.0, 'top_p': 0.95}`. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.
+(APIServer pid=3422) INFO 11-11 05:30:24 [entry.py:136] Starting vLLM server on http://127.0.0.1:46054
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:60] Available routes are:
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /openapi.json, Methods: HEAD, GET
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /docs, Methods: HEAD, GET
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /docs/oauth2-redirect, Methods: HEAD, GET
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /redoc, Methods: HEAD, GET
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /load, Methods: GET
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /version, Methods: GET
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /kv_event_sources, Methods: GET
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /health, Methods: GET
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /metrics, Methods: GET
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /start_profile, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /stop_profile, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /tokenize, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /detokenize, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /v1/models, Methods: GET
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /ping, Methods: GET
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /ping, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /invocations, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /reset_prefix_cache, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /reset_mm_cache, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /reset_encoder_cache, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /pause, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /resume, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /abort_requests, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /is_paused, Methods: GET
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /init_weight_transfer_engine, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /start_weight_update, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /start_draft_weight_update, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /update_weights, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /finish_weight_update, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /update_weight_version, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /weight_info, Methods: GET
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /get_world_size, Methods: GET
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /collective_rpc, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /server_info, Methods: GET
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /sleep, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /release_kv_cache_memory, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /wake_up, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /is_sleeping, Methods: GET
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /v1/chat/completions, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /v1/chat/completions/batch, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /v1/responses, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /v1/responses/{response_id}, Methods: GET
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /v1/responses/{response_id}/cancel, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /v1/completions, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /v1/messages, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /v1/messages/count_tokens, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /generative_scoring, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /scale_elastic_ep, Methods: POST
+(APIServer pid=3422) INFO 11-11 05:30:24 [launcher.py:69] Route: /is_scaling_elastic_ep, Methods: POST
+INFO:     Started server process [3422]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:57135 - "GET /v1/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50408 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:25305 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53865 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62701 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(EngineCore pid=3588) WARNING 11-11 05:30:25 [jit_monitor.py:140] Triton kernel JIT compilation during inference: rotary_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.
+(EngineCore pid=3588) WARNING 11-11 05:30:25 [jit_monitor.py:140] Triton kernel JIT compilation during inference: _gumbel_sample_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.
+INFO:     127.0.0.1:22815 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:28772 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46577 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50864 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41432 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49386 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58541 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47472 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40409 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3422) INFO 11-11 05:30:34 [loggers.py:320] Engine 000: Avg prompt throughput: 191.5 tokens/s, Avg generation throughput: 13.7 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 1.5%
+(APIServer pid=3422) INFO 11-11 05:30:44 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.1 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 2.1%
+(APIServer pid=3422) INFO 11-11 05:30:54 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.1 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 2.6%
+(APIServer pid=3422) INFO 11-11 05:31:04 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.1%
+(APIServer pid=3422) INFO 11-11 05:31:14 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.9 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.7%
+(APIServer pid=3422) INFO 11-11 05:31:24 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.2%
+(APIServer pid=3422) INFO 11-11 05:31:34 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.9 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.8%
+(APIServer pid=3422) INFO 11-11 05:31:44 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.9 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 5.3%
+(APIServer pid=3422) INFO 11-11 05:31:54 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.8 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 5.9%
+(APIServer pid=3422) INFO 11-11 05:32:04 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.8 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 6.4%
+(APIServer pid=3422) INFO 11-11 05:32:14 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.7 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 7.0%
+(APIServer pid=3422) INFO 11-11 05:32:24 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.7 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 7.5%
+INFO:     127.0.0.1:45534 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18873 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19731 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3422) INFO 11-11 05:32:34 [loggers.py:320] Engine 000: Avg prompt throughput: 102.5 tokens/s, Avg generation throughput: 17.4 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.5%
+INFO:     127.0.0.1:46154 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63367 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:20250 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:16410 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63961 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64005 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3422) INFO 11-11 05:32:44 [loggers.py:320] Engine 000: Avg prompt throughput: 175.2 tokens/s, Avg generation throughput: 17.3 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 2.7%
+INFO:     127.0.0.1:64342 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53811 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54911 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3422) INFO 11-11 05:32:54 [loggers.py:320] Engine 000: Avg prompt throughput: 91.5 tokens/s, Avg generation throughput: 17.6 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.0%
+INFO:     127.0.0.1:19052 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33288 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44115 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40872 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:30655 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37156 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3422) INFO 11-11 05:33:04 [loggers.py:320] Engine 000: Avg prompt throughput: 193.8 tokens/s, Avg generation throughput: 17.2 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.0%
+INFO:     127.0.0.1:58921 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45989 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33775 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3422) INFO 11-11 05:33:14 [loggers.py:320] Engine 000: Avg prompt throughput: 102.7 tokens/s, Avg generation throughput: 17.6 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.5%
+INFO:     127.0.0.1:19068 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49963 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60178 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62967 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52643 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:28749 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:25409 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:17096 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57991 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47363 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39809 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46342 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3422) INFO 11-11 05:33:24 [loggers.py:320] Engine 000: Avg prompt throughput: 224.2 tokens/s, Avg generation throughput: 16.9 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:41336 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:24416 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:25831 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42914 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65162 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56936 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36683 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34532 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:27094 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:21810 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26865 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35245 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41950 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44122 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:28069 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59518 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42947 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36151 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19891 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51705 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40205 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3422) INFO 11-11 05:33:34 [loggers.py:320] Engine 000: Avg prompt throughput: 423.2 tokens/s, Avg generation throughput: 16.5 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 1.0%
+INFO:     127.0.0.1:54700 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32689 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:30771 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3422) INFO 11-11 05:33:44 [loggers.py:320] Engine 000: Avg prompt throughput: 26.6 tokens/s, Avg generation throughput: 18.1 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 1.2%
+INFO:     127.0.0.1:55507 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19347 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57968 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26437 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64663 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49900 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44027 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18584 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60978 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3422) INFO 11-11 05:33:54 [loggers.py:320] Engine 000: Avg prompt throughput: 117.3 tokens/s, Avg generation throughput: 17.5 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 2.2%
+INFO:     127.0.0.1:37009 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63334 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19794 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3422) INFO 11-11 05:34:04 [loggers.py:320] Engine 000: Avg prompt throughput: 32.5 tokens/s, Avg generation throughput: 18.1 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 1.3%
+INFO:     127.0.0.1:31755 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55096 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:16639 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53181 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57197 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46926 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3422) INFO 11-11 05:34:14 [loggers.py:320] Engine 000: Avg prompt throughput: 48.4 tokens/s, Avg generation throughput: 18.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.7%
+(APIServer pid=3422) INFO 11-11 05:34:24 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.4 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 1.3%
+(APIServer pid=3422) INFO 11-11 05:34:34 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.3 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 1.9%
+(APIServer pid=3422) INFO 11-11 05:34:44 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.2 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 2.4%
+(APIServer pid=3422) INFO 11-11 05:34:54 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.2 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.0%
+(APIServer pid=3422) INFO 11-11 05:35:04 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.2 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.5%
+(APIServer pid=3422) INFO 11-11 05:35:14 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.1 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+(APIServer pid=3422) INFO 11-11 05:35:24 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.6%
+(APIServer pid=3422) INFO 11-11 05:35:34 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.9 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 5.2%
+(APIServer pid=3422) INFO 11-11 05:35:44 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.9 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 5.7%
+(APIServer pid=3422) INFO 11-11 05:35:54 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.8 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 6.3%
+(APIServer pid=3422) INFO 11-11 05:36:04 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.8 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 6.8%
+INFO:     127.0.0.1:54987 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62148 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62091 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3422) INFO 11-11 05:36:14 [loggers.py:320] Engine 000: Avg prompt throughput: 13.6 tokens/s, Avg generation throughput: 18.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.8%
+(APIServer pid=3422) INFO 11-11 05:36:24 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.4 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 1.4%
+(APIServer pid=3422) INFO 11-11 05:36:34 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.4 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 2.0%
+(APIServer pid=3422) INFO 11-11 05:36:44 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.2 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 2.5%
+(APIServer pid=3422) INFO 11-11 05:36:54 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.2 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.1%
+(APIServer pid=3422) INFO 11-11 05:37:04 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.1 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.6%
+(APIServer pid=3422) INFO 11-11 05:37:14 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.1 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.2%
+(APIServer pid=3422) INFO 11-11 05:37:24 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.7%
+INFO:     127.0.0.1:24955 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:26352 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51603 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3422) INFO 11-11 05:37:34 [loggers.py:320] Engine 000: Avg prompt throughput: 43.4 tokens/s, Avg generation throughput: 18.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 1.7%
+(APIServer pid=3422) INFO 11-11 05:37:44 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.3 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 2.3%
+(APIServer pid=3422) INFO 11-11 05:37:54 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.2 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 2.8%
+(APIServer pid=3422) INFO 11-11 05:38:04 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.2 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.4%
+(APIServer pid=3422) INFO 11-11 05:38:14 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.1 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.0%
+(APIServer pid=3422) INFO 11-11 05:38:24 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.5%
+(APIServer pid=3422) INFO 11-11 05:38:34 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.9 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 5.0%
+(APIServer pid=3422) INFO 11-11 05:38:44 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.9 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 5.6%
+(APIServer pid=3422) INFO 11-11 05:38:54 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.8 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 6.2%
+(APIServer pid=3422) INFO 11-11 05:39:04 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.8 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 6.7%
+(APIServer pid=3422) INFO 11-11 05:39:14 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.7 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 7.2%
+INFO:     127.0.0.1:25415 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64790 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:18918 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3422) INFO 11-11 05:39:24 [loggers.py:320] Engine 000: Avg prompt throughput: 22.2 tokens/s, Avg generation throughput: 17.8 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.9%
+(APIServer pid=3422) INFO 11-11 05:39:34 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.3 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 1.4%
+(APIServer pid=3422) INFO 11-11 05:39:44 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.3 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 2.0%
+(APIServer pid=3422) INFO 11-11 05:39:54 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.3 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 2.5%
+(APIServer pid=3422) INFO 11-11 05:40:04 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.2 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.1%
+(APIServer pid=3422) INFO 11-11 05:40:14 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.1 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.7%
+(APIServer pid=3422) INFO 11-11 05:40:24 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.1 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.2%
+(APIServer pid=3422) INFO 11-11 05:40:34 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.7%
+(APIServer pid=3422) INFO 11-11 05:40:44 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.9 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 5.3%
+(APIServer pid=3422) INFO 11-11 05:40:54 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.9 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 5.9%
+(APIServer pid=3422) INFO 11-11 05:41:04 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.8 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 6.4%
+(APIServer pid=3422) INFO 11-11 05:41:14 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.7 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 6.9%
+INFO:     127.0.0.1:19141 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58409 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47998 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3422) INFO 11-11 05:41:24 [loggers.py:320] Engine 000: Avg prompt throughput: 128.8 tokens/s, Avg generation throughput: 17.3 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.4%
+(APIServer pid=3422) INFO 11-11 05:41:34 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 5.0%
+(APIServer pid=3422) INFO 11-11 05:41:44 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.9 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 5.6%
+(APIServer pid=3422) INFO 11-11 05:41:54 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.8 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 6.1%
+(APIServer pid=3422) INFO 11-11 05:42:04 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.7 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 6.6%
+(APIServer pid=3422) INFO 11-11 05:42:14 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.7 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 7.2%
+(APIServer pid=3422) INFO 11-11 05:42:24 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.7 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 7.7%
+(APIServer pid=3422) INFO 11-11 05:42:34 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.6 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 8.3%
+(APIServer pid=3422) INFO 11-11 05:42:44 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.5 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 8.8%
+(APIServer pid=3422) INFO 11-11 05:42:54 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.4 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 9.3%
+(APIServer pid=3422) INFO 11-11 05:43:04 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.4 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 9.9%
+INFO:     127.0.0.1:23286 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55161 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53812 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3422) INFO 11-11 05:43:14 [loggers.py:320] Engine 000: Avg prompt throughput: 128.8 tokens/s, Avg generation throughput: 16.9 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+INFO:     127.0.0.1:41597 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44877 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50599 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3422) INFO 11-11 05:43:24 [loggers.py:320] Engine 000: Avg prompt throughput: 19.9 tokens/s, Avg generation throughput: 18.2 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 1.1%
+(APIServer pid=3422) INFO 11-11 05:43:34 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.4 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 1.7%
+(APIServer pid=3422) INFO 11-11 05:43:44 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.3 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 2.2%
+(APIServer pid=3422) INFO 11-11 05:43:54 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.2 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 2.8%
+(APIServer pid=3422) INFO 11-11 05:44:04 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.1 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.3%
+(APIServer pid=3422) INFO 11-11 05:44:14 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.1 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 3.9%
+(APIServer pid=3422) INFO 11-11 05:44:24 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.4%
+(APIServer pid=3422) INFO 11-11 05:44:34 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.9 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 5.0%
+(APIServer pid=3422) INFO 11-11 05:44:44 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.9 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 5.5%
+(APIServer pid=3422) INFO 11-11 05:44:54 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.8 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 6.1%
+(APIServer pid=3422) INFO 11-11 05:45:04 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.8 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 6.6%
+INFO:     127.0.0.1:48192 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40997 - "POST /collective_rpc HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61563 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3422) INFO 11-11 05:45:14 [loggers.py:320] Engine 000: Avg prompt throughput: 125.0 tokens/s, Avg generation throughput: 17.2 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.1%
+(APIServer pid=3422) INFO 11-11 05:45:24 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 18.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 4.6%
+(APIServer pid=3422) INFO 11-11 05:45:34 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.9 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 5.2%
+(APIServer pid=3422) INFO 11-11 05:45:44 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 17.8 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 5.8%
+INFO:     127.0.0.1:40846 - "POST /collective_rpc HTTP/1.1" 200 OK
+(EngineCore pid=3588) INFO 11-11 05:45:47 [core.py:1409] [shutdown] EngineCore: trigger received signal=SIGTERM
+(APIServer pid=3422) INFO 11-11 05:45:47 [launcher.py:128] [shutdown] API server: shutdown triggered
+(EngineCore pid=3588) INFO 11-11 05:45:47 [core.py:1558] [shutdown] EngineCore: start mode=abort timeout=0s
+(APIServer pid=3422) INFO 11-11 05:45:47 [launcher.py:144] [shutdown] API server: stopping engine client mode=abort timeout=0s
+(EngineCore pid=3588) INFO 11-11 05:45:47 [core.py:1589] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=3588) INFO 11-11 05:45:47 [core.py:1422] [shutdown] EngineCore: exiting busy loop
+(APIServer pid=3422) INFO 11-11 05:45:47 [core_client.py:762] [shutdown] MPClient: start timeout=0s
+(APIServer pid=3422) INFO 11-11 05:45:47 [core_client.py:764] [shutdown] MPClient: stopping engine manager
+(APIServer pid=3422) INFO 11-11 05:45:47 [utils.py:638] [shutdown] Process manager: send sigterm to process EngineCore
+(APIServer pid=3422) WARNING 11-11 05:45:47 [utils.py:658] [shutdown] Process manager: force killing remaining processes count=1
+(APIServer pid=3422) WARNING 11-11 05:45:47 [utils.py:663] [shutdown] Process manager: force killing remaining process EngineCore pid 3588
+(APIServer pid=3422) INFO 11-11 05:45:47 [core_client.py:766] [shutdown] MPClient: engine manager stopped
+(APIServer pid=3422) INFO 11-11 05:45:47 [core_client.py:767] [shutdown] MPClient: cleaning up background resources
+(APIServer pid=3422) INFO 11-11 05:45:47 [core_client.py:769] [shutdown] MPClient: complete
+(APIServer pid=3422) INFO 11-11 05:45:47 [launcher.py:153] [shutdown] API server: engine client stopped
+(APIServer pid=3422) INFO 11-11 05:45:47 [launcher.py:156] [shutdown] API server: signalling HTTP server shutdown
+(APIServer pid=3422) INFO 11-11 05:45:47 [launcher.py:178] [shutdown] API server: shutting down FastAPI HTTP server
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+/home/marimo/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
