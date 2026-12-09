@@ -1,0 +1,524 @@
+Attached GPU: NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 595.71.05
+Downloading cpython-3.12.13-linux-x86_64-gnu (download) (32.6MiB)
+ Downloaded cpython-3.12.13-linux-x86_64-gnu (download)
+Using CPython 3.12.13
+Creating virtual environment at: .venv-hybrid
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+Initialized empty Git repository in /marimo/qspec_hybrid_project_241f15ff/tooling/modelopt/.git/
+From https://github.com/NVIDIA/Model-Optimizer
+ * branch            d7cbff3486a3ffb1a357e32d9810da0bfc649709 -> FETCH_HEAD
+HEAD is now at d7cbff3 Fix import modelopt.torch without the [hf] extra (#2671)
+Using Python 3.12.13 environment at: .venv-hybrid
+Resolved 243 packages in 56.65s
+   Building nvidia-modelopt @ file:///marimo/qspec_hybrid_project_241f15ff/tooling/modelopt
+Downloading nvidia-nccl-cu13 (196.4MiB)
+Downloading sympy (6.0MiB)
+Downloading nvidia-cublas (403.5MiB)
+Downloading pillow (6.8MiB)
+Downloading nvidia-nvjitlink (44.5MiB)
+Downloading zstandard (5.3MiB)
+Downloading torchcodec (9.5MiB)
+Downloading pynvvideocodec (41.2MiB)
+Downloading nvidia-cusolver (191.6MiB)
+Downloading scipy (33.7MiB)
+Downloading pulp (15.6MiB)
+Downloading torch (502.2MiB)
+Downloading vllm (305.7MiB)
+Downloading tilelang (48.2MiB)
+Downloading nvidia-cutlass-dsl-libs-cu12 (84.6MiB)
+Downloading nvidia-nvshmem-cu13 (57.6MiB)
+Downloading opencv-python-headless (58.4MiB)
+Downloading nvidia-cutlass-dsl-libs-cu13 (84.2MiB)
+Downloading instanttensor (7.0MiB)
+Downloading nvidia-cudnn-cu13 (349.2MiB)
+Downloading matplotlib (9.4MiB)
+Downloading nvidia-cufft (204.2MiB)
+Downloading nccl-extensions (21.5MiB)
+Downloading nvidia-curand (56.8MiB)
+Downloading torchvision (7.3MiB)
+Downloading triton (188.6MiB)
+Downloading pycountry (7.7MiB)
+Downloading pyarrow (52.5MiB)
+Downloading nvidia-cuda-nvcc (44.8MiB)
+Downloading nvidia-cudnn-frontend (9.7MiB)
+Downloading nvidia-cuda-cupti (10.2MiB)
+Downloading cuda-core (6.3MiB)
+Downloading mistral-common (6.3MiB)
+Downloading fonttools (5.2MiB)
+Downloading cuda-bindings (8.0MiB)
+Downloading nvidia-nvvm (71.7MiB)
+Downloading nvidia-cuda-nvrtc (86.0MiB)
+Downloading transformers (11.7MiB)
+Downloading tokenspeed-triton (90.5MiB)
+Downloading nvidia-cuda-nvdisasm (4.9MiB)
+Downloading grpcio (7.0MiB)
+Downloading nvidia-cusparselt-cu13 (162.3MiB)
+Downloading llvmlite (53.7MiB)
+Downloading numpy (15.8MiB)
+Downloading diffusers (6.1MiB)
+Downloading z3-solver (27.9MiB)
+Downloading pandas (11.5MiB)
+Downloading nvidia-cusparse (139.2MiB)
+Downloading flashinfer-python (32.1MiB)
+Downloading flashinfer-cubin (1.5GiB)
+      Built nvidia-modelopt @ file:///marimo/qspec_hybrid_project_241f15ff/tooling/modelopt
+ Downloaded nvidia-cuda-nvdisasm
+Downloading cryptography (4.5MiB)
+ Downloaded zstandard
+ Downloaded fonttools
+Downloading uvloop (4.3MiB)
+Downloading mlflow-skinny (4.2MiB)
+ Downloaded sympy
+Downloading hf-xet (4.1MiB)
+ Downloaded diffusers
+Downloading nvidia-cuda-cccl (3.9MiB)
+ Downloaded mistral-common
+Downloading numba (3.6MiB)
+ Downloaded cuda-core
+Downloading nccl4py (3.5MiB)
+ Downloaded pillow
+Downloading oss-harmony (3.4MiB)
+ Downloaded grpcio
+ Downloaded instanttensor
+Downloading tokenizers (3.2MiB)
+Downloading rapidfuzz (3.0MiB)
+ Downloaded torchvision
+Downloading llguidance (2.9MiB)
+ Downloaded pycountry
+Downloading nvidia-cutlass-dsl-libs-base (2.7MiB)
+ Downloaded cuda-bindings
+Downloading fastsafetensors (2.6MiB)
+ Downloaded torchcodec
+Downloading apache-tvm-ffi (2.6MiB)
+ Downloaded mlflow-skinny
+Downloading anthropic (2.3MiB)
+ Downloaded cryptography
+ Downloaded matplotlib
+Downloading openai (2.3MiB)
+ Downloaded uvloop
+Downloading outlines-core (2.2MiB)
+Downloading pydantic-core (2.2MiB)
+ Downloaded nvidia-cudnn-frontend
+ Downloaded hf-xet
+ Downloaded flashinfer-python
+Downloading nvidia-cuda-runtime (2.1MiB)
+Downloading networkx (2.0MiB)
+Downloading aiohttp (1.8MiB)
+ Downloaded nccl4py
+Downloading torchaudio (1.7MiB)
+ Downloaded numba
+ Downloaded nvidia-cuda-cccl
+Downloading nltk (1.6MiB)
+Downloading sentencepiece (1.6MiB)
+ Downloaded rapidfuzz
+ Downloaded oss-harmony
+Downloading kiwisolver (1.4MiB)
+ Downloaded nvidia-cuda-cupti
+Downloading xgrammar (1.2MiB)
+ Downloaded llguidance
+Downloading pygments (1.2MiB)
+ Downloaded tokenizers
+ Downloaded nvidia-cutlass-dsl-libs-base
+Downloading nvidia-cutlass-dsl-libs-core (1.2MiB)
+Downloading nvidia-cufile (1.2MiB)
+Downloading tiktoken (1.1MiB)
+ Downloaded fastsafetensors
+Downloading databricks-sdk (1.1MiB)
+ Downloaded pandas
+Downloading setuptools (1.0MiB)
+ Downloaded transformers
+ Downloaded pygments
+ Downloaded nvidia-cutlass-dsl-libs-core
+ Downloaded tiktoken
+ Downloaded xgrammar
+ Downloaded nvidia-cufile
+ Downloaded torchaudio
+ Downloaded kiwisolver
+ Downloaded aiohttp
+ Downloaded sentencepiece
+ Downloaded nltk
+ Downloaded pydantic-core
+ Downloaded outlines-core
+ Downloaded apache-tvm-ffi
+ Downloaded networkx
+ Downloaded databricks-sdk
+ Downloaded nvidia-cuda-runtime
+ Downloaded setuptools
+ Downloaded openai
+   Building transformers-stream-generator==0.0.5
+      Built transformers-stream-generator==0.0.5
+ Downloaded anthropic
+ Downloaded pulp
+ Downloaded numpy
+ Downloaded nccl-extensions
+ Downloaded z3-solver
+ Downloaded scipy
+ Downloaded pynvvideocodec
+ Downloaded nvidia-nvjitlink
+ Downloaded nvidia-cuda-nvcc
+ Downloaded tilelang
+ Downloaded pyarrow
+ Downloaded llvmlite
+ Downloaded nvidia-curand
+ Downloaded nvidia-nvshmem-cu13
+ Downloaded opencv-python-headless
+ Downloaded nvidia-nvvm
+ Downloaded nvidia-cutlass-dsl-libs-cu13
+ Downloaded nvidia-cutlass-dsl-libs-cu12
+ Downloaded nvidia-cuda-nvrtc
+ Downloaded tokenspeed-triton
+ Downloaded nvidia-cusparse
+ Downloaded flashinfer-cubin
+ Downloaded nvidia-cusparselt-cu13
+ Downloaded triton
+ Downloaded nvidia-cusolver
+ Downloaded nvidia-nccl-cu13
+ Downloaded nvidia-cufft
+ Downloaded vllm
+ Downloaded nvidia-cudnn-cu13
+ Downloaded nvidia-cublas
+ Downloaded torch
+Prepared 242 packages in 2m 13s
+Installed 243 packages in 3.38s
+ + accelerate==1.15.0
+ + agent-detector==2.0.0
+ + aiohappyeyeballs==2.7.1
+ + aiohttp==3.14.5
+ + aiosignal==1.4.0
+ + annotated-doc==0.0.6
+ + annotated-types==0.8.0
+ + anthropic==2.8.0
+ + anyio==4.16.0
+ + apache-tvm-ffi==0.1.11
+ + astor==0.8.1
+ + attrs==26.1.0
+ + blake3==1.0.11
+ + cachetools==7.3.0
+ + cbor2==6.2.1
+ + certifi==2026.10.23
+ + cffi==2.1.1
+ + charset-normalizer==3.5.2
+ + click==8.5.1
+ + cloudpickle==3.1.2
+ + compressed-tensors==0.17.0
+ + contourpy==1.4.0
+ + cryptography==50.0.2
+ + cuda-bindings==13.5.0
+ + cuda-core==1.2.2
+ + cuda-pathfinder==1.8.6
+ + cuda-python==13.5.0
+ + cuda-tile==1.8.0
+ + cuda-toolkit==13.0.3.0
+ + cycler==0.12.1
+ + databricks-sdk==0.164.0
+ + datasets==5.2.0
+ + defusedxml==0.7.1
+ + depyf==0.20.0
+ + detect-installer==0.2.1
+ + diffusers==0.42.1
+ + dill==0.4.1
+ + dnspython==2.9.2
+ + docstring-parser==0.18.0
+ + einops==0.8.2
+ + email-validator==2.3.0
+ + fastapi==0.136.3
+ + fastapi-cli==0.0.32
+ + fastapi-cloud-cli==0.27.1
+ + fastar==0.12.0
+ + fastsafetensors==0.5.0
+ + filelock==4.2.10
+ + fire==0.7.1
+ + flashinfer-cubin==0.7.0.post1
+ + flashinfer-python==0.7.0.post1
+ + fonttools==4.68.0
+ + frozenlist==1.8.0
+ + fsspec==2026.9.0
+ + gitdb==4.0.12
+ + gitpython==3.2.1
+ + google-auth==2.62.2
+ + googleapis-common-protos==1.76.0
+ + grpcio==1.85.1
+ + h11==0.16.0
+ + hf-xet==1.8.0
+ + httpcore==1.0.9
+ + httpcore2==2.16.0
+ + httptools==0.9.0
+ + httpx==0.28.1
+ + httpx2==2.16.0
+ + huggingface-hub==1.33.0
+ + humming-kernels==0.1.16
+ + idna==3.20
+ + ijson==3.6.0
+ + importlib-metadata==10.2.0
+ + instanttensor==0.2.3
+ + interegular==0.3.3
+ + jinja2==3.1.6
+ + jiter==0.19.0
+ + jmespath==1.1.0
+ + joblib==1.6.0
+ + jsonschema==4.26.0
+ + jsonschema-specifications==2025.9.1
+ + kiwisolver==1.5.1
+ + lark==1.2.2
+ + lazy-importer==0.1.0
+ + levenshtein==0.27.5
+ + llguidance==1.7.6
+ + llvmlite==0.47.0
+ + lm-format-enforcer==0.11.3
+ + loguru==0.7.3
+ + markdown-it-py==4.3.0
+ + markupsafe==3.0.4
+ + matplotlib==3.11.2
+ + mcp==2.3.0
+ + mcp-types==2.3.0
+ + mdurl==0.1.2
+ + mistral-common==1.13.1
+ + ml-dtypes==0.6.0
+ + mlflow-skinny==3.18.0
+ + model-hosting-container-standards==0.1.16
+ + mpmath==1.3.0
+ + msgspec==0.22.0
+ + multidict==7.2.1
+ + multiprocess==0.70.19
+ + nccl-extensions==0.1.0
+ + nccl4py==0.6.0
+ + networkx==3.7
+ + ninja==1.13.2
+ + nltk==3.10.4
+ + numba==0.65.0
+ + numpy==2.3.5
+ + nvidia-cublas==13.1.1.3
+ + nvidia-cuda-cccl==13.3.5.0.6
+ + nvidia-cuda-crt==13.5.37
+ + nvidia-cuda-cupti==13.0.85
+ + nvidia-cuda-nvcc==13.5.37
+ + nvidia-cuda-nvdisasm==13.5.37
+ + nvidia-cuda-nvrtc==13.0.88
+ + nvidia-cuda-runtime==13.0.96
+ + nvidia-cudnn-cu13==9.20.0.48
+ + nvidia-cudnn-frontend==1.31.0
+ + nvidia-cufft==12.0.0.61
+ + nvidia-cufile==1.15.1.6
+ + nvidia-curand==10.4.0.35
+ + nvidia-cusolver==12.0.4.66
+ + nvidia-cusparse==12.6.3.3
+ + nvidia-cusparselt-cu13==0.8.1
+ + nvidia-cutlass-dsl==4.7.1
+ + nvidia-cutlass-dsl-libs-base==4.7.1
+ + nvidia-cutlass-dsl-libs-core==4.7.1
+ + nvidia-cutlass-dsl-libs-cu12==4.7.1
+ + nvidia-cutlass-dsl-libs-cu13==4.7.1
+ + nvidia-ml-py==13.615.71
+ + nvidia-modelopt==0.0.1.dev1+gd7cbff348 (from file:///marimo/qspec_hybrid_project_241f15ff/tooling/modelopt)
+ + nvidia-nccl-cu13==2.29.7
+ + nvidia-nvjitlink==13.5.37
+ + nvidia-nvshmem-cu13==3.4.5
+ + nvidia-nvtx==13.0.85
+ + nvidia-nvvm==13.5.37
+ + nvtx==0.2.15
+ + omegaconf==2.4.0
+ + openai==3.49.0
+ + opencv-python-headless==5.0.0.93
+ + opentelemetry-api==1.45.2
+ + opentelemetry-exporter-http-transport==0.66b2
+ + opentelemetry-exporter-otlp==1.45.2
+ + opentelemetry-exporter-otlp-common==0.66b2
+ + opentelemetry-exporter-otlp-proto-common==1.45.2
+ + opentelemetry-exporter-otlp-proto-grpc==1.45.2
+ + opentelemetry-exporter-otlp-proto-http==1.45.2
+ + opentelemetry-proto==1.45.2
+ + opentelemetry-sdk==1.45.2
+ + opentelemetry-semantic-conventions==0.66b2
+ + opentelemetry-semantic-conventions-ai==0.5.1
+ + oss-harmony==0.0.12
+ + outlines-core==0.2.14
+ + packaging==26.3
+ + pandas==3.1.1
+ + partial-json-parser==0.2.1.1.post7
+ + peft==0.21.2
+ + pillow==13.0.0
+ + prometheus-client==0.26.0
+ + prometheus-fastapi-instrumentator==8.1.0
+ + propcache==0.5.4
+ + protobuf==7.36.2
+ + psutil==7.2.2
+ + pulp==3.3.2
+ + py-cpuinfo==9.0.0
+ + pyarrow==26.0.1
+ + pyasn1==0.6.5
+ + pyasn1-modules==0.4.2
+ + pybase64==1.5.1
+ + pycountry==26.2.16
+ + pycparser==3.12
+ + pydantic==2.14.3
+ + pydantic-core==2.50.4
+ + pydantic-extra-types==2.11.1
+ + pydantic-settings==2.16.2
+ + pygments==2.21.0
+ + pyjwt==2.15.1
+ + pynvvideocodec==2.0.4
+ + pyparsing==3.3.3
+ + python-dateutil==4.0.0
+ + python-dotenv==1.2.4
+ + python-json-logger==4.2.0
+ + python-levenshtein==0.27.5
+ + python-multipart==0.0.33
+ + pyyaml==6.0.3
+ + pyzmq==27.3.0
+ + quack-kernels==0.6.5
+ + rapidfuzz==3.14.6
+ + referencing==0.37.0
+ + regex==2026.11.9
+ + requests==2.34.2
+ + rich==15.0.0
+ + rich-toolkit==0.20.6
+ + rignore==0.8.1
+ + rpds-py==2026.9.1
+ + safetensors==0.8.0
+ + scipy==1.18.1
+ + sentencepiece==0.2.3
+ + sentry-sdk==2.74.0
+ + setproctitle==1.3.8
+ + setuptools==80.10.2
+ + shellingham==1.5.4
+ + six==1.17.0
+ + smmap==5.0.3
+ + sniffio==1.3.1
+ + sqlparse==0.6.1
+ + sse-starlette==3.7.0
+ + starlette==1.10.0
+ + supervisor==4.3.0
+ + sympy==1.14.0
+ + tabulate==0.10.0
+ + termcolor==3.3.0
+ + tiktoken==0.14.0
+ + tilelang==0.1.12
+ + tokenizers==0.23.3
+ + tokenspeed-mla==0.1.8
+ + tokenspeed-triton==3.9.10.post20261028
+ + torch==2.13.0
+ + torch-c-dlpack-ext==0.1.5
+ + torchaudio==2.11.0
+ + torchcodec==0.17.0
+ + torchvision==0.28.0
+ + tqdm==4.70.1
+ + transformers==5.17.0
+ + transformers-stream-generator==0.0.5
+ + triton==3.7.1
+ + truststore==0.10.5
+ + typer==0.29.0
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.5
+ + tzdata==2026.6
+ + urllib3==2.8.0
+ + uvicorn==0.54.0
+ + uvloop==0.23.0
+ + vllm==0.31.0
+ + watchfiles==1.3.0
+ + websockets==17.4
+ + wonderwords==3.0.1
+ + xgrammar==0.2.7
+ + xxhash==4.1.0
+ + yarl==1.25.1
+ + z3-solver==4.15.4.0
+ + zipp==4.1.2
+ + zstandard==0.25.0
+Using CPython 3.12.13 interpreter at: .venv-hybrid/bin/python
+Resolved 5 packages in 439ms
+Downloading nvidia-curand (56.8MiB)
+Downloading nvidia-cuda-runtime (2.1MiB)
+Downloading nvidia-cuda-nvcc (35.7MiB)
+Downloading nvidia-nvvm (58.7MiB)
+ Downloaded nvidia-cuda-runtime
+ Downloaded nvidia-cuda-nvcc
+ Downloaded nvidia-nvvm
+ Downloaded nvidia-curand
+Prepared 5 packages in 3.10s
+Installed 5 packages in 12ms
+ + nvidia-cuda-crt==13.0.88
+ + nvidia-cuda-nvcc==13.0.88
+ + nvidia-cuda-runtime==13.0.96
+ + nvidia-curand==10.4.0.35
+ + nvidia-nvvm==13.0.88
+Using Python 3.12.13 environment at: .venv-hybrid
+Checked 243 packages in 12ms
+All installed packages are compatible
+Using Python 3.12.13 environment at: .venv-hybrid
+<unknown>:402: SyntaxWarning: invalid escape sequence '\['
+<unknown>:402: SyntaxWarning: invalid escape sequence '\]'
+<unknown>:404: SyntaxWarning: invalid escape sequence '\('
+<unknown>:404: SyntaxWarning: invalid escape sequence '\)'
+Preparing frozen textvqa samples
+Downloading data:   0%|          | 0/20 [00:00<?, ?files/s]Downloading data:   5%|▌         | 1/20 [00:01<00:34,  1.81s/files]Downloading data:  10%|█         | 2/20 [00:02<00:25,  1.44s/files]Downloading data:  15%|█▌        | 3/20 [00:04<00:23,  1.41s/files]Downloading data:  20%|██        | 4/20 [00:07<00:31,  2.00s/files]Downloading data:  25%|██▌       | 5/20 [00:09<00:28,  1.90s/files]Downloading data:  30%|███       | 6/20 [00:11<00:25,  1.86s/files]Downloading data:  35%|███▌      | 7/20 [00:13<00:24,  1.87s/files]Downloading data:  40%|████      | 8/20 [00:14<00:21,  1.80s/files]Downloading data:  45%|████▌     | 9/20 [00:15<00:19,  1.75s/files]Downloading data:  50%|█████     | 10/20 [00:16<00:16,  1.68s/files]Downloading data:  55%|█████▌    | 11/20 [00:18<00:15,  1.70s/files]Downloading data:  60%|██████    | 12/20 [00:19<00:13,  1.67s/files]Downloading data:  65%|██████▌   | 13/20 [00:21<00:11,  1.65s/files]Downloading data:  70%|███████   | 14/20 [00:23<00:09,  1.66s/files]Downloading data:  75%|███████▌  | 15/20 [00:24<00:08,  1.63s/files]Downloading data:  80%|████████  | 16/20 [00:25<00:06,  1.62s/files]Downloading data:  85%|████████▌ | 17/20 [00:28<00:05,  1.68s/files]Downloading data:  90%|█████████ | 18/20 [00:30<00:03,  1.69s/files]Downloading data:  95%|█████████▌| 19/20 [00:33<00:01,  1.74s/files]Downloading data: 100%|██████████| 20/20 [00:36<00:00,  1.85s/files]Downloading data: 100%|██████████| 20/20 [00:36<00:00,  1.85s/files]
+Generating train split:   0%|          | 0/34602 [00:00<?, ? examples/s]Generating train split:   0%|          | 100/34602 [00:00<00:50, 689.48 examples/s]Generating train split:   1%|▏         | 500/34602 [00:00<00:20, 1667.56 examples/s]Generating train split:   2%|▏         | 800/34602 [00:00<00:18, 1864.04 examples/s]Generating train split:   3%|▎         | 1200/34602 [00:00<00:14, 2297.52 examples/s]Generating train split:   5%|▌         | 1731/34602 [00:00<00:10, 3054.05 examples/s]Generating train split:   6%|▌         | 2131/34602 [00:01<00:19, 1632.03 examples/s]Generating train split:   7%|▋         | 2531/34602 [00:01<00:16, 1999.11 examples/s]Generating train split:   8%|▊         | 2831/34602 [00:01<00:15, 2026.84 examples/s]Generating train split:   9%|▉         | 3231/34602 [00:01<00:13, 2343.88 examples/s]Generating train split:  11%|█         | 3862/34602 [00:01<00:10, 2896.59 examples/s]Generating train split:  13%|█▎        | 4362/34602 [00:01<00:09, 3313.57 examples/s]Generating train split:  14%|█▍        | 4962/34602 [00:01<00:08, 3674.06 examples/s]Generating train split:  16%|█▌        | 5592/34602 [00:02<00:07, 3915.03 examples/s]Generating train split:  18%|█▊        | 6192/34602 [00:02<00:07, 3875.58 examples/s]Generating train split:  20%|█▉        | 6792/34602 [00:02<00:08, 3137.38 examples/s]Generating train split:  21%|██        | 7322/34602 [00:02<00:08, 3366.67 examples/s]Generating train split:  23%|██▎       | 7922/34602 [00:02<00:07, 3654.61 examples/s]Generating train split:  24%|██▍       | 8322/34602 [00:02<00:08, 3116.84 examples/s]Generating train split:  25%|██▌       | 8752/34602 [00:03<00:08, 3208.68 examples/s]Generating train split:  26%|██▋       | 9152/34602 [00:04<00:24, 1033.46 examples/s]Generating train split:  28%|██▊       | 9552/34602 [00:04<00:25, 979.65 examples/s] Generating train split:  29%|██▉       | 10052/34602 [00:04<00:18, 1292.86 examples/s]Generating train split:  30%|███       | 10482/34602 [00:04<00:15, 1530.12 examples/s]Generating train split:  32%|███▏      | 10982/34602 [00:05<00:12, 1844.29 examples/s]Generating train split:  34%|███▍      | 11682/34602 [00:05<00:09, 2438.76 examples/s]Generating train split:  35%|███▌      | 12212/34602 [00:05<00:07, 2810.43 examples/s]Generating train split:  38%|███▊      | 13112/34602 [00:05<00:05, 3735.97 examples/s]Generating train split:  40%|███▉      | 13712/34602 [00:05<00:05, 3560.54 examples/s]Generating train split:  41%|████      | 14242/34602 [00:05<00:05, 3650.21 examples/s]Generating train split:  43%|████▎     | 14742/34602 [00:05<00:05, 3668.00 examples/s]Generating train split:  45%|████▍     | 15442/34602 [00:06<00:05, 3712.18 examples/s]Generating train split:  46%|████▋     | 16072/34602 [00:06<00:04, 4039.37 examples/s]Generating train split:  48%|████▊     | 16772/34602 [00:06<00:04, 4429.68 examples/s]Generating train split:  50%|█████     | 17402/34602 [00:06<00:03, 4346.59 examples/s]Generating train split:  52%|█████▏    | 18002/34602 [00:06<00:04, 3667.98 examples/s]Generating train split:  53%|█████▎    | 18502/34602 [00:06<00:04, 3891.56 examples/s]Generating train split:  55%|█████▍    | 19002/34602 [00:08<00:18, 823.44 examples/s] Generating train split:  56%|█████▌    | 19432/34602 [00:09<00:18, 809.33 examples/s]Generating train split:  57%|█████▋    | 19832/34602 [00:09<00:14, 987.35 examples/s]Generating train split:  58%|█████▊    | 20232/34602 [00:09<00:11, 1198.65 examples/s]Generating train split:  60%|█████▉    | 20632/34602 [00:09<00:09, 1412.62 examples/s]Generating train split:  61%|██████    | 21162/34602 [00:09<00:07, 1805.43 examples/s]Generating train split:  63%|██████▎   | 21662/34602 [00:10<00:06, 2033.52 examples/s]Generating train split:  64%|██████▍   | 22062/34602 [00:10<00:05, 2175.29 examples/s]Generating train split:  65%|██████▍   | 22462/34602 [00:10<00:05, 2341.45 examples/s]Generating train split:  66%|██████▌   | 22892/34602 [00:10<00:04, 2560.54 examples/s]Generating train split:  68%|██████▊   | 23492/34602 [00:10<00:03, 3007.91 examples/s]Generating train split:  69%|██████▉   | 23892/34602 [00:10<00:03, 3150.68 examples/s]Generating train split:  70%|███████   | 24322/34602 [00:10<00:03, 3174.31 examples/s]Generating train split:  72%|███████▏  | 25022/34602 [00:11<00:02, 3670.42 examples/s]Generating train split:  73%|███████▎  | 25422/34602 [00:11<00:03, 2844.54 examples/s]Generating train split:  75%|███████▌  | 26052/34602 [00:11<00:02, 3301.87 examples/s]Generating train split:  76%|███████▋  | 26452/34602 [00:11<00:04, 1982.26 examples/s]Generating train split:  77%|███████▋  | 26752/34602 [00:12<00:08, 946.31 examples/s] Generating train split:  78%|███████▊  | 27052/34602 [00:13<00:12, 586.11 examples/s]Generating train split:  79%|███████▉  | 27352/34602 [00:14<00:10, 716.04 examples/s]Generating train split:  80%|████████  | 27782/34602 [00:14<00:07, 964.44 examples/s]Generating train split:  81%|████████  | 28082/34602 [00:14<00:05, 1105.11 examples/s]Generating train split:  83%|████████▎ | 28582/34602 [00:14<00:03, 1509.65 examples/s]Generating train split:  84%|████████▍ | 28982/34602 [00:14<00:03, 1794.55 examples/s]Generating train split:  85%|████████▌ | 29512/34602 [00:14<00:02, 2173.83 examples/s]Generating train split:  87%|████████▋ | 30012/34602 [00:14<00:01, 2641.63 examples/s]Generating train split:  88%|████████▊ | 30412/34602 [00:15<00:02, 1601.27 examples/s]Generating train split:  89%|████████▉ | 30712/34602 [00:16<00:04, 828.95 examples/s] Generating train split:  90%|████████▉ | 31012/34602 [00:16<00:03, 976.65 examples/s]Generating train split:  91%|█████████ | 31542/34602 [00:16<00:02, 1373.41 examples/s]Generating train split:  93%|█████████▎| 32142/34602 [00:16<00:01, 1886.63 examples/s]Generating train split:  94%|█████████▍| 32642/34602 [00:16<00:00, 2329.53 examples/s]Generating train split:  96%|█████████▌| 33172/34602 [00:17<00:00, 2474.86 examples/s]Generating train split:  97%|█████████▋| 33572/34602 [00:17<00:00, 2711.24 examples/s]Generating train split:  99%|█████████▉| 34172/34602 [00:17<00:00, 3255.54 examples/s]Generating train split: 100%|██████████| 34602/34602 [00:17<00:00, 3440.60 examples/s]Generating train split: 100%|██████████| 34602/34602 [00:17<00:00, 1988.16 examples/s]
+Generating validation split:   0%|          | 0/5000 [00:00<?, ? examples/s]Generating validation split:   2%|▏         | 100/5000 [00:00<00:15, 325.87 examples/s]Generating validation split:  10%|█         | 500/5000 [00:00<00:03, 1183.83 examples/s]Generating validation split:  18%|█▊        | 900/5000 [00:00<00:02, 1775.29 examples/s]Generating validation split:  28%|██▊       | 1400/5000 [00:00<00:01, 2187.68 examples/s]Generating validation split:  35%|███▌      | 1767/5000 [00:00<00:01, 2394.01 examples/s]Generating validation split:  45%|████▌     | 2267/5000 [00:01<00:01, 2482.86 examples/s]Generating validation split:  51%|█████▏    | 2567/5000 [00:01<00:01, 2307.27 examples/s]Generating validation split:  61%|██████▏   | 3067/5000 [00:01<00:00, 2697.07 examples/s]Generating validation split:  75%|███████▍  | 3734/5000 [00:01<00:00, 3294.71 examples/s]Generating validation split:  87%|████████▋ | 4334/5000 [00:01<00:00, 3759.99 examples/s]Generating validation split: 100%|██████████| 5000/5000 [00:01<00:00, 4295.27 examples/s]Generating validation split: 100%|██████████| 5000/5000 [00:01<00:00, 2814.72 examples/s]
+Generating test split:   0%|          | 0/5734 [00:00<?, ? examples/s]Generating test split:  12%|█▏        | 700/5734 [00:00<00:00, 5198.46 examples/s]Generating test split:  24%|██▍       | 1400/5734 [00:00<00:00, 5789.90 examples/s]Generating test split:  39%|███▉      | 2234/5734 [00:00<00:00, 3641.47 examples/s]Generating test split:  49%|████▉     | 2834/5734 [00:00<00:00, 3951.75 examples/s]Generating test split:  59%|█████▊    | 3368/5734 [00:00<00:00, 3937.21 examples/s]Generating test split:  69%|██████▉   | 3968/5734 [00:00<00:00, 4205.50 examples/s]Generating test split:  84%|████████▎ | 4801/5734 [00:01<00:00, 4452.75 examples/s]Generating test split:  96%|█████████▌| 5501/5734 [00:01<00:00, 4877.75 examples/s]Generating test split: 100%|██████████| 5734/5734 [00:01<00:00, 4555.40 examples/s]
+Preparing frozen chartqa samples
+Generating test split:   0%|          | 0/2500 [00:00<?, ? examples/s]Generating test split:  36%|███▌      | 900/2500 [00:00<00:00, 8740.22 examples/s]Generating test split: 100%|██████████| 2500/2500 [00:00<00:00, 14666.20 examples/s]
+Preparing frozen mmstar samples
+Generating val split:   0%|          | 0/1500 [00:00<?, ? examples/s]Generating val split:  80%|████████  | 1200/1500 [00:00<00:00, 10987.12 examples/s]Generating val split: 100%|██████████| 1500/1500 [00:00<00:00, 12519.49 examples/s]
+Preparing frozen omnidoc_ocr samples
+Generating train split:   0%|          | 0/12726 [00:00<?, ? examples/s]Generating train split:   8%|▊         | 1000/12726 [00:00<00:01, 6318.60 examples/s]Generating train split:  24%|██▎       | 3000/12726 [00:00<00:00, 12135.15 examples/s]Generating train split:  47%|████▋     | 6000/12726 [00:01<00:01, 4058.47 examples/s] Generating train split:  79%|███████▊  | 10000/12726 [00:01<00:00, 7130.83 examples/s]Generating train split: 100%|██████████| 12726/12726 [00:01<00:00, 9358.07 examples/s]Generating train split: 100%|██████████| 12726/12726 [00:01<00:00, 7784.24 examples/s]
+Generating validation split:   0%|          | 0/4241 [00:00<?, ? examples/s]Generating validation split:  71%|███████   | 3000/4241 [00:00<00:00, 21806.07 examples/s]Generating validation split: 100%|██████████| 4241/4241 [00:00<00:00, 27889.21 examples/s]
+Generating test split:   0%|          | 0/4241 [00:00<?, ? examples/s]Generating test split:  71%|███████   | 3000/4241 [00:00<00:00, 26421.87 examples/s]Generating test split: 100%|██████████| 4241/4241 [00:00<00:00, 33160.29 examples/s]
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Fetching 13 files:  38%|███▊      | 5/13 [00:00<00:00, 33.79it/s]Fetching 13 files:  69%|██████▉   | 9/13 [00:00<00:00, 13.80it/s]Fetching 13 files:  69%|██████▉   | 9/13 [00:17<00:00, 13.80it/s]Fetching 13 files:  77%|███████▋  | 10/13 [00:23<00:10,  3.65s/it]Fetching 13 files:  85%|████████▍ | 11/13 [00:32<00:09,  4.74s/it]Fetching 13 files: 100%|██████████| 13/13 [00:43<00:00,  4.97s/it]Fetching 13 files: 100%|██████████| 13/13 [00:43<00:00,  3.33s/it]
+downloading LGAI-EXAONE/EXAONE-4.5-33B
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files:  70%|███████   | 7/10 [00:00<00:00, 49.54it/s]Fetching 10 files:  80%|████████  | 8/10 [00:14<00:00, 49.54it/s]Fetching 10 files:  90%|█████████ | 9/10 [01:53<00:16, 16.51s/it]Fetching 10 files: 100%|██████████| 10/10 [02:26<00:00, 19.32s/it]Fetching 10 files: 100%|██████████| 10/10 [02:26<00:00, 14.69s/it]
+
+=== X0 K=0: ['fam']
+  gate X0 K=0: FAIL | textvqa 0.00 cap 88% FAIL | chartqa 0.00 cap 100% FAIL | mmstar 0.25 cap 75% FAIL | omnidoc_ocr 0.96 cap 62% FAIL
+  sample textvqa: 'The question\n</think>\n</think>\n\n**3rd\n, and o\n- **10000\n- **20\n- **A\n- **5\n- **3. The blue\n- **3\n- **3\n- **3\n- **3\n- **3\n- **3\n- **3\n- **3\n- **3\n- **3\n- **3\n- **3\n- **3\n- **3\n- **3\n- **3\n- **3\n- **3\n-'
+  sample chartqa: 'The image of a child, the voice of rain and snow. The sound of a single note'
+  sample mmstar: 'A'
+  sample omnidoc_ocr: 'The *cow*\n\n— the *cow* — the *coeur* — the *c\n— the *cow* — the *cow* — the *cow* — the *c\n\n— the *cow* — the *cow* — the *cow* — the *c\n— the *cow* — the *cow* — the *\n\n— the *cow* — the *cow* — the '
+Traceback (most recent call last):
+  File "/marimo/qspec_hybrid_project_241f15ff/qspec_hybrid/extensions.py", line 627, in run
+    ((lambda s: self.e3(s, quality=True)) if job == "e3q" else getattr(self, job))(server)
+  File "/marimo/qspec_hybrid_project_241f15ff/qspec_hybrid/extensions2.py", line 339, in fam
+    raise GateFailed(line)
+GateFailed: gate X0 K=0: FAIL | textvqa 0.00 cap 88% FAIL | chartqa 0.00 cap 100% FAIL | mmstar 0.25 cap 75% FAIL | omnidoc_ocr 0.96 cap 62% FAIL
+Traceback (most recent call last):
+  File "/marimo/qspec_hybrid_project_241f15ff/qspec_hybrid/extensions.py", line 613, in run
+    model = self.model_for(policy)
+            ^^^^^^^^^^^^^^^^^^^^^^
+  File "/marimo/qspec_hybrid_project_241f15ff/qspec_hybrid/extensions2.py", line 260, in model_for
+    raise GateFailed(f"skipped by the quality gate: {broken.get(family) or broken.get(policy)}")
+GateFailed: skipped by the quality gate: gate X0 K=0: FAIL | textvqa 0.00 cap 88% FAIL | chartqa 0.00 cap 100% FAIL | mmstar 0.25 cap 75% FAIL | omnidoc_ocr 0.96 cap 62% FAIL
+Traceback (most recent call last):
+  File "/marimo/qspec_hybrid_project_241f15ff/qspec_hybrid/extensions.py", line 613, in run
+    model = self.model_for(policy)
+            ^^^^^^^^^^^^^^^^^^^^^^
+  File "/marimo/qspec_hybrid_project_241f15ff/qspec_hybrid/extensions2.py", line 260, in model_for
+    raise GateFailed(f"skipped by the quality gate: {broken.get(family) or broken.get(policy)}")
+GateFailed: skipped by the quality gate: gate X0 K=0: FAIL | textvqa 0.00 cap 88% FAIL | chartqa 0.00 cap 100% FAIL | mmstar 0.25 cap 75% FAIL | omnidoc_ocr 0.96 cap 62% FAIL
+Traceback (most recent call last):
+  File "/marimo/qspec_hybrid_project_241f15ff/qspec_hybrid/extensions.py", line 613, in run
+    model = self.model_for(policy)
+            ^^^^^^^^^^^^^^^^^^^^^^
+  File "/marimo/qspec_hybrid_project_241f15ff/qspec_hybrid/extensions2.py", line 260, in model_for
+    raise GateFailed(f"skipped by the quality gate: {broken.get(family) or broken.get(policy)}")
+GateFailed: skipped by the quality gate: gate X0 K=0: FAIL | textvqa 0.00 cap 88% FAIL | chartqa 0.00 cap 100% FAIL | mmstar 0.25 cap 75% FAIL | omnidoc_ocr 0.96 cap 62% FAIL
+Traceback (most recent call last):
+  File "/marimo/qspec_hybrid_project_241f15ff/qspec_hybrid/extensions.py", line 613, in run
+    model = self.model_for(policy)
+            ^^^^^^^^^^^^^^^^^^^^^^
+  File "/marimo/qspec_hybrid_project_241f15ff/qspec_hybrid/extensions2.py", line 260, in model_for
+    raise GateFailed(f"skipped by the quality gate: {broken.get(family) or broken.get(policy)}")
+GateFailed: skipped by the quality gate: gate X0 K=0: FAIL | textvqa 0.00 cap 88% FAIL | chartqa 0.00 cap 100% FAIL | mmstar 0.25 cap 75% FAIL | omnidoc_ocr 0.96 cap 62% FAIL
+Traceback (most recent call last):
+  File "/marimo/qspec_hybrid_project_241f15ff/qspec_hybrid/extensions.py", line 613, in run
+    model = self.model_for(policy)
+            ^^^^^^^^^^^^^^^^^^^^^^
+  File "/marimo/qspec_hybrid_project_241f15ff/qspec_hybrid/extensions2.py", line 260, in model_for
+    raise GateFailed(f"skipped by the quality gate: {broken.get(family) or broken.get(policy)}")
+GateFailed: skipped by the quality gate: gate X0 K=0: FAIL | textvqa 0.00 cap 88% FAIL | chartqa 0.00 cap 100% FAIL | mmstar 0.25 cap 75% FAIL | omnidoc_ocr 0.96 cap 62% FAIL
+Recovery bundle: /marimo/qspec_hybrid_project_241f15ff/artifacts/qspec_hybrid_results.zip
