@@ -1,0 +1,5 @@
+{
+  "state": "stopped",
+  "stage": "interrupted; committed requests retained",
+  "mode": "extend2"
+}
