@@ -1,0 +1,48 @@
+imports:
+  fp8: configs/numerics/fp8
+  nvfp4: configs/numerics/nvfp4
+metadata:
+  recipe_type: ptq
+  description: QSpec P3; controlled selective PTQ; cache/vision/head/MTP unquantized
+quantize:
+  algorithm:
+    method: max
+  quant_cfg:
+  - quantizer_name: '*'
+    enable: false
+  - quantizer_name: '*layers.*.linear_attn.in_proj_qkv*weight_quantizer'
+    cfg:
+      $import: fp8
+  - quantizer_name: '*layers.*.linear_attn.in_proj_qkv*input_quantizer'
+    cfg:
+      $import: fp8
+  - quantizer_name: '*layers.*.linear_attn.in_proj_z*weight_quantizer'
+    cfg:
+      $import: fp8
+  - quantizer_name: '*layers.*.linear_attn.in_proj_z*input_quantizer'
+    cfg:
+      $import: fp8
+  - quantizer_name: '*layers.*.linear_attn.out_proj*weight_quantizer'
+    cfg:
+      $import: fp8
+  - quantizer_name: '*layers.*.linear_attn.out_proj*input_quantizer'
+    cfg:
+      $import: fp8
+  - quantizer_name: '*mtp*'
+    enable: false
+  - quantizer_name: '*lm_head*'
+    enable: false
+  - quantizer_name: '*embed_tokens*'
+    enable: false
+  - quantizer_name: '*visual*'
+    enable: false
+  - quantizer_name: '*vision*'
+    enable: false
+  - quantizer_name: '*linear_attn.in_proj_a*'
+    enable: false
+  - quantizer_name: '*linear_attn.in_proj_b*'
+    enable: false
+  - quantizer_name: '*conv1d*'
+    enable: false
+  - quantizer_name: '*norm*'
+    enable: false
