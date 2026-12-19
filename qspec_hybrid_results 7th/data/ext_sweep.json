@@ -1,0 +1,642 @@
+[
+  {
+    "id": "e4/omnidoc_ocr/magazine_TheEconomist.2023.12.02_page_062.png:19/64",
+    "task": "e4",
+    "source": "omnidoc_ocr/magazine_TheEconomist.2023.12.02_page_062.png:19",
+    "source_task": "omnidoc_ocr",
+    "target_tokens": 64,
+    "size": [
+      238,
+      275
+    ],
+    "image": "data/ext_images/670e85b498d5b85707a08056f246d2d727aa34be15ba9434a902b7046d72b614.png",
+    "image_sha256": "670e85b498d5b85707a08056f246d2d727aa34be15ba9434a902b7046d72b614",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "magazine_TheEconomist.2023.12.02_page_062.png",
+    "stratum": "english/magazine"
+  },
+  {
+    "id": "e4/omnidoc_ocr/magazine_TheEconomist.2023.12.02_page_062.png:19/144",
+    "task": "e4",
+    "source": "omnidoc_ocr/magazine_TheEconomist.2023.12.02_page_062.png:19",
+    "source_task": "omnidoc_ocr",
+    "target_tokens": 144,
+    "size": [
+      357,
+      413
+    ],
+    "image": "data/ext_images/e4a35bf9d20fdd562ff0c09bb8e13064aca049c7fd07bb79f784caa4500008d0.png",
+    "image_sha256": "e4a35bf9d20fdd562ff0c09bb8e13064aca049c7fd07bb79f784caa4500008d0",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "magazine_TheEconomist.2023.12.02_page_062.png",
+    "stratum": "english/magazine"
+  },
+  {
+    "id": "e4/omnidoc_ocr/magazine_TheEconomist.2023.12.02_page_062.png:19/256",
+    "task": "e4",
+    "source": "omnidoc_ocr/magazine_TheEconomist.2023.12.02_page_062.png:19",
+    "source_task": "omnidoc_ocr",
+    "target_tokens": 256,
+    "size": [
+      477,
+      550
+    ],
+    "image": "data/ext_images/be94492c7e9dd89e51b92063ad7d3c1f55d148776e49cd6d125fe38ee979ee45.png",
+    "image_sha256": "be94492c7e9dd89e51b92063ad7d3c1f55d148776e49cd6d125fe38ee979ee45",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "magazine_TheEconomist.2023.12.02_page_062.png",
+    "stratum": "english/magazine"
+  },
+  {
+    "id": "e4/omnidoc_ocr/magazine_TheEconomist.2023.12.02_page_062.png:19/576",
+    "task": "e4",
+    "source": "omnidoc_ocr/magazine_TheEconomist.2023.12.02_page_062.png:19",
+    "source_task": "omnidoc_ocr",
+    "target_tokens": 576,
+    "size": [
+      715,
+      825
+    ],
+    "image": "data/ext_images/2d647c7b1c5d3300568114fe1ea5e7455a150dd6a403ddf7b0030a3d2aa907a1.png",
+    "image_sha256": "2d647c7b1c5d3300568114fe1ea5e7455a150dd6a403ddf7b0030a3d2aa907a1",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "magazine_TheEconomist.2023.12.02_page_062.png",
+    "stratum": "english/magazine"
+  },
+  {
+    "id": "e4/omnidoc_ocr/magazine_TheEconomist.2023.12.02_page_062.png:19/960",
+    "task": "e4",
+    "source": "omnidoc_ocr/magazine_TheEconomist.2023.12.02_page_062.png:19",
+    "source_task": "omnidoc_ocr",
+    "target_tokens": 960,
+    "size": [
+      923,
+      1065
+    ],
+    "image": "data/ext_images/47d0c19105d91c62dd6e12655f7858bbe6f6daf389d7853554ec6cbcfa464e10.png",
+    "image_sha256": "47d0c19105d91c62dd6e12655f7858bbe6f6daf389d7853554ec6cbcfa464e10",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "magazine_TheEconomist.2023.12.02_page_062.png",
+    "stratum": "english/magazine"
+  },
+  {
+    "id": "e4/omnidoc_ocr/page-19300c18-7995-4099-a94c-b4c61d7622cb.png:box_id_2/64",
+    "task": "e4",
+    "source": "omnidoc_ocr/page-19300c18-7995-4099-a94c-b4c61d7622cb.png:box_id_2",
+    "source_task": "omnidoc_ocr",
+    "target_tokens": 64,
+    "size": [
+      629,
+      104
+    ],
+    "image": "data/ext_images/f378ff19e5d480224ec96c7c578ba966bb36485953d75c34f67816292818b35c.png",
+    "image_sha256": "f378ff19e5d480224ec96c7c578ba966bb36485953d75c34f67816292818b35c",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "page-19300c18-7995-4099-a94c-b4c61d7622cb.png",
+    "stratum": "other/magazine"
+  },
+  {
+    "id": "e4/omnidoc_ocr/page-19300c18-7995-4099-a94c-b4c61d7622cb.png:box_id_2/144",
+    "task": "e4",
+    "source": "omnidoc_ocr/page-19300c18-7995-4099-a94c-b4c61d7622cb.png:box_id_2",
+    "source_task": "omnidoc_ocr",
+    "target_tokens": 144,
+    "size": [
+      944,
+      156
+    ],
+    "image": "data/ext_images/e81ca930cb1a9e06abd930fab199538c1cb10061527457fe3faba03ad2f5dfe2.png",
+    "image_sha256": "e81ca930cb1a9e06abd930fab199538c1cb10061527457fe3faba03ad2f5dfe2",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "page-19300c18-7995-4099-a94c-b4c61d7622cb.png",
+    "stratum": "other/magazine"
+  },
+  {
+    "id": "e4/omnidoc_ocr/page-19300c18-7995-4099-a94c-b4c61d7622cb.png:box_id_2/256",
+    "task": "e4",
+    "source": "omnidoc_ocr/page-19300c18-7995-4099-a94c-b4c61d7622cb.png:box_id_2",
+    "source_task": "omnidoc_ocr",
+    "target_tokens": 256,
+    "size": [
+      1259,
+      208
+    ],
+    "image": "data/ext_images/08d9413912704dbd3fff962ba1a28c5695a64e82ba65b765de3a1451710a44e8.png",
+    "image_sha256": "08d9413912704dbd3fff962ba1a28c5695a64e82ba65b765de3a1451710a44e8",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "page-19300c18-7995-4099-a94c-b4c61d7622cb.png",
+    "stratum": "other/magazine"
+  },
+  {
+    "id": "e4/omnidoc_ocr/page-19300c18-7995-4099-a94c-b4c61d7622cb.png:box_id_2/576",
+    "task": "e4",
+    "source": "omnidoc_ocr/page-19300c18-7995-4099-a94c-b4c61d7622cb.png:box_id_2",
+    "source_task": "omnidoc_ocr",
+    "target_tokens": 576,
+    "size": [
+      1888,
+      312
+    ],
+    "image": "data/ext_images/2f069d4dcc892c4c4d99dd318d5b59cb74cf41adf5505a3da7de6a41303a0846.png",
+    "image_sha256": "2f069d4dcc892c4c4d99dd318d5b59cb74cf41adf5505a3da7de6a41303a0846",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "page-19300c18-7995-4099-a94c-b4c61d7622cb.png",
+    "stratum": "other/magazine"
+  },
+  {
+    "id": "e4/omnidoc_ocr/page-19300c18-7995-4099-a94c-b4c61d7622cb.png:box_id_2/960",
+    "task": "e4",
+    "source": "omnidoc_ocr/page-19300c18-7995-4099-a94c-b4c61d7622cb.png:box_id_2",
+    "source_task": "omnidoc_ocr",
+    "target_tokens": 960,
+    "size": [
+      2438,
+      403
+    ],
+    "image": "data/ext_images/49184593807cdfca30d1516ed6ec1dda294ed5a7ecda1633817a551705acdf55.png",
+    "image_sha256": "49184593807cdfca30d1516ed6ec1dda294ed5a7ecda1633817a551705acdf55",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "page-19300c18-7995-4099-a94c-b4c61d7622cb.png",
+    "stratum": "other/magazine"
+  },
+  {
+    "id": "e4/omnidoc_ocr/yanbaopptmerge_yanbaoPPT_1360.jpg:2/64",
+    "task": "e4",
+    "source": "omnidoc_ocr/yanbaopptmerge_yanbaoPPT_1360.jpg:2",
+    "source_task": "omnidoc_ocr",
+    "target_tokens": 64,
+    "size": [
+      460,
+      143
+    ],
+    "image": "data/ext_images/874032d3f8de8903086d8ab23593b6ad27cfd77149dd5f99717ec1432fffb62d.png",
+    "image_sha256": "874032d3f8de8903086d8ab23593b6ad27cfd77149dd5f99717ec1432fffb62d",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "yanbaopptmerge_yanbaoPPT_1360.jpg",
+    "stratum": "simplified_chinese/PPT2PDF"
+  },
+  {
+    "id": "e4/omnidoc_ocr/yanbaopptmerge_yanbaoPPT_1360.jpg:2/144",
+    "task": "e4",
+    "source": "omnidoc_ocr/yanbaopptmerge_yanbaoPPT_1360.jpg:2",
+    "source_task": "omnidoc_ocr",
+    "target_tokens": 144,
+    "size": [
+      690,
+      214
+    ],
+    "image": "data/ext_images/d3dc12c7c62e089f5bab16175410e40138737d43a1039a8dc32fc5c9c07f5773.png",
+    "image_sha256": "d3dc12c7c62e089f5bab16175410e40138737d43a1039a8dc32fc5c9c07f5773",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "yanbaopptmerge_yanbaoPPT_1360.jpg",
+    "stratum": "simplified_chinese/PPT2PDF"
+  },
+  {
+    "id": "e4/omnidoc_ocr/yanbaopptmerge_yanbaoPPT_1360.jpg:2/256",
+    "task": "e4",
+    "source": "omnidoc_ocr/yanbaopptmerge_yanbaoPPT_1360.jpg:2",
+    "source_task": "omnidoc_ocr",
+    "target_tokens": 256,
+    "size": [
+      920,
+      285
+    ],
+    "image": "data/ext_images/8f41bb2e8cad345608c879d1d68fef6b1627f1104069d340fb2a26f9b3a1a4e0.png",
+    "image_sha256": "8f41bb2e8cad345608c879d1d68fef6b1627f1104069d340fb2a26f9b3a1a4e0",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "yanbaopptmerge_yanbaoPPT_1360.jpg",
+    "stratum": "simplified_chinese/PPT2PDF"
+  },
+  {
+    "id": "e4/omnidoc_ocr/yanbaopptmerge_yanbaoPPT_1360.jpg:2/576",
+    "task": "e4",
+    "source": "omnidoc_ocr/yanbaopptmerge_yanbaoPPT_1360.jpg:2",
+    "source_task": "omnidoc_ocr",
+    "target_tokens": 576,
+    "size": [
+      1380,
+      428
+    ],
+    "image": "data/ext_images/990b75d089f400e87c0dd73c35be0eeb95a65e23852107ac02cc5d357f9723b2.png",
+    "image_sha256": "990b75d089f400e87c0dd73c35be0eeb95a65e23852107ac02cc5d357f9723b2",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "yanbaopptmerge_yanbaoPPT_1360.jpg",
+    "stratum": "simplified_chinese/PPT2PDF"
+  },
+  {
+    "id": "e4/omnidoc_ocr/yanbaopptmerge_yanbaoPPT_1360.jpg:2/960",
+    "task": "e4",
+    "source": "omnidoc_ocr/yanbaopptmerge_yanbaoPPT_1360.jpg:2",
+    "source_task": "omnidoc_ocr",
+    "target_tokens": 960,
+    "size": [
+      1781,
+      552
+    ],
+    "image": "data/ext_images/70d762343fe158d379fd5823cec4e9fd45e4a1ba0666346e796a611a4a80f29c.png",
+    "image_sha256": "70d762343fe158d379fd5823cec4e9fd45e4a1ba0666346e796a611a4a80f29c",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "yanbaopptmerge_yanbaoPPT_1360.jpg",
+    "stratum": "simplified_chinese/PPT2PDF"
+  },
+  {
+    "id": "e4/omnidoc_ocr/page-8e2f7ce3-83c4-4977-b6dc-278394c4bd64.png:box-7jl5uv5z/64",
+    "task": "e4",
+    "source": "omnidoc_ocr/page-8e2f7ce3-83c4-4977-b6dc-278394c4bd64.png:box-7jl5uv5z",
+    "source_task": "omnidoc_ocr",
+    "target_tokens": 64,
+    "size": [
+      101,
+      648
+    ],
+    "image": "data/ext_images/4014cdc9d47c4c2131ac2f4a640e13da08d9e9b43531e0d689a0b8964cb1e65a.png",
+    "image_sha256": "4014cdc9d47c4c2131ac2f4a640e13da08d9e9b43531e0d689a0b8964cb1e65a",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "page-8e2f7ce3-83c4-4977-b6dc-278394c4bd64.png",
+    "stratum": "simplified_chinese/historical_document"
+  },
+  {
+    "id": "e4/omnidoc_ocr/page-8e2f7ce3-83c4-4977-b6dc-278394c4bd64.png:box-7jl5uv5z/144",
+    "task": "e4",
+    "source": "omnidoc_ocr/page-8e2f7ce3-83c4-4977-b6dc-278394c4bd64.png:box-7jl5uv5z",
+    "source_task": "omnidoc_ocr",
+    "target_tokens": 144,
+    "size": [
+      152,
+      972
+    ],
+    "image": "data/ext_images/6be6de9ffcaa0519564e124ba6d83991c71a0919af1ef2945299a17cc6a45173.png",
+    "image_sha256": "6be6de9ffcaa0519564e124ba6d83991c71a0919af1ef2945299a17cc6a45173",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "page-8e2f7ce3-83c4-4977-b6dc-278394c4bd64.png",
+    "stratum": "simplified_chinese/historical_document"
+  },
+  {
+    "id": "e4/omnidoc_ocr/page-8e2f7ce3-83c4-4977-b6dc-278394c4bd64.png:box-7jl5uv5z/256",
+    "task": "e4",
+    "source": "omnidoc_ocr/page-8e2f7ce3-83c4-4977-b6dc-278394c4bd64.png:box-7jl5uv5z",
+    "source_task": "omnidoc_ocr",
+    "target_tokens": 256,
+    "size": [
+      202,
+      1296
+    ],
+    "image": "data/ext_images/1e10f2f440fb1f6d87cfbe83285de344b4ad03f467ec1019206b9a77487a6a9f.png",
+    "image_sha256": "1e10f2f440fb1f6d87cfbe83285de344b4ad03f467ec1019206b9a77487a6a9f",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "page-8e2f7ce3-83c4-4977-b6dc-278394c4bd64.png",
+    "stratum": "simplified_chinese/historical_document"
+  },
+  {
+    "id": "e4/omnidoc_ocr/page-8e2f7ce3-83c4-4977-b6dc-278394c4bd64.png:box-7jl5uv5z/576",
+    "task": "e4",
+    "source": "omnidoc_ocr/page-8e2f7ce3-83c4-4977-b6dc-278394c4bd64.png:box-7jl5uv5z",
+    "source_task": "omnidoc_ocr",
+    "target_tokens": 576,
+    "size": [
+      303,
+      1944
+    ],
+    "image": "data/ext_images/9a24cd8734a94d118eb3cf8b50aae1a1f1ebfb36386483c552d5bdbf17b22bbf.png",
+    "image_sha256": "9a24cd8734a94d118eb3cf8b50aae1a1f1ebfb36386483c552d5bdbf17b22bbf",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "page-8e2f7ce3-83c4-4977-b6dc-278394c4bd64.png",
+    "stratum": "simplified_chinese/historical_document"
+  },
+  {
+    "id": "e4/omnidoc_ocr/page-8e2f7ce3-83c4-4977-b6dc-278394c4bd64.png:box-7jl5uv5z/960",
+    "task": "e4",
+    "source": "omnidoc_ocr/page-8e2f7ce3-83c4-4977-b6dc-278394c4bd64.png:box-7jl5uv5z",
+    "source_task": "omnidoc_ocr",
+    "target_tokens": 960,
+    "size": [
+      392,
+      2510
+    ],
+    "image": "data/ext_images/de341936bed01656c86117a258ae4de2acd12847c243c69b94efaa2895225a0c.png",
+    "image_sha256": "de341936bed01656c86117a258ae4de2acd12847c243c69b94efaa2895225a0c",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "page-8e2f7ce3-83c4-4977-b6dc-278394c4bd64.png",
+    "stratum": "simplified_chinese/historical_document"
+  },
+  {
+    "id": "e4/chartqa/2441@row2441/64",
+    "task": "e4",
+    "source": "chartqa/2441@row2441",
+    "source_task": "chartqa",
+    "target_tokens": 64,
+    "size": [
+      307,
+      214
+    ],
+    "image": "data/ext_images/9f90cb39f6b3a5154a68104321aed93a43b0b0d00a16853a05366b1e5fcbae2e.png",
+    "image_sha256": "9f90cb39f6b3a5154a68104321aed93a43b0b0d00a16853a05366b1e5fcbae2e",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "4bbae2f00b1a6abe2e0ceb892b93bfe5aa8ce3ffdadbe307713d6c01bcbb112e",
+    "stratum": "augmented_test"
+  },
+  {
+    "id": "e4/chartqa/2441@row2441/144",
+    "task": "e4",
+    "source": "chartqa/2441@row2441",
+    "source_task": "chartqa",
+    "target_tokens": 144,
+    "size": [
+      460,
+      320
+    ],
+    "image": "data/ext_images/3e0223c7d0a2c92c0851cf2070b6856302602fafd5c841a44103c70e85eab29e.png",
+    "image_sha256": "3e0223c7d0a2c92c0851cf2070b6856302602fafd5c841a44103c70e85eab29e",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "4bbae2f00b1a6abe2e0ceb892b93bfe5aa8ce3ffdadbe307713d6c01bcbb112e",
+    "stratum": "augmented_test"
+  },
+  {
+    "id": "e4/chartqa/2441@row2441/256",
+    "task": "e4",
+    "source": "chartqa/2441@row2441",
+    "source_task": "chartqa",
+    "target_tokens": 256,
+    "size": [
+      614,
+      427
+    ],
+    "image": "data/ext_images/77642fb21179e62007362ea86fc753827a97f99b3959941fa83c6b189aa9639c.png",
+    "image_sha256": "77642fb21179e62007362ea86fc753827a97f99b3959941fa83c6b189aa9639c",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "4bbae2f00b1a6abe2e0ceb892b93bfe5aa8ce3ffdadbe307713d6c01bcbb112e",
+    "stratum": "augmented_test"
+  },
+  {
+    "id": "e4/chartqa/2441@row2441/576",
+    "task": "e4",
+    "source": "chartqa/2441@row2441",
+    "source_task": "chartqa",
+    "target_tokens": 576,
+    "size": [
+      920,
+      641
+    ],
+    "image": "data/ext_images/ea28a1ba6a6db359d7547a0c6b7d6b64745cd1fc0f4113f909654ca99eb86905.png",
+    "image_sha256": "ea28a1ba6a6db359d7547a0c6b7d6b64745cd1fc0f4113f909654ca99eb86905",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "4bbae2f00b1a6abe2e0ceb892b93bfe5aa8ce3ffdadbe307713d6c01bcbb112e",
+    "stratum": "augmented_test"
+  },
+  {
+    "id": "e4/chartqa/2441@row2441/960",
+    "task": "e4",
+    "source": "chartqa/2441@row2441",
+    "source_task": "chartqa",
+    "target_tokens": 960,
+    "size": [
+      1188,
+      827
+    ],
+    "image": "data/ext_images/682890eb46a57a1173c81359eb444c8e167d24a4d072223423a5aba9ce006531.png",
+    "image_sha256": "682890eb46a57a1173c81359eb444c8e167d24a4d072223423a5aba9ce006531",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "4bbae2f00b1a6abe2e0ceb892b93bfe5aa8ce3ffdadbe307713d6c01bcbb112e",
+    "stratum": "augmented_test"
+  },
+  {
+    "id": "e4/chartqa/1864@row1864/64",
+    "task": "e4",
+    "source": "chartqa/1864@row1864",
+    "source_task": "chartqa",
+    "target_tokens": 64,
+    "size": [
+      307,
+      214
+    ],
+    "image": "data/ext_images/b8acb4c7321b4ee2aead8fc2ef24ea6be3efc6cdd581e7f13564a60c6430e0f7.png",
+    "image_sha256": "b8acb4c7321b4ee2aead8fc2ef24ea6be3efc6cdd581e7f13564a60c6430e0f7",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "15f45656b8a3acd7bd2c3e84f8096ec5889ca6c0a53e2a665373beb3a24eede4",
+    "stratum": "augmented_test"
+  },
+  {
+    "id": "e4/chartqa/1864@row1864/144",
+    "task": "e4",
+    "source": "chartqa/1864@row1864",
+    "source_task": "chartqa",
+    "target_tokens": 144,
+    "size": [
+      460,
+      320
+    ],
+    "image": "data/ext_images/a543716001092e2d23991e96dceb15f2c981c18461f3219b1d535630c5390163.png",
+    "image_sha256": "a543716001092e2d23991e96dceb15f2c981c18461f3219b1d535630c5390163",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "15f45656b8a3acd7bd2c3e84f8096ec5889ca6c0a53e2a665373beb3a24eede4",
+    "stratum": "augmented_test"
+  },
+  {
+    "id": "e4/chartqa/1864@row1864/256",
+    "task": "e4",
+    "source": "chartqa/1864@row1864",
+    "source_task": "chartqa",
+    "target_tokens": 256,
+    "size": [
+      614,
+      427
+    ],
+    "image": "data/ext_images/cd8c30411699fae1bb55a552f20625bf7f9b3737b4d7fc5012ac5e5cd5f6727d.png",
+    "image_sha256": "cd8c30411699fae1bb55a552f20625bf7f9b3737b4d7fc5012ac5e5cd5f6727d",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "15f45656b8a3acd7bd2c3e84f8096ec5889ca6c0a53e2a665373beb3a24eede4",
+    "stratum": "augmented_test"
+  },
+  {
+    "id": "e4/chartqa/1864@row1864/576",
+    "task": "e4",
+    "source": "chartqa/1864@row1864",
+    "source_task": "chartqa",
+    "target_tokens": 576,
+    "size": [
+      920,
+      641
+    ],
+    "image": "data/ext_images/72aaee45f976ead44da00fecc31b384d8f202b3de3f5d0c57883c09c56909e49.png",
+    "image_sha256": "72aaee45f976ead44da00fecc31b384d8f202b3de3f5d0c57883c09c56909e49",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "15f45656b8a3acd7bd2c3e84f8096ec5889ca6c0a53e2a665373beb3a24eede4",
+    "stratum": "augmented_test"
+  },
+  {
+    "id": "e4/chartqa/1864@row1864/960",
+    "task": "e4",
+    "source": "chartqa/1864@row1864",
+    "source_task": "chartqa",
+    "target_tokens": 960,
+    "size": [
+      1188,
+      827
+    ],
+    "image": "data/ext_images/ef5c5d9490fe2dd5f1af37fc015cd94f7e5a3b6738c1bc62ad6deae41dba761d.png",
+    "image_sha256": "ef5c5d9490fe2dd5f1af37fc015cd94f7e5a3b6738c1bc62ad6deae41dba761d",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "15f45656b8a3acd7bd2c3e84f8096ec5889ca6c0a53e2a665373beb3a24eede4",
+    "stratum": "augmented_test"
+  },
+  {
+    "id": "e4/chartqa/114@row114/64",
+    "task": "e4",
+    "source": "chartqa/114@row114",
+    "source_task": "chartqa",
+    "target_tokens": 64,
+    "size": [
+      305,
+      215
+    ],
+    "image": "data/ext_images/19dc7bfa47d93240e7e2eaa698dc89ea92d4f2243ea20910a3a991439776856a.png",
+    "image_sha256": "19dc7bfa47d93240e7e2eaa698dc89ea92d4f2243ea20910a3a991439776856a",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "f17f8c178327a515683ec2f34c58b86d506d913a1dee1e0b23a0accfc7b3b82d",
+    "stratum": "human_test"
+  },
+  {
+    "id": "e4/chartqa/114@row114/144",
+    "task": "e4",
+    "source": "chartqa/114@row114",
+    "source_task": "chartqa",
+    "target_tokens": 144,
+    "size": [
+      457,
+      323
+    ],
+    "image": "data/ext_images/1623193f5b345703f0a74480ac17f9165f89e5143163d0e0e1c1a0ab4396096e.png",
+    "image_sha256": "1623193f5b345703f0a74480ac17f9165f89e5143163d0e0e1c1a0ab4396096e",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "f17f8c178327a515683ec2f34c58b86d506d913a1dee1e0b23a0accfc7b3b82d",
+    "stratum": "human_test"
+  },
+  {
+    "id": "e4/chartqa/114@row114/256",
+    "task": "e4",
+    "source": "chartqa/114@row114",
+    "source_task": "chartqa",
+    "target_tokens": 256,
+    "size": [
+      609,
+      430
+    ],
+    "image": "data/ext_images/e0642e5f66f67f9594c4e486ce095e1163ff149790c816deab869ce5a300ae97.png",
+    "image_sha256": "e0642e5f66f67f9594c4e486ce095e1163ff149790c816deab869ce5a300ae97",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "f17f8c178327a515683ec2f34c58b86d506d913a1dee1e0b23a0accfc7b3b82d",
+    "stratum": "human_test"
+  },
+  {
+    "id": "e4/chartqa/114@row114/576",
+    "task": "e4",
+    "source": "chartqa/114@row114",
+    "source_task": "chartqa",
+    "target_tokens": 576,
+    "size": [
+      914,
+      645
+    ],
+    "image": "data/ext_images/2c2647ce9366fb77f445809be69669a70a9b173a3c6ea9ca2f07b794d249a0a7.png",
+    "image_sha256": "2c2647ce9366fb77f445809be69669a70a9b173a3c6ea9ca2f07b794d249a0a7",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "f17f8c178327a515683ec2f34c58b86d506d913a1dee1e0b23a0accfc7b3b82d",
+    "stratum": "human_test"
+  },
+  {
+    "id": "e4/chartqa/114@row114/960",
+    "task": "e4",
+    "source": "chartqa/114@row114",
+    "source_task": "chartqa",
+    "target_tokens": 960,
+    "size": [
+      1180,
+      833
+    ],
+    "image": "data/ext_images/4a1edbb5b5d58dcf71a5f3126f5be8f40e1eaa3acf213026412b3cac6ef31675.png",
+    "image_sha256": "4a1edbb5b5d58dcf71a5f3126f5be8f40e1eaa3acf213026412b3cac6ef31675",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "f17f8c178327a515683ec2f34c58b86d506d913a1dee1e0b23a0accfc7b3b82d",
+    "stratum": "human_test"
+  },
+  {
+    "id": "e4/chartqa/558@row558/64",
+    "task": "e4",
+    "source": "chartqa/558@row558",
+    "source_task": "chartqa",
+    "target_tokens": 64,
+    "size": [
+      263,
+      250
+    ],
+    "image": "data/ext_images/6a847f9069d20f5b5cd574b76b84a96c9d60b2f78b49ae56e7792b0a4b787a62.png",
+    "image_sha256": "6a847f9069d20f5b5cd574b76b84a96c9d60b2f78b49ae56e7792b0a4b787a62",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "b5ac93bb47e79a161cdaa35cd73cfc1e42763d57a2de073a51018c4bab795a7d",
+    "stratum": "human_test"
+  },
+  {
+    "id": "e4/chartqa/558@row558/144",
+    "task": "e4",
+    "source": "chartqa/558@row558",
+    "source_task": "chartqa",
+    "target_tokens": 144,
+    "size": [
+      394,
+      374
+    ],
+    "image": "data/ext_images/07bf1054cfd8fea48a96250a85802cc37a1f859433731a58c69012c2b9562309.png",
+    "image_sha256": "07bf1054cfd8fea48a96250a85802cc37a1f859433731a58c69012c2b9562309",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "b5ac93bb47e79a161cdaa35cd73cfc1e42763d57a2de073a51018c4bab795a7d",
+    "stratum": "human_test"
+  },
+  {
+    "id": "e4/chartqa/558@row558/256",
+    "task": "e4",
+    "source": "chartqa/558@row558",
+    "source_task": "chartqa",
+    "target_tokens": 256,
+    "size": [
+      525,
+      499
+    ],
+    "image": "data/ext_images/db06aeceeec654af07c3dd7793f8265416d7c244b5f44399d9656d35a981d6be.png",
+    "image_sha256": "db06aeceeec654af07c3dd7793f8265416d7c244b5f44399d9656d35a981d6be",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "b5ac93bb47e79a161cdaa35cd73cfc1e42763d57a2de073a51018c4bab795a7d",
+    "stratum": "human_test"
+  },
+  {
+    "id": "e4/chartqa/558@row558/576",
+    "task": "e4",
+    "source": "chartqa/558@row558",
+    "source_task": "chartqa",
+    "target_tokens": 576,
+    "size": [
+      788,
+      749
+    ],
+    "image": "data/ext_images/3d48325b3c28a1f3a2b3f4b441afcd2deeaa3a8f26658280cbdcde65c6d0b9d9.png",
+    "image_sha256": "3d48325b3c28a1f3a2b3f4b441afcd2deeaa3a8f26658280cbdcde65c6d0b9d9",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "b5ac93bb47e79a161cdaa35cd73cfc1e42763d57a2de073a51018c4bab795a7d",
+    "stratum": "human_test"
+  },
+  {
+    "id": "e4/chartqa/558@row558/960",
+    "task": "e4",
+    "source": "chartqa/558@row558",
+    "source_task": "chartqa",
+    "target_tokens": 960,
+    "size": [
+      1017,
+      966
+    ],
+    "image": "data/ext_images/8672c4e8a8d30fc93ec18391d3f7c47a45d4563810fa3eab2fedd5616b5a079d.png",
+    "image_sha256": "8672c4e8a8d30fc93ec18391d3f7c47a45d4563810fa3eab2fedd5616b5a079d",
+    "prompt": "Describe this image in detail, including all visible text.",
+    "group": "b5ac93bb47e79a161cdaa35cd73cfc1e42763d57a2de073a51018c4bab795a7d",
+    "stratum": "human_test"
+  }
+]
