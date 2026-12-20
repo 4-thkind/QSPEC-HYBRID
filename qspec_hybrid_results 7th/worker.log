@@ -1,0 +1,731 @@
+Attached GPU: NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 595.71.05
+Downloading cpython-3.12.13-linux-x86_64-gnu (download) (32.6MiB)
+ Downloaded cpython-3.12.13-linux-x86_64-gnu (download)
+Using CPython 3.12.13
+Creating virtual environment at: .venv-hybrid
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+Initialized empty Git repository in /marimo/qspec_hybrid_project_8e523c89/tooling/modelopt/.git/
+From https://github.com/NVIDIA/Model-Optimizer
+ * branch            d7cbff3486a3ffb1a357e32d9810da0bfc649709 -> FETCH_HEAD
+HEAD is now at d7cbff3 Fix import modelopt.torch without the [hf] extra (#2671)
+Using Python 3.12.13 environment at: .venv-hybrid
+Resolved 243 packages in 1m 00s
+   Building nvidia-modelopt @ file:///marimo/qspec_hybrid_project_8e523c89/tooling/modelopt
+Downloading pillow (6.8MiB)
+Downloading sympy (6.0MiB)
+Downloading zstandard (5.3MiB)
+Downloading fonttools (5.2MiB)
+Downloading nvidia-cudnn-cu13 (349.2MiB)
+Downloading tilelang (48.2MiB)
+Downloading pandas (11.5MiB)
+Downloading matplotlib (9.4MiB)
+Downloading torchcodec (9.5MiB)
+Downloading pynvvideocodec (41.2MiB)
+Downloading opencv-python-headless (58.4MiB)
+Downloading diffusers (6.1MiB)
+Downloading nvidia-cusparselt-cu13 (162.3MiB)
+Downloading scipy (33.7MiB)
+Downloading torchvision (7.3MiB)
+Downloading vllm (305.7MiB)
+Downloading cuda-core (6.3MiB)
+Downloading instanttensor (7.0MiB)
+Downloading transformers (11.7MiB)
+Downloading numpy (15.8MiB)
+Downloading nvidia-nvjitlink (44.5MiB)
+Downloading nccl-extensions (21.5MiB)
+Downloading nvidia-cuda-nvdisasm (4.9MiB)
+Downloading mistral-common (6.3MiB)
+Downloading nvidia-nvshmem-cu13 (57.6MiB)
+Downloading triton (188.6MiB)
+Downloading nvidia-nccl-cu13 (196.4MiB)
+Downloading tokenspeed-triton (90.5MiB)
+Downloading flashinfer-cubin (1.5GiB)
+Downloading nvidia-curand (56.8MiB)
+Downloading z3-solver (27.9MiB)
+Downloading nvidia-cublas (403.5MiB)
+Downloading nvidia-cudnn-frontend (9.7MiB)
+Downloading nvidia-cuda-nvcc (44.8MiB)
+Downloading llvmlite (53.7MiB)
+Downloading nvidia-cutlass-dsl-libs-cu12 (84.6MiB)
+Downloading nvidia-cutlass-dsl-libs-cu13 (84.2MiB)
+Downloading torch (502.2MiB)
+Downloading pycountry (7.7MiB)
+Downloading pyarrow (52.5MiB)
+Downloading cuda-bindings (8.0MiB)
+Downloading nvidia-cusolver (191.6MiB)
+Downloading grpcio (7.0MiB)
+Downloading nvidia-cuda-nvrtc (86.0MiB)
+Downloading pulp (15.6MiB)
+Downloading nvidia-cusparse (139.2MiB)
+Downloading nvidia-cufft (204.2MiB)
+Downloading nvidia-nvvm (71.7MiB)
+Downloading nvidia-cuda-cupti (10.2MiB)
+Downloading flashinfer-python (32.1MiB)
+      Built nvidia-modelopt @ file:///marimo/qspec_hybrid_project_8e523c89/tooling/modelopt
+ Downloaded nvidia-cuda-nvdisasm
+ Downloaded flashinfer-python
+Downloading cryptography (4.5MiB)
+ Downloaded fonttools
+Downloading uvloop (4.3MiB)
+Downloading mlflow-skinny (4.2MiB)
+ Downloaded zstandard
+Downloading hf-xet (4.1MiB)
+ Downloaded sympy
+Downloading nvidia-cuda-cccl (3.9MiB)
+ Downloaded diffusers
+Downloading numba (3.6MiB)
+ Downloaded mistral-common
+ Downloaded cuda-core
+Downloading nccl4py (3.5MiB)
+Downloading oss-harmony (3.4MiB)
+ Downloaded pillow
+Downloading tokenizers (3.2MiB)
+ Downloaded instanttensor
+Downloading rapidfuzz (3.0MiB)
+ Downloaded grpcio
+Downloading llguidance (2.9MiB)
+ Downloaded torchvision
+Downloading nvidia-cutlass-dsl-libs-base (2.7MiB)
+ Downloaded pycountry
+Downloading fastsafetensors (2.6MiB)
+ Downloaded cuda-bindings
+Downloading apache-tvm-ffi (2.6MiB)
+ Downloaded matplotlib
+ Downloaded hf-xet
+ Downloaded mlflow-skinny
+Downloading anthropic (2.3MiB)
+Downloading openai (2.3MiB)
+ Downloaded torchcodec
+Downloading outlines-core (2.2MiB)
+ Downloaded uvloop
+Downloading pydantic-core (2.2MiB)
+Downloading nvidia-cuda-runtime (2.1MiB)
+ Downloaded cryptography
+ Downloaded oss-harmony
+Downloading networkx (2.0MiB)
+ Downloaded numba
+ Downloaded nvidia-cudnn-frontend
+Downloading aiohttp (1.8MiB)
+Downloading torchaudio (1.7MiB)
+Downloading nltk (1.6MiB)
+ Downloaded nvidia-cuda-cccl
+ Downloaded nccl4py
+Downloading sentencepiece (1.6MiB)
+Downloading kiwisolver (1.4MiB)
+ Downloaded tokenizers
+ Downloaded nvidia-cutlass-dsl-libs-base
+Downloading pygments (1.2MiB)
+Downloading xgrammar (1.2MiB)
+ Downloaded llguidance
+ Downloaded rapidfuzz
+Downloading nvidia-cutlass-dsl-libs-core (1.2MiB)
+Downloading nvidia-cufile (1.2MiB)
+ Downloaded nvidia-cuda-cupti
+ Downloaded fastsafetensors
+Downloading tiktoken (1.1MiB)
+Downloading databricks-sdk (1.1MiB)
+ Downloaded apache-tvm-ffi
+Downloading setuptools (1.0MiB)
+ Downloaded kiwisolver
+ Downloaded pygments
+ Downloaded nltk
+ Downloaded xgrammar
+ Downloaded nvidia-cufile
+ Downloaded nvidia-cutlass-dsl-libs-core
+ Downloaded torchaudio
+ Downloaded outlines-core
+ Downloaded sentencepiece
+ Downloaded pandas
+ Downloaded transformers
+ Downloaded aiohttp
+ Downloaded nvidia-cuda-runtime
+ Downloaded pydantic-core
+ Downloaded databricks-sdk
+ Downloaded tiktoken
+ Downloaded openai
+ Downloaded networkx
+ Downloaded setuptools
+ Downloaded anthropic
+   Building transformers-stream-generator==0.0.5
+      Built transformers-stream-generator==0.0.5
+ Downloaded pulp
+ Downloaded numpy
+ Downloaded nccl-extensions
+ Downloaded z3-solver
+ Downloaded scipy
+ Downloaded pynvvideocodec
+ Downloaded nvidia-nvjitlink
+ Downloaded nvidia-cuda-nvcc
+ Downloaded tilelang
+ Downloaded pyarrow
+ Downloaded llvmlite
+ Downloaded nvidia-curand
+ Downloaded nvidia-nvshmem-cu13
+ Downloaded opencv-python-headless
+ Downloaded nvidia-nvvm
+ Downloaded nvidia-cutlass-dsl-libs-cu13
+ Downloaded nvidia-cutlass-dsl-libs-cu12
+ Downloaded nvidia-cuda-nvrtc
+ Downloaded tokenspeed-triton
+ Downloaded flashinfer-cubin
+ Downloaded nvidia-cusparse
+ Downloaded nvidia-cusparselt-cu13
+ Downloaded triton
+ Downloaded nvidia-cusolver
+ Downloaded nvidia-nccl-cu13
+ Downloaded nvidia-cufft
+ Downloaded vllm
+ Downloaded nvidia-cudnn-cu13
+ Downloaded nvidia-cublas
+ Downloaded torch
+Prepared 242 packages in 2m 07s
+Installed 243 packages in 4.32s
+ + accelerate==1.15.0
+ + agent-detector==2.0.0
+ + aiohappyeyeballs==2.7.1
+ + aiohttp==3.14.5
+ + aiosignal==1.4.0
+ + annotated-doc==0.0.5
+ + annotated-types==0.8.0
+ + anthropic==2.7.0
+ + anyio==4.16.0
+ + apache-tvm-ffi==0.1.11
+ + astor==0.8.1
+ + attrs==26.1.0
+ + blake3==1.0.11
+ + cachetools==7.3.0
+ + cbor2==6.2.1
+ + certifi==2026.10.23
+ + cffi==2.1.1
+ + charset-normalizer==3.5.2
+ + click==8.5.1
+ + cloudpickle==3.1.2
+ + compressed-tensors==0.17.0
+ + contourpy==1.4.0
+ + cryptography==50.0.2
+ + cuda-bindings==13.5.0
+ + cuda-core==1.2.2
+ + cuda-pathfinder==1.8.6
+ + cuda-python==13.5.0
+ + cuda-tile==1.8.0
+ + cuda-toolkit==13.0.3.0
+ + cycler==0.12.1
+ + databricks-sdk==0.163.0
+ + datasets==5.1.0
+ + defusedxml==0.7.1
+ + depyf==0.20.0
+ + detect-installer==0.2.1
+ + diffusers==0.42.1
+ + dill==0.4.1
+ + dnspython==2.9.2
+ + docstring-parser==0.18.0
+ + einops==0.8.2
+ + email-validator==2.3.0
+ + fastapi==0.136.3
+ + fastapi-cli==0.0.32
+ + fastapi-cloud-cli==0.27.1
+ + fastar==0.12.0
+ + fastsafetensors==0.5.0
+ + filelock==4.2.10
+ + fire==0.7.1
+ + flashinfer-cubin==0.7.0.post1
+ + flashinfer-python==0.7.0.post1
+ + fonttools==4.68.0
+ + frozenlist==1.8.0
+ + fsspec==2026.7.0
+ + gitdb==4.0.12
+ + gitpython==3.2.1
+ + google-auth==2.62.1
+ + googleapis-common-protos==1.76.0
+ + grpcio==1.85.1
+ + h11==0.16.0
+ + hf-xet==1.8.0
+ + httpcore==1.0.9
+ + httpcore2==2.16.0
+ + httptools==0.9.0
+ + httpx==0.28.1
+ + httpx2==2.16.0
+ + huggingface-hub==1.33.0
+ + humming-kernels==0.1.16
+ + idna==3.20
+ + ijson==3.6.0
+ + importlib-metadata==10.2.0
+ + instanttensor==0.2.3
+ + interegular==0.3.3
+ + jinja2==3.1.6
+ + jiter==0.19.0
+ + jmespath==1.1.0
+ + joblib==1.6.0
+ + jsonschema==4.26.0
+ + jsonschema-specifications==2025.9.1
+ + kiwisolver==1.5.1
+ + lark==1.2.2
+ + lazy-importer==0.1.0
+ + levenshtein==0.27.5
+ + llguidance==1.7.6
+ + llvmlite==0.47.0
+ + lm-format-enforcer==0.11.3
+ + loguru==0.7.3
+ + markdown-it-py==4.2.0
+ + markupsafe==3.0.4
+ + matplotlib==3.11.2
+ + mcp==2.3.0
+ + mcp-types==2.3.0
+ + mdurl==0.1.2
+ + mistral-common==1.13.1
+ + ml-dtypes==0.6.0
+ + mlflow-skinny==3.18.0
+ + model-hosting-container-standards==0.1.16
+ + mpmath==1.3.0
+ + msgspec==0.22.0
+ + multidict==7.2.1
+ + multiprocess==0.70.19
+ + nccl-extensions==0.1.0
+ + nccl4py==0.6.0
+ + networkx==3.7
+ + ninja==1.13.2
+ + nltk==3.10.4
+ + numba==0.65.0
+ + numpy==2.3.5
+ + nvidia-cublas==13.1.1.3
+ + nvidia-cuda-cccl==13.3.5.0.6
+ + nvidia-cuda-crt==13.5.37
+ + nvidia-cuda-cupti==13.0.85
+ + nvidia-cuda-nvcc==13.5.37
+ + nvidia-cuda-nvdisasm==13.5.37
+ + nvidia-cuda-nvrtc==13.0.88
+ + nvidia-cuda-runtime==13.0.96
+ + nvidia-cudnn-cu13==9.20.0.48
+ + nvidia-cudnn-frontend==1.31.0
+ + nvidia-cufft==12.0.0.61
+ + nvidia-cufile==1.15.1.6
+ + nvidia-curand==10.4.0.35
+ + nvidia-cusolver==12.0.4.66
+ + nvidia-cusparse==12.6.3.3
+ + nvidia-cusparselt-cu13==0.8.1
+ + nvidia-cutlass-dsl==4.7.1
+ + nvidia-cutlass-dsl-libs-base==4.7.1
+ + nvidia-cutlass-dsl-libs-core==4.7.1
+ + nvidia-cutlass-dsl-libs-cu12==4.7.1
+ + nvidia-cutlass-dsl-libs-cu13==4.7.1
+ + nvidia-ml-py==13.615.71
+ + nvidia-modelopt==0.0.1.dev1+gd7cbff348 (from file:///marimo/qspec_hybrid_project_8e523c89/tooling/modelopt)
+ + nvidia-nccl-cu13==2.29.7
+ + nvidia-nvjitlink==13.5.37
+ + nvidia-nvshmem-cu13==3.4.5
+ + nvidia-nvtx==13.0.85
+ + nvidia-nvvm==13.5.37
+ + nvtx==0.2.15
+ + omegaconf==2.4.0
+ + openai==3.48.0
+ + opencv-python-headless==5.0.0.93
+ + opentelemetry-api==1.45.2
+ + opentelemetry-exporter-http-transport==0.66b2
+ + opentelemetry-exporter-otlp==1.45.2
+ + opentelemetry-exporter-otlp-common==0.66b2
+ + opentelemetry-exporter-otlp-proto-common==1.45.2
+ + opentelemetry-exporter-otlp-proto-grpc==1.45.2
+ + opentelemetry-exporter-otlp-proto-http==1.45.2
+ + opentelemetry-proto==1.45.2
+ + opentelemetry-sdk==1.45.2
+ + opentelemetry-semantic-conventions==0.66b2
+ + opentelemetry-semantic-conventions-ai==0.5.1
+ + oss-harmony==0.0.12
+ + outlines-core==0.2.14
+ + packaging==26.3
+ + pandas==3.1.1
+ + partial-json-parser==0.2.1.1.post7
+ + peft==0.21.2
+ + pillow==13.0.0
+ + prometheus-client==0.26.0
+ + prometheus-fastapi-instrumentator==8.1.0
+ + propcache==0.5.4
+ + protobuf==7.36.2
+ + psutil==7.2.2
+ + pulp==3.3.2
+ + py-cpuinfo==9.0.0
+ + pyarrow==26.0.1
+ + pyasn1==0.6.5
+ + pyasn1-modules==0.4.2
+ + pybase64==1.5.1
+ + pycountry==26.2.16
+ + pycparser==3.12
+ + pydantic==2.14.3
+ + pydantic-core==2.50.4
+ + pydantic-extra-types==2.11.1
+ + pydantic-settings==2.16.2
+ + pygments==2.21.0
+ + pyjwt==2.15.1
+ + pynvvideocodec==2.0.4
+ + pyparsing==3.3.3
+ + python-dateutil==4.0.0
+ + python-dotenv==1.2.4
+ + python-json-logger==4.2.0
+ + python-levenshtein==0.27.5
+ + python-multipart==0.0.33
+ + pyyaml==6.0.3
+ + pyzmq==27.3.0
+ + quack-kernels==0.6.5
+ + rapidfuzz==3.14.6
+ + referencing==0.37.0
+ + regex==2026.11.9
+ + requests==2.34.2
+ + rich==15.0.0
+ + rich-toolkit==0.20.6
+ + rignore==0.8.1
+ + rpds-py==2026.9.1
+ + safetensors==0.8.0
+ + scipy==1.18.1
+ + sentencepiece==0.2.3
+ + sentry-sdk==2.74.0
+ + setproctitle==1.3.8
+ + setuptools==80.10.2
+ + shellingham==1.5.4
+ + six==1.17.0
+ + smmap==5.0.3
+ + sniffio==1.3.1
+ + sqlparse==0.6.1
+ + sse-starlette==3.7.0
+ + starlette==1.10.0
+ + supervisor==4.3.0
+ + sympy==1.14.0
+ + tabulate==0.10.0
+ + termcolor==3.3.0
+ + tiktoken==0.14.0
+ + tilelang==0.1.12
+ + tokenizers==0.23.3
+ + tokenspeed-mla==0.1.8
+ + tokenspeed-triton==3.9.10.post20261028
+ + torch==2.13.0
+ + torch-c-dlpack-ext==0.1.5
+ + torchaudio==2.11.0
+ + torchcodec==0.17.0
+ + torchvision==0.28.0
+ + tqdm==4.70.1
+ + transformers==5.17.0
+ + transformers-stream-generator==0.0.5
+ + triton==3.7.1
+ + truststore==0.10.5
+ + typer==0.29.0
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.5
+ + tzdata==2026.6
+ + urllib3==2.8.0
+ + uvicorn==0.54.0
+ + uvloop==0.23.0
+ + vllm==0.31.0
+ + watchfiles==1.3.0
+ + websockets==17.4
+ + wonderwords==3.0.1
+ + xgrammar==0.2.7
+ + xxhash==4.1.0
+ + yarl==1.25.1
+ + z3-solver==4.15.4.0
+ + zipp==4.1.2
+ + zstandard==0.25.0
+Using CPython 3.12.13 interpreter at: .venv-hybrid/bin/python
+Resolved 5 packages in 373ms
+Downloading nvidia-cuda-runtime (2.1MiB)
+Downloading nvidia-cuda-nvcc (35.7MiB)
+ Downloaded nvidia-cuda-runtime
+Downloading nvidia-curand (56.8MiB)
+Downloading nvidia-nvvm (58.7MiB)
+ Downloaded nvidia-cuda-nvcc
+ Downloaded nvidia-curand
+ Downloaded nvidia-nvvm
+Prepared 5 packages in 2.91s
+Installed 5 packages in 14ms
+ + nvidia-cuda-crt==13.0.88
+ + nvidia-cuda-nvcc==13.0.88
+ + nvidia-cuda-runtime==13.0.96
+ + nvidia-curand==10.4.0.35
+ + nvidia-nvvm==13.0.88
+Using Python 3.12.13 environment at: .venv-hybrid
+Checked 243 packages in 11ms
+All installed packages are compatible
+Using Python 3.12.13 environment at: .venv-hybrid
+<unknown>:402: SyntaxWarning: invalid escape sequence '\['
+<unknown>:402: SyntaxWarning: invalid escape sequence '\]'
+<unknown>:404: SyntaxWarning: invalid escape sequence '\('
+<unknown>:404: SyntaxWarning: invalid escape sequence '\)'
+Preparing frozen textvqa samples
+Downloading data:   0%|          | 0/20 [00:00<?, ?files/s]Downloading data:   5%|▌         | 1/20 [00:01<00:21,  1.16s/files]Downloading data:  10%|█         | 2/20 [00:03<00:30,  1.68s/files]Downloading data:  15%|█▌        | 3/20 [00:06<00:39,  2.33s/files]Downloading data:  20%|██        | 4/20 [00:09<00:39,  2.47s/files]Downloading data:  25%|██▌       | 5/20 [00:12<00:38,  2.57s/files]Downloading data:  30%|███       | 6/20 [00:14<00:33,  2.40s/files]Downloading data:  35%|███▌      | 7/20 [00:16<00:29,  2.30s/files]Downloading data:  40%|████      | 8/20 [00:17<00:25,  2.16s/files]Downloading data:  45%|████▌     | 9/20 [00:19<00:23,  2.13s/files]Downloading data:  50%|█████     | 10/20 [00:20<00:20,  2.02s/files]Downloading data:  55%|█████▌    | 11/20 [00:23<00:19,  2.11s/files]Downloading data:  60%|██████    | 12/20 [00:24<00:16,  2.05s/files]Downloading data:  65%|██████▌   | 13/20 [00:27<00:14,  2.08s/files]Downloading data:  70%|███████   | 14/20 [00:28<00:12,  2.04s/files]Downloading data:  75%|███████▌  | 15/20 [00:29<00:09,  2.00s/files]Downloading data:  80%|████████  | 16/20 [00:33<00:08,  2.08s/files]Downloading data:  85%|████████▌ | 17/20 [00:36<00:06,  2.17s/files]Downloading data:  90%|█████████ | 18/20 [00:38<00:04,  2.15s/files]Downloading data:  95%|█████████▌| 19/20 [00:41<00:02,  2.18s/files]Downloading data: 100%|██████████| 20/20 [00:46<00:00,  2.32s/files]Downloading data: 100%|██████████| 20/20 [00:46<00:00,  2.32s/files]
+Generating train split:   0%|          | 0/34602 [00:00<?, ? examples/s]Generating train split:   0%|          | 100/34602 [00:00<00:46, 736.09 examples/s]Generating train split:   1%|▏         | 500/34602 [00:00<00:44, 769.54 examples/s]Generating train split:   2%|▏         | 800/34602 [00:00<00:30, 1121.45 examples/s]Generating train split:   4%|▍         | 1300/34602 [00:00<00:18, 1808.82 examples/s]Generating train split:   5%|▌         | 1831/34602 [00:01<00:14, 2326.59 examples/s]Generating train split:   6%|▌         | 2131/34602 [00:01<00:13, 2398.23 examples/s]Generating train split:   8%|▊         | 2731/34602 [00:01<00:10, 3104.32 examples/s]Generating train split:  10%|▉         | 3331/34602 [00:01<00:09, 3371.44 examples/s]Generating train split:  11%|█         | 3862/34602 [00:01<00:08, 3595.91 examples/s]Generating train split:  13%|█▎        | 4462/34602 [00:01<00:07, 4095.20 examples/s]Generating train split:  15%|█▌        | 5292/34602 [00:01<00:06, 4632.57 examples/s]Generating train split:  17%|█▋        | 5992/34602 [00:01<00:05, 4770.11 examples/s]Generating train split:  19%|█▉        | 6592/34602 [00:02<00:07, 3784.61 examples/s]Generating train split:  20%|██        | 7022/34602 [00:02<00:13, 1977.15 examples/s]Generating train split:  21%|██▏       | 7422/34602 [00:04<00:33, 809.62 examples/s] Generating train split:  23%|██▎       | 7822/34602 [00:04<00:36, 734.56 examples/s]Generating train split:  23%|██▎       | 8022/34602 [00:05<00:32, 807.53 examples/s]Generating train split:  24%|██▍       | 8322/34602 [00:05<00:27, 964.73 examples/s]Generating train split:  25%|██▌       | 8752/34602 [00:05<00:21, 1175.26 examples/s]Generating train split:  26%|██▌       | 9052/34602 [00:05<00:18, 1355.50 examples/s]Generating train split:  28%|██▊       | 9852/34602 [00:05<00:11, 2204.92 examples/s]Generating train split:  30%|███       | 10482/34602 [00:05<00:08, 2716.20 examples/s]Generating train split:  31%|███▏      | 10882/34602 [00:05<00:08, 2898.54 examples/s]Generating train split:  33%|███▎      | 11382/34602 [00:09<00:49, 464.45 examples/s] Generating train split:  34%|███▍      | 11782/34602 [00:09<00:41, 555.51 examples/s]Generating train split:  35%|███▌      | 12212/34602 [00:09<00:30, 724.00 examples/s]Generating train split:  38%|███▊      | 13112/34602 [00:09<00:18, 1188.97 examples/s]Generating train split:  40%|████      | 13942/34602 [00:09<00:11, 1732.91 examples/s]Generating train split:  42%|████▏     | 14542/34602 [00:09<00:09, 2081.67 examples/s]Generating train split:  43%|████▎     | 15042/34602 [00:10<00:08, 2237.93 examples/s]Generating train split:  45%|████▍     | 15442/34602 [00:10<00:08, 2393.37 examples/s]Generating train split:  46%|████▋     | 16072/34602 [00:10<00:06, 2843.40 examples/s]Generating train split:  48%|████▊     | 16672/34602 [00:10<00:05, 3308.71 examples/s]Generating train split:  50%|████▉     | 17172/34602 [00:10<00:04, 3541.36 examples/s]Generating train split:  52%|█████▏    | 17902/34602 [00:10<00:03, 4272.84 examples/s]Generating train split:  54%|█████▍    | 18702/34602 [00:10<00:04, 3743.28 examples/s]Generating train split:  56%|█████▌    | 19332/34602 [00:11<00:04, 3096.86 examples/s]Generating train split:  57%|█████▋    | 19732/34602 [00:12<00:10, 1422.06 examples/s]Generating train split:  58%|█████▊    | 20032/34602 [00:12<00:15, 952.55 examples/s] Generating train split:  59%|█████▉    | 20432/34602 [00:13<00:12, 1124.52 examples/s]Generating train split:  60%|██████    | 20862/34602 [00:13<00:10, 1280.55 examples/s]Generating train split:  62%|██████▏   | 21362/34602 [00:13<00:11, 1167.43 examples/s]Generating train split:  62%|██████▏   | 21562/34602 [00:14<00:16, 805.85 examples/s] Generating train split:  63%|██████▎   | 21762/34602 [00:15<00:23, 549.57 examples/s]Generating train split:  63%|██████▎   | 21862/34602 [00:15<00:27, 471.75 examples/s]Generating train split:  63%|██████▎   | 21962/34602 [00:16<00:28, 444.85 examples/s]Generating train split:  65%|██████▍   | 22362/34602 [00:16<00:17, 697.85 examples/s]Generating train split:  66%|██████▌   | 22792/34602 [00:16<00:12, 978.54 examples/s]Generating train split:  67%|██████▋   | 23192/34602 [00:16<00:09, 1259.93 examples/s]Generating train split:  69%|██████▉   | 23792/34602 [00:16<00:05, 1823.31 examples/s]Generating train split:  70%|███████   | 24322/34602 [00:16<00:04, 2123.77 examples/s]Generating train split:  72%|███████▏  | 25022/34602 [00:17<00:03, 2805.67 examples/s]Generating train split:  74%|███████▍  | 25722/34602 [00:17<00:02, 3465.63 examples/s]Generating train split:  76%|███████▋  | 26452/34602 [00:17<00:01, 4223.07 examples/s]Generating train split:  79%|███████▉  | 27252/34602 [00:17<00:01, 4869.92 examples/s]Generating train split:  81%|████████  | 28082/34602 [00:17<00:01, 3823.11 examples/s]Generating train split:  83%|████████▎ | 28782/34602 [00:17<00:01, 4222.40 examples/s]Generating train split:  85%|████████▌ | 29512/34602 [00:17<00:01, 4081.27 examples/s]Generating train split:  88%|████████▊ | 30412/34602 [00:18<00:00, 4855.67 examples/s]Generating train split:  90%|█████████ | 31242/34602 [00:19<00:01, 1965.45 examples/s]Generating train split:  92%|█████████▏| 31742/34602 [00:19<00:01, 2229.85 examples/s]Generating train split:  93%|█████████▎| 32342/34602 [00:19<00:00, 2651.73 examples/s]Generating train split:  95%|█████████▌| 32972/34602 [00:19<00:00, 2979.40 examples/s]Generating train split:  97%|█████████▋| 33472/34602 [00:19<00:00, 3079.99 examples/s]Generating train split:  98%|█████████▊| 34072/34602 [00:19<00:00, 3401.97 examples/s]Generating train split: 100%|██████████| 34602/34602 [00:19<00:00, 3482.30 examples/s]Generating train split: 100%|██████████| 34602/34602 [00:19<00:00, 1743.21 examples/s]
+Generating validation split:   0%|          | 0/5000 [00:00<?, ? examples/s]Generating validation split:  12%|█▏        | 600/5000 [00:00<00:01, 3505.61 examples/s]Generating validation split:  22%|██▏       | 1100/5000 [00:00<00:02, 1585.87 examples/s]Generating validation split:  32%|███▏      | 1600/5000 [00:01<00:02, 1237.76 examples/s]Generating validation split:  35%|███▌      | 1767/5000 [00:01<00:02, 1289.88 examples/s]Generating validation split:  47%|████▋     | 2367/5000 [00:01<00:01, 1813.09 examples/s]Generating validation split:  63%|██████▎   | 3167/5000 [00:01<00:00, 2751.60 examples/s]Generating validation split:  77%|███████▋  | 3834/5000 [00:01<00:00, 3449.75 examples/s]Generating validation split:  93%|█████████▎| 4634/5000 [00:01<00:00, 4056.06 examples/s]Generating validation split: 100%|██████████| 5000/5000 [00:01<00:00, 2698.04 examples/s]
+Generating test split:   0%|          | 0/5734 [00:00<?, ? examples/s]Generating test split:  10%|█         | 600/5734 [00:00<00:01, 4865.76 examples/s]Generating test split:  21%|██        | 1200/5734 [00:00<00:00, 5160.44 examples/s]Generating test split:  32%|███▏      | 1834/5734 [00:00<00:01, 3654.01 examples/s]Generating test split:  41%|████      | 2334/5734 [00:00<00:00, 3898.05 examples/s]Generating test split:  52%|█████▏    | 2968/5734 [00:00<00:00, 4065.33 examples/s]Generating test split:  64%|██████▍   | 3668/5734 [00:00<00:00, 4344.88 examples/s]Generating test split:  77%|███████▋  | 4401/5734 [00:01<00:00, 4600.64 examples/s]Generating test split:  89%|████████▉ | 5101/5734 [00:01<00:00, 5014.46 examples/s]Generating test split: 100%|██████████| 5734/5734 [00:01<00:00, 4747.96 examples/s]
+Preparing frozen chartqa samples
+Generating test split:   0%|          | 0/2500 [00:00<?, ? examples/s]Generating test split:  48%|████▊     | 1200/2500 [00:00<00:00, 11693.75 examples/s]Generating test split: 100%|██████████| 2500/2500 [00:00<00:00, 18259.35 examples/s]
+Preparing frozen mmstar samples
+Generating val split:   0%|          | 0/1500 [00:00<?, ? examples/s]Generating val split: 100%|██████████| 1500/1500 [00:00<00:00, 19163.04 examples/s]
+Preparing frozen omnidoc_ocr samples
+Generating train split:   0%|          | 0/12726 [00:00<?, ? examples/s]Generating train split:   8%|▊         | 1000/12726 [00:00<00:01, 6806.48 examples/s]Generating train split:  47%|████▋     | 6000/12726 [00:00<00:00, 22561.78 examples/s]Generating train split:  79%|███████▊  | 10000/12726 [00:00<00:00, 25138.89 examples/s]Generating train split: 100%|██████████| 12726/12726 [00:00<00:00, 25058.41 examples/s]
+Generating validation split:   0%|          | 0/4241 [00:00<?, ? examples/s]Generating validation split:  24%|██▎       | 1000/4241 [00:02<00:08, 364.67 examples/s]Generating validation split:  71%|███████   | 3000/4241 [00:02<00:00, 1329.99 examples/s]Generating validation split: 100%|██████████| 4241/4241 [00:02<00:00, 1478.40 examples/s]
+Generating test split:   0%|          | 0/4241 [00:00<?, ? examples/s]Generating test split:  94%|█████████▍| 4000/4241 [00:00<00:00, 31802.50 examples/s]Generating test split: 100%|██████████| 4241/4241 [00:00<00:00, 32624.42 examples/s]
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Fetching 13 files:  23%|██▎       | 3/13 [00:00<00:00, 29.78it/s]Fetching 13 files:  46%|████▌     | 6/13 [00:00<00:00, 29.01it/s]Fetching 13 files:  69%|██████▉   | 9/13 [00:00<00:00, 14.44it/s]Fetching 13 files:  69%|██████▉   | 9/13 [00:10<00:00, 14.44it/s]Fetching 13 files:  77%|███████▋  | 10/13 [00:35<00:19,  6.34s/it]Fetching 13 files:  85%|████████▍ | 11/13 [00:40<00:11,  6.00s/it]Fetching 13 files:  85%|████████▍ | 11/13 [00:50<00:11,  6.00s/it]Fetching 13 files:  92%|█████████▏| 12/13 [01:13<00:12, 12.10s/it]Fetching 13 files: 100%|██████████| 13/13 [01:17<00:00, 10.14s/it]Fetching 13 files: 100%|██████████| 13/13 [01:17<00:00,  5.97s/it]
+
+=== P0 K=2: ['e1', 'e5', 'e3', 'e4']
+  done P0:K2:e1 in 2.4 min
+Freezing fresh mmstar hold-out
+  mmstar: 1000 fresh inputs
+Freezing fresh chartqa hold-out
+  chartqa: 1000 fresh inputs
+Freezing fresh omnidoc_ocr hold-out
+/marimo/qspec_hybrid_project_8e523c89/.venv-hybrid/lib/python3.12/site-packages/PIL/Image.py:3593: DecompressionBombWarning: Image size (145456564 pixels) exceeds limit of 89478485 pixels, could be decompression bomb DOS attack.
+  warnings.warn(
+  omnidoc_ocr: 500 fresh inputs
+  done P0:K2:e5 in 23.9 min
+  done P0:K2:e3 in 3.5 min
+  done P0:K2:e4 in 11.2 min
+
+=== P0 K=0: ['e1', 'e3', 'e4']
+  done P0:K0:e1 in 4.8 min
+  done P0:K0:e3 in 6.6 min
+  done P0:K0:e4 in 22.1 min
+Exporting P7; a first export can take several minutes
+ModelOpt save/restore enabled for `transformers` library.
+ModelOpt save/restore enabled for `diffusers` library.
+ModelOpt save/restore enabled for `peft` library.
+Failed to get GPU memory info: Uninitialized. Stopping GPU memory monitor.
+Initializing model from /home/marimo/.cache/huggingface/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/760 [00:00<?, ?it/s]Loading weights:   0%|          | 1/760 [00:00<02:51,  4.43it/s]Loading weights:   0%|          | 2/760 [00:00<03:16,  3.85it/s]Loading weights:   4%|▎         | 28/760 [00:00<00:11, 64.37it/s]Loading weights:   6%|▋         | 48/760 [00:00<00:07, 97.65it/s]Loading weights:  11%|█         | 80/760 [00:00<00:04, 154.66it/s]Loading weights:  13%|█▎        | 101/760 [00:00<00:04, 160.21it/s]Loading weights:  18%|█▊        | 133/760 [00:01<00:03, 198.71it/s]Loading weights:  21%|██        | 156/760 [00:01<00:03, 194.45it/s]Loading weights:  24%|██▍       | 186/760 [00:01<00:02, 221.88it/s]Loading weights:  28%|██▊       | 210/760 [00:01<00:02, 207.95it/s]Loading weights:  31%|███       | 233/760 [00:01<00:02, 211.19it/s]Loading weights:  34%|███▎      | 256/760 [00:01<00:02, 206.86it/s]Loading weights:  37%|███▋      | 279/760 [00:01<00:02, 211.85it/s]Loading weights:  40%|████      | 306/760 [00:01<00:02, 220.60it/s]Loading weights:  43%|████▎     | 329/760 [00:01<00:01, 218.19it/s]Loading weights:  46%|████▋     | 352/760 [00:02<00:01, 217.22it/s]Loading weights:  49%|████▉     | 374/760 [00:02<00:01, 201.91it/s]Loading weights:  52%|█████▎    | 399/760 [00:02<00:01, 213.19it/s]Loading weights:  55%|█████▌    | 421/760 [00:02<00:01, 202.55it/s]Loading weights:  77%|███████▋  | 587/760 [00:02<00:00, 597.86it/s]Loading weights: 100%|██████████| 760/760 [00:02<00:00, 290.14it/s]
+Use recipe /marimo/qspec_hybrid_project_8e523c89/configs/P7.yaml for quantization
+[load_recipe] loading: /marimo/qspec_hybrid_project_8e523c89/configs/P7.yaml
+Use calib batch_size 1
+Registered <class 'transformers.models.qwen3_5.modeling_qwen3_5.Qwen3_5VisionAttention'> to _QuantAttention for KV Cache quantization
+Registered <class 'transformers.models.qwen3_5.modeling_qwen3_5.Qwen3_5Attention'> to _QuantAttention for KV Cache quantization
+Inserted 1408 quantizers
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[1mQuant summary saved to /marimo/qspec_hybrid_project_8e523c89/models/P7-export-2_6xgj8j/weights/.quant_summary.txt[0m
+Saving original model config to /marimo/qspec_hybrid_project_8e523c89/models/P7-export-2_6xgj8j/weights
+Carrying 15 source weight(s) the model never loaded into the export (e.g. mtp.fc.weight)
+/marimo/qspec_hybrid_project_8e523c89/.venv-hybrid/lib/python3.12/site-packages/modelopt/torch/export/unified_export_hf.py:692: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  weight_scaling_factor = torch.tensor(weight_quantizer.amax / weight_quantizer.maxbound)
+Writing model shards:   0%|          | 0/2 [00:00<?, ?it/s]Writing model shards:  50%|█████     | 1/2 [00:11<00:11, 11.04s/it]Writing model shards: 100%|██████████| 2/2 [00:11<00:00,  5.55s/it]
+/marimo/qspec_hybrid_project_8e523c89/.venv-hybrid/lib/python3.12/site-packages/modelopt/torch/utils/plugins/hf_checkpoint_utils.py:950: UserWarning: Skipping tokenizer.json: checkpoint source is outside the checkpoint directory: /home/marimo/.cache/huggingface/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a/tokenizer.json
+  warnings.warn(f"Skipping {rel}: {error}")
+Copied 6 source checkpoint file(s) to /marimo/qspec_hybrid_project_8e523c89/models/P7-export-2_6xgj8j/weights: ['chat_template.jinja', 'merges.txt', 'preprocessor_config.json', 'tokenizer_config.json', 'video_preprocessor_config.json', 'vocab.json']
+Quantized model exported to: /marimo/qspec_hybrid_project_8e523c89/models/P7-export-2_6xgj8j/weights. Total time used 11.968106269836426s
+
+=== P7 K=0: ['e4']
+  done P7:K0:e4 in 13.1 min
+
+=== P7 K=2: ['e5', 'e4']
+  done P7:K2:e5 in 14.7 min
+  done P7:K2:e4 in 7.6 min
+Exporting P1; a first export can take several minutes
+ModelOpt save/restore enabled for `transformers` library.
+ModelOpt save/restore enabled for `diffusers` library.
+ModelOpt save/restore enabled for `peft` library.
+Failed to get GPU memory info: Uninitialized. Stopping GPU memory monitor.
+Initializing model from /home/marimo/.cache/huggingface/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/760 [00:00<?, ?it/s]Loading weights:   0%|          | 1/760 [00:00<07:05,  1.78it/s]Loading weights:   4%|▎         | 27/760 [00:00<00:13, 52.95it/s]Loading weights:   6%|▌         | 43/760 [00:00<00:09, 75.96it/s]Loading weights:   9%|▊         | 66/760 [00:00<00:06, 111.65it/s]Loading weights:  11%|█         | 84/760 [00:00<00:05, 128.08it/s]Loading weights:  13%|█▎        | 102/760 [00:01<00:04, 138.05it/s]Loading weights:  17%|█▋        | 131/760 [00:01<00:03, 178.82it/s]Loading weights:  20%|██        | 153/760 [00:01<00:03, 164.07it/s]Loading weights:  24%|██▍       | 185/760 [00:01<00:02, 203.11it/s]Loading weights:  27%|██▋       | 208/760 [00:01<00:03, 183.08it/s]Loading weights:  31%|███▏      | 239/760 [00:01<00:02, 208.06it/s]Loading weights:  34%|███▍      | 262/760 [00:01<00:02, 185.58it/s]Loading weights:  38%|███▊      | 292/760 [00:01<00:02, 207.52it/s]Loading weights:  41%|████▏     | 315/760 [00:02<00:02, 191.42it/s]Loading weights:  45%|████▌     | 344/760 [00:02<00:01, 215.19it/s]Loading weights:  48%|████▊     | 367/760 [00:02<00:02, 195.11it/s]Loading weights:  52%|█████▏    | 398/760 [00:02<00:01, 221.43it/s]Loading weights:  56%|█████▌    | 422/760 [00:02<00:01, 208.28it/s]Loading weights:  80%|████████  | 611/760 [00:02<00:00, 634.72it/s]Loading weights: 100%|██████████| 760/760 [00:02<00:00, 271.47it/s]
+Use recipe /marimo/qspec_hybrid_project_8e523c89/configs/P1.yaml for quantization
+[load_recipe] loading: /marimo/qspec_hybrid_project_8e523c89/configs/P1.yaml
+Use calib batch_size 1
+Registered <class 'transformers.models.qwen3_5.modeling_qwen3_5.Qwen3_5VisionAttention'> to _QuantAttention for KV Cache quantization
+Registered <class 'transformers.models.qwen3_5.modeling_qwen3_5.Qwen3_5Attention'> to _QuantAttention for KV Cache quantization
+Inserted 1408 quantizers
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[1mQuant summary saved to /marimo/qspec_hybrid_project_8e523c89/models/P1-export-ifh7739q/weights/.quant_summary.txt[0m
+Saving original model config to /marimo/qspec_hybrid_project_8e523c89/models/P1-export-ifh7739q/weights
+Carrying 15 source weight(s) the model never loaded into the export (e.g. mtp.fc.weight)
+Writing model shards:   0%|          | 0/2 [00:00<?, ?it/s]Writing model shards:  50%|█████     | 1/2 [00:12<00:12, 12.85s/it]Writing model shards: 100%|██████████| 2/2 [00:17<00:00,  8.18s/it]Writing model shards: 100%|██████████| 2/2 [00:17<00:00,  8.88s/it]
+/marimo/qspec_hybrid_project_8e523c89/.venv-hybrid/lib/python3.12/site-packages/modelopt/torch/utils/plugins/hf_checkpoint_utils.py:950: UserWarning: Skipping tokenizer.json: checkpoint source is outside the checkpoint directory: /home/marimo/.cache/huggingface/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a/tokenizer.json
+  warnings.warn(f"Skipping {rel}: {error}")
+Copied 6 source checkpoint file(s) to /marimo/qspec_hybrid_project_8e523c89/models/P1-export-ifh7739q/weights: ['chat_template.jinja', 'merges.txt', 'preprocessor_config.json', 'tokenizer_config.json', 'video_preprocessor_config.json', 'vocab.json']
+Quantized model exported to: /marimo/qspec_hybrid_project_8e523c89/models/P1-export-ifh7739q/weights. Total time used 18.492531776428223s
+
+=== P1 K=2: ['e5', 'e3', 'e4']
+  done P1:K2:e5 in 17.0 min
+  done P1:K2:e3 in 3.1 min
+  done P1:K2:e4 in 8.5 min
+
+=== P1 K=0: ['e3', 'e4']
+  done P1:K0:e3 in 5.3 min
+  done P1:K0:e4 in 15.5 min
+Exporting P2; a first export can take several minutes
+ModelOpt save/restore enabled for `transformers` library.
+ModelOpt save/restore enabled for `diffusers` library.
+ModelOpt save/restore enabled for `peft` library.
+Failed to get GPU memory info: Uninitialized. Stopping GPU memory monitor.
+Initializing model from /home/marimo/.cache/huggingface/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/760 [00:00<?, ?it/s]Loading weights:   0%|          | 1/760 [00:00<03:29,  3.61it/s]Loading weights:   0%|          | 2/760 [00:00<03:52,  3.26it/s]Loading weights:   4%|▎         | 27/760 [00:00<00:13, 55.06it/s]Loading weights:   6%|▌         | 43/760 [00:00<00:09, 79.05it/s]Loading weights:   9%|▊         | 66/760 [00:00<00:05, 116.31it/s]Loading weights:  11%|█         | 83/760 [00:01<00:05, 129.37it/s]Loading weights:  13%|█▎        | 100/760 [00:01<00:04, 140.27it/s]Loading weights:  16%|█▌        | 121/760 [00:01<00:04, 157.92it/s]Loading weights:  19%|█▉        | 147/760 [00:01<00:03, 173.01it/s]Loading weights:  23%|██▎       | 172/760 [00:01<00:03, 187.31it/s]Loading weights:  26%|██▌       | 195/760 [00:01<00:02, 194.45it/s]Loading weights:  28%|██▊       | 216/760 [00:01<00:02, 184.02it/s]Loading weights:  31%|███▏      | 239/760 [00:01<00:02, 192.80it/s]Loading weights:  34%|███▍      | 259/760 [00:01<00:02, 177.32it/s]Loading weights:  37%|███▋      | 280/760 [00:02<00:02, 180.35it/s]Loading weights:  40%|████      | 306/760 [00:02<00:02, 195.72it/s]Loading weights:  43%|████▎     | 326/760 [00:02<00:02, 193.15it/s]Loading weights:  46%|████▌     | 346/760 [00:02<00:02, 194.59it/s]Loading weights:  48%|████▊     | 366/760 [00:02<00:02, 180.19it/s]Loading weights:  52%|█████▏    | 398/760 [00:02<00:01, 211.22it/s]Loading weights:  55%|█████▌    | 420/760 [00:02<00:01, 190.22it/s]Loading weights:  77%|███████▋  | 588/760 [00:02<00:00, 571.53it/s]Loading weights: 100%|██████████| 760/760 [00:02<00:00, 256.59it/s]
+Use recipe /marimo/qspec_hybrid_project_8e523c89/configs/P2.yaml for quantization
+[load_recipe] loading: /marimo/qspec_hybrid_project_8e523c89/configs/P2.yaml
+Use calib batch_size 1
+Registered <class 'transformers.models.qwen3_5.modeling_qwen3_5.Qwen3_5VisionAttention'> to _QuantAttention for KV Cache quantization
+Registered <class 'transformers.models.qwen3_5.modeling_qwen3_5.Qwen3_5Attention'> to _QuantAttention for KV Cache quantization
+Inserted 1408 quantizers
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[1mQuant summary saved to /marimo/qspec_hybrid_project_8e523c89/models/P2-export-3m8ginyx/weights/.quant_summary.txt[0m
+Saving original model config to /marimo/qspec_hybrid_project_8e523c89/models/P2-export-3m8ginyx/weights
+Carrying 15 source weight(s) the model never loaded into the export (e.g. mtp.fc.weight)
+/marimo/qspec_hybrid_project_8e523c89/.venv-hybrid/lib/python3.12/site-packages/modelopt/torch/export/unified_export_hf.py:692: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  weight_scaling_factor = torch.tensor(weight_quantizer.amax / weight_quantizer.maxbound)
+Writing model shards:   0%|          | 0/2 [00:00<?, ?it/s]Writing model shards:  50%|█████     | 1/2 [00:11<00:11, 11.01s/it]Writing model shards: 100%|██████████| 2/2 [00:19<00:00,  9.38s/it]Writing model shards: 100%|██████████| 2/2 [00:19<00:00,  9.63s/it]
+/marimo/qspec_hybrid_project_8e523c89/.venv-hybrid/lib/python3.12/site-packages/modelopt/torch/utils/plugins/hf_checkpoint_utils.py:950: UserWarning: Skipping tokenizer.json: checkpoint source is outside the checkpoint directory: /home/marimo/.cache/huggingface/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a/tokenizer.json
+  warnings.warn(f"Skipping {rel}: {error}")
+Copied 6 source checkpoint file(s) to /marimo/qspec_hybrid_project_8e523c89/models/P2-export-3m8ginyx/weights: ['chat_template.jinja', 'merges.txt', 'preprocessor_config.json', 'tokenizer_config.json', 'video_preprocessor_config.json', 'vocab.json']
+Quantized model exported to: /marimo/qspec_hybrid_project_8e523c89/models/P2-export-3m8ginyx/weights. Total time used 19.58853793144226s
+
+=== P2 K=0: ['e3']
+  done P2:K0:e3 in 6.7 min
+
+=== P2 K=2: ['e3']
+  done P2:K2:e3 in 3.5 min
+Exporting P3; a first export can take several minutes
+ModelOpt save/restore enabled for `transformers` library.
+ModelOpt save/restore enabled for `diffusers` library.
+ModelOpt save/restore enabled for `peft` library.
+Failed to get GPU memory info: Uninitialized. Stopping GPU memory monitor.
+Initializing model from /home/marimo/.cache/huggingface/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/760 [00:00<?, ?it/s]Loading weights:   0%|          | 1/760 [00:00<03:10,  3.99it/s]Loading weights:   0%|          | 2/760 [00:00<03:35,  3.52it/s]Loading weights:   4%|▎         | 27/760 [00:00<00:12, 59.54it/s]Loading weights:   6%|▌         | 46/760 [00:00<00:07, 90.12it/s]Loading weights:   9%|▉         | 67/760 [00:00<00:05, 120.39it/s]Loading weights:  12%|█▏        | 92/760 [00:00<00:04, 153.68it/s]Loading weights:  15%|█▍        | 112/760 [00:01<00:03, 162.56it/s]Loading weights:  18%|█▊        | 133/760 [00:01<00:03, 174.48it/s]Loading weights:  20%|██        | 153/760 [00:01<00:03, 172.77it/s]Loading weights:  24%|██▍       | 182/760 [00:01<00:02, 198.82it/s]Loading weights:  27%|██▋       | 203/760 [00:01<00:02, 193.40it/s]Loading weights:  30%|██▉       | 226/760 [00:01<00:02, 197.32it/s]Loading weights:  33%|███▎      | 250/760 [00:01<00:02, 207.75it/s]Loading weights:  36%|███▌      | 272/760 [00:01<00:02, 196.40it/s]Loading weights:  39%|███▊      | 293/760 [00:01<00:02, 199.12it/s]Loading weights:  41%|████▏     | 314/760 [00:02<00:02, 187.32it/s]Loading weights:  45%|████▌     | 345/760 [00:02<00:01, 211.86it/s]Loading weights:  48%|████▊     | 367/760 [00:02<00:02, 193.03it/s]Loading weights:  52%|█████▏    | 398/760 [00:02<00:01, 216.65it/s]Loading weights:  55%|█████▌    | 421/760 [00:02<00:01, 197.31it/s]Loading weights:  78%|███████▊  | 593/760 [00:02<00:00, 581.52it/s]Loading weights: 100%|██████████| 760/760 [00:02<00:00, 271.15it/s]
+Use recipe /marimo/qspec_hybrid_project_8e523c89/configs/P3.yaml for quantization
+[load_recipe] loading: /marimo/qspec_hybrid_project_8e523c89/configs/P3.yaml
+Use calib batch_size 1
+Registered <class 'transformers.models.qwen3_5.modeling_qwen3_5.Qwen3_5VisionAttention'> to _QuantAttention for KV Cache quantization
+Registered <class 'transformers.models.qwen3_5.modeling_qwen3_5.Qwen3_5Attention'> to _QuantAttention for KV Cache quantization
+Inserted 1408 quantizers
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[1mQuant summary saved to /marimo/qspec_hybrid_project_8e523c89/models/P3-export-cw11dvjq/weights/.quant_summary.txt[0m
+Saving original model config to /marimo/qspec_hybrid_project_8e523c89/models/P3-export-cw11dvjq/weights
+Carrying 15 source weight(s) the model never loaded into the export (e.g. mtp.fc.weight)
+/marimo/qspec_hybrid_project_8e523c89/.venv-hybrid/lib/python3.12/site-packages/modelopt/torch/export/unified_export_hf.py:692: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  weight_scaling_factor = torch.tensor(weight_quantizer.amax / weight_quantizer.maxbound)
+Writing model shards:   0%|          | 0/2 [00:00<?, ?it/s]Writing model shards:  50%|█████     | 1/2 [00:10<00:10, 10.42s/it]Writing model shards: 100%|██████████| 2/2 [00:18<00:00,  9.03s/it]Writing model shards: 100%|██████████| 2/2 [00:18<00:00,  9.24s/it]
+/marimo/qspec_hybrid_project_8e523c89/.venv-hybrid/lib/python3.12/site-packages/modelopt/torch/utils/plugins/hf_checkpoint_utils.py:950: UserWarning: Skipping tokenizer.json: checkpoint source is outside the checkpoint directory: /home/marimo/.cache/huggingface/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a/tokenizer.json
+  warnings.warn(f"Skipping {rel}: {error}")
+Copied 6 source checkpoint file(s) to /marimo/qspec_hybrid_project_8e523c89/models/P3-export-cw11dvjq/weights: ['chat_template.jinja', 'merges.txt', 'preprocessor_config.json', 'tokenizer_config.json', 'video_preprocessor_config.json', 'vocab.json']
+Quantized model exported to: /marimo/qspec_hybrid_project_8e523c89/models/P3-export-cw11dvjq/weights. Total time used 18.8306667804718s
+
+=== P3 K=2: ['e3']
+  done P3:K2:e3 in 3.5 min
+
+=== P3 K=0: ['e3']
+  done P3:K0:e3 in 6.4 min
+Exporting F1; this takes a while
+ModelOpt save/restore enabled for `transformers` library.
+ModelOpt save/restore enabled for `diffusers` library.
+ModelOpt save/restore enabled for `peft` library.
+Failed to get GPU memory info: Uninitialized. Stopping GPU memory monitor.
+Initializing model from /home/marimo/.cache/huggingface/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/760 [00:00<?, ?it/s]Loading weights:   0%|          | 1/760 [00:00<07:08,  1.77it/s]Loading weights:   4%|▎         | 27/760 [00:00<00:13, 52.56it/s]Loading weights:   6%|▌         | 43/760 [00:00<00:09, 76.13it/s]Loading weights:   9%|▊         | 66/760 [00:00<00:06, 111.40it/s]Loading weights:  11%|█▏        | 86/760 [00:00<00:05, 133.63it/s]Loading weights:  14%|█▍        | 105/760 [00:01<00:04, 141.77it/s]Loading weights:  17%|█▋        | 131/760 [00:01<00:03, 172.51it/s]Loading weights:  20%|██        | 152/760 [00:01<00:03, 172.43it/s]Loading weights:  23%|██▎       | 174/760 [00:01<00:03, 179.51it/s]Loading weights:  26%|██▌       | 199/760 [00:01<00:02, 197.98it/s]Loading weights:  29%|██▉       | 221/760 [00:01<00:02, 193.78it/s]Loading weights:  32%|███▏      | 242/760 [00:01<00:02, 185.31it/s]Loading weights:  34%|███▍      | 262/760 [00:01<00:02, 185.27it/s]Loading weights:  38%|███▊      | 290/760 [00:01<00:02, 210.63it/s]Loading weights:  41%|████      | 312/760 [00:02<00:02, 186.31it/s]Loading weights:  44%|████▍     | 336/760 [00:02<00:02, 200.08it/s]Loading weights:  47%|████▋     | 360/760 [00:02<00:02, 197.35it/s]Loading weights:  51%|█████     | 385/760 [00:02<00:01, 207.31it/s]Loading weights:  54%|█████▍    | 412/760 [00:02<00:01, 212.07it/s]Loading weights:  62%|██████▏   | 470/760 [00:02<00:00, 310.57it/s]Loading weights:  89%|████████▊ | 673/760 [00:02<00:00, 785.31it/s]Loading weights: 100%|██████████| 760/760 [00:02<00:00, 266.76it/s]
+Use recipe /marimo/qspec_hybrid_project_8e523c89/configs/F1.yaml for quantization
+[load_recipe] loading: /marimo/qspec_hybrid_project_8e523c89/configs/F1.yaml
+Use calib batch_size 1
+Registered <class 'transformers.models.qwen3_5.modeling_qwen3_5.Qwen3_5VisionAttention'> to _QuantAttention for KV Cache quantization
+Registered <class 'transformers.models.qwen3_5.modeling_qwen3_5.Qwen3_5Attention'> to _QuantAttention for KV Cache quantization
+Inserted 1408 quantizers
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[1mQuant summary saved to /marimo/qspec_hybrid_project_8e523c89/models/F1-export-zz8apc_d/weights/.quant_summary.txt[0m
+Saving original model config to /marimo/qspec_hybrid_project_8e523c89/models/F1-export-zz8apc_d/weights
+Carrying 15 source weight(s) the model never loaded into the export (e.g. mtp.fc.weight)
+/marimo/qspec_hybrid_project_8e523c89/.venv-hybrid/lib/python3.12/site-packages/modelopt/torch/export/unified_export_hf.py:692: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  weight_scaling_factor = torch.tensor(weight_quantizer.amax / weight_quantizer.maxbound)
+Writing model shards:   0%|          | 0/2 [00:00<?, ?it/s]Writing model shards:  50%|█████     | 1/2 [00:10<00:10, 10.32s/it]Writing model shards: 100%|██████████| 2/2 [00:14<00:00,  6.66s/it]Writing model shards: 100%|██████████| 2/2 [00:14<00:00,  7.21s/it]
+/marimo/qspec_hybrid_project_8e523c89/.venv-hybrid/lib/python3.12/site-packages/modelopt/torch/utils/plugins/hf_checkpoint_utils.py:950: UserWarning: Skipping tokenizer.json: checkpoint source is outside the checkpoint directory: /home/marimo/.cache/huggingface/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a/tokenizer.json
+  warnings.warn(f"Skipping {rel}: {error}")
+Copied 6 source checkpoint file(s) to /marimo/qspec_hybrid_project_8e523c89/models/F1-export-zz8apc_d/weights: ['chat_template.jinja', 'merges.txt', 'preprocessor_config.json', 'tokenizer_config.json', 'video_preprocessor_config.json', 'vocab.json']
+Quantized model exported to: /marimo/qspec_hybrid_project_8e523c89/models/F1-export-zz8apc_d/weights. Total time used 14.799066543579102s
+
+=== F1 K=0: ['e3q']
+  done F1:K0:e3q in 13.5 min
+
+=== F1 K=2: ['e3q']
+  done F1:K2:e3q in 8.1 min
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]Fetching 11 files:  27%|██▋       | 3/11 [00:00<00:00, 26.44it/s]Fetching 11 files:  73%|███████▎  | 8/11 [00:00<00:00, 18.97it/s]Fetching 11 files:  82%|████████▏ | 9/11 [00:11<00:00, 18.97it/s]Fetching 11 files:  91%|█████████ | 10/11 [18:24<02:38, 158.49s/it]Fetching 11 files: 100%|██████████| 11/11 [20:09<00:00, 149.28s/it]Fetching 11 files: 100%|██████████| 11/11 [20:09<00:00, 109.93s/it]
+
+=== S0 K=2: ['e2']
+  done S0:K2:e2 in 6.7 min
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]Fetching 11 files: 100%|██████████| 11/11 [00:00<00:00, 1635.50it/s]
+
+=== S0 K=0: ['e2']
+  done S0:K0:e2 in 12.6 min
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]Fetching 11 files: 100%|██████████| 11/11 [00:00<00:00, 1470.47it/s]
+Exporting S1; this takes a while
+ModelOpt save/restore enabled for `transformers` library.
+ModelOpt save/restore enabled for `diffusers` library.
+ModelOpt save/restore enabled for `peft` library.
+Failed to get GPU memory info: Uninitialized. Stopping GPU memory monitor.
+Initializing model from /home/marimo/.cache/huggingface/hub/models--Qwen--Qwen3.5-4B/snapshots/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/723 [00:00<?, ?it/s]Loading weights:   0%|          | 1/723 [00:00<01:31,  7.90it/s]Loading weights:   6%|▌         | 40/723 [00:00<00:03, 207.66it/s]Loading weights:  11%|█         | 77/723 [00:00<00:02, 275.12it/s]Loading weights:  16%|█▌        | 114/723 [00:00<00:02, 304.29it/s]Loading weights:  20%|██        | 147/723 [00:00<00:01, 303.31it/s]Loading weights:  26%|██▌       | 186/723 [00:00<00:01, 328.17it/s]Loading weights:  31%|███       | 224/723 [00:00<00:01, 338.99it/s]Loading weights:  36%|███▌      | 259/723 [00:00<00:01, 328.56it/s]Loading weights:  42%|████▏     | 301/723 [00:00<00:01, 354.71it/s]Loading weights:  47%|████▋     | 338/723 [00:01<00:01, 355.71it/s]Loading weights:  52%|█████▏    | 376/723 [00:01<00:00, 362.72it/s]Loading weights:  57%|█████▋    | 413/723 [00:01<00:00, 351.19it/s]Loading weights:  76%|███████▌  | 551/723 [00:01<00:00, 649.10it/s]Loading weights: 100%|█████████▉| 722/723 [00:01<00:00, 959.48it/s]Loading weights: 100%|██████████| 723/723 [00:01<00:00, 486.60it/s]
+Use recipe /marimo/qspec_hybrid_project_8e523c89/configs/S1.yaml for quantization
+[load_recipe] loading: /marimo/qspec_hybrid_project_8e523c89/configs/S1.yaml
+Use calib batch_size 1
+Registered <class 'transformers.models.qwen3_5.modeling_qwen3_5.Qwen3_5VisionAttention'> to _QuantAttention for KV Cache quantization
+Registered <class 'transformers.models.qwen3_5.modeling_qwen3_5.Qwen3_5Attention'> to _QuantAttention for KV Cache quantization
+Inserted 1348 quantizers
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[1mQuant summary saved to /marimo/qspec_hybrid_project_8e523c89/models/S1-export-h0lhc788/weights/.quant_summary.txt[0m
+Saving original model config to /marimo/qspec_hybrid_project_8e523c89/models/S1-export-h0lhc788/weights
+Carrying 15 source weight(s) the model never loaded into the export (e.g. mtp.fc.weight)
+Tied weight (declared): dropping 1 alias key(s) for 'lm_head.weight'; canonical kept.
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:11<00:00, 11.34s/it]Writing model shards: 100%|██████████| 1/1 [00:11<00:00, 11.34s/it]
+/marimo/qspec_hybrid_project_8e523c89/.venv-hybrid/lib/python3.12/site-packages/modelopt/torch/utils/plugins/hf_checkpoint_utils.py:950: UserWarning: Skipping tokenizer.json: checkpoint source is outside the checkpoint directory: /home/marimo/.cache/huggingface/hub/models--Qwen--Qwen3.5-4B/snapshots/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/tokenizer.json
+  warnings.warn(f"Skipping {rel}: {error}")
+Copied 6 source checkpoint file(s) to /marimo/qspec_hybrid_project_8e523c89/models/S1-export-h0lhc788/weights: ['chat_template.jinja', 'merges.txt', 'preprocessor_config.json', 'tokenizer_config.json', 'video_preprocessor_config.json', 'vocab.json']
+Quantized model exported to: /marimo/qspec_hybrid_project_8e523c89/models/S1-export-h0lhc788/weights. Total time used 11.831585884094238s
+
+=== S1 K=0: ['e2']
+  done S1:K0:e2 in 10.3 min
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]Fetching 11 files: 100%|██████████| 11/11 [00:00<00:00, 1660.51it/s]
+
+=== S1 K=2: ['e2']
+  done S1:K2:e2 in 5.8 min
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]Fetching 11 files: 100%|██████████| 11/11 [00:00<00:00, 1455.34it/s]
+Exporting S7; this takes a while
+ModelOpt save/restore enabled for `transformers` library.
+ModelOpt save/restore enabled for `diffusers` library.
+ModelOpt save/restore enabled for `peft` library.
+Failed to get GPU memory info: Uninitialized. Stopping GPU memory monitor.
+Initializing model from /home/marimo/.cache/huggingface/hub/models--Qwen--Qwen3.5-4B/snapshots/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/723 [00:00<?, ?it/s]Loading weights:   0%|          | 1/723 [00:00<01:44,  6.91it/s]Loading weights:   6%|▌         | 40/723 [00:00<00:03, 182.84it/s]Loading weights:  11%|█         | 80/723 [00:00<00:02, 265.56it/s]Loading weights:  16%|█▌        | 116/723 [00:00<00:02, 294.79it/s]Loading weights:  21%|██        | 151/723 [00:00<00:01, 307.88it/s]Loading weights:  26%|██▌       | 186/723 [00:00<00:01, 317.15it/s]Loading weights:  31%|███       | 224/723 [00:00<00:01, 329.83it/s]Loading weights:  36%|███▌      | 258/723 [00:00<00:01, 327.92it/s]Loading weights:  42%|████▏     | 302/723 [00:00<00:01, 360.58it/s]Loading weights:  47%|████▋     | 343/723 [00:01<00:01, 375.12it/s]Loading weights:  53%|█████▎    | 381/723 [00:01<00:00, 368.04it/s]Loading weights:  58%|█████▊    | 419/723 [00:01<00:00, 356.61it/s]Loading weights:  81%|████████▏ | 588/723 [00:01<00:00, 739.43it/s]Loading weights: 100%|██████████| 723/723 [00:01<00:00, 486.16it/s]
+Use recipe /marimo/qspec_hybrid_project_8e523c89/configs/S7.yaml for quantization
+[load_recipe] loading: /marimo/qspec_hybrid_project_8e523c89/configs/S7.yaml
+Use calib batch_size 1
+Registered <class 'transformers.models.qwen3_5.modeling_qwen3_5.Qwen3_5VisionAttention'> to _QuantAttention for KV Cache quantization
+Registered <class 'transformers.models.qwen3_5.modeling_qwen3_5.Qwen3_5Attention'> to _QuantAttention for KV Cache quantization
+Inserted 1348 quantizers
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[1mQuant summary saved to /marimo/qspec_hybrid_project_8e523c89/models/S7-export-j3p6s574/weights/.quant_summary.txt[0m
+Saving original model config to /marimo/qspec_hybrid_project_8e523c89/models/S7-export-j3p6s574/weights
+Carrying 15 source weight(s) the model never loaded into the export (e.g. mtp.fc.weight)
+/marimo/qspec_hybrid_project_8e523c89/.venv-hybrid/lib/python3.12/site-packages/modelopt/torch/export/unified_export_hf.py:692: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  weight_scaling_factor = torch.tensor(weight_quantizer.amax / weight_quantizer.maxbound)
+Tied weight (declared): dropping 1 alias key(s) for 'lm_head.weight'; canonical kept.
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:04<00:00,  4.53s/it]Writing model shards: 100%|██████████| 1/1 [00:04<00:00,  4.53s/it]
+/marimo/qspec_hybrid_project_8e523c89/.venv-hybrid/lib/python3.12/site-packages/modelopt/torch/utils/plugins/hf_checkpoint_utils.py:950: UserWarning: Skipping tokenizer.json: checkpoint source is outside the checkpoint directory: /home/marimo/.cache/huggingface/hub/models--Qwen--Qwen3.5-4B/snapshots/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/tokenizer.json
+  warnings.warn(f"Skipping {rel}: {error}")
+Copied 6 source checkpoint file(s) to /marimo/qspec_hybrid_project_8e523c89/models/S7-export-j3p6s574/weights: ['chat_template.jinja', 'merges.txt', 'preprocessor_config.json', 'tokenizer_config.json', 'video_preprocessor_config.json', 'vocab.json']
+Quantized model exported to: /marimo/qspec_hybrid_project_8e523c89/models/S7-export-j3p6s574/weights. Total time used 5.081798791885376s
+
+=== S7 K=2: ['e2']
+  done S7:K2:e2 in 5.5 min
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]Fetching 11 files: 100%|██████████| 11/11 [00:00<00:00, 1628.68it/s]
+
+=== S7 K=0: ['e2']
+  done S7:K0:e2 in 9.1 min
+Recovery bundle: /marimo/qspec_hybrid_project_8e523c89/artifacts/qspec_hybrid_results.zip
