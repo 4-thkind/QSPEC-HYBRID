@@ -1,0 +1,480 @@
+[
+  {
+    "policy": "P0",
+    "k": 2,
+    "cases": 160,
+    "missing": [],
+    "mismatches": [
+      {
+        "case": "mmstar/792@row792",
+        "first_mismatch": 3,
+        "whitespace_only": false,
+        "ar_tokens": 128,
+        "mtp_tokens": 128,
+        "ar_score": 0.0,
+        "mtp_score": 0.0,
+        "ar_key": "00e01346bb12ab6d0781eac2323e02ae6d53f9462c2ba0f2f5d777e13980149c",
+        "mtp_key": "0f3a0d2b832e5c0665a353cf813def27d832f7cad48e4bffc3aa40a470019b57"
+      },
+      {
+        "case": "mmstar/1295@row1295",
+        "first_mismatch": 37,
+        "whitespace_only": false,
+        "ar_tokens": 128,
+        "mtp_tokens": 128,
+        "ar_score": 1.0,
+        "mtp_score": 1.0,
+        "ar_key": "a84c7987708e90ba2c4cc1d4af653e904eb8d6e371adeb280ba8b22776c56c69",
+        "mtp_key": "51fc7119c2c057f0a007ea5c5b7a9ecadae6f3ccf709e514ebc170524effc3f1"
+      },
+      {
+        "case": "mmstar/1241@row1241",
+        "first_mismatch": 16,
+        "whitespace_only": false,
+        "ar_tokens": 128,
+        "mtp_tokens": 128,
+        "ar_score": 0.0,
+        "mtp_score": 0.0,
+        "ar_key": "c1d3041a122c5a5f2e4d46df90b0271c7c62fa79eeccdf1b5554d29a0c113be6",
+        "mtp_key": "367a2b15b8f779ce0287799ee0bb918598e0b94a7c4d01ab7f067e429d596e85"
+      },
+      {
+        "case": "mmstar/942@row942",
+        "first_mismatch": 18,
+        "whitespace_only": false,
+        "ar_tokens": 128,
+        "mtp_tokens": 128,
+        "ar_score": 0.0,
+        "mtp_score": 0.0,
+        "ar_key": "7ccd50597f4933cbc2818795b877138dd14cece8e08b8db68354dd9d25aa8fc0",
+        "mtp_key": "848c8e51880eb65131213a3392e3d2e44b046cd47bbfe4dd33734ed37cb14148"
+      },
+      {
+        "case": "mmstar/797@row797",
+        "first_mismatch": 33,
+        "whitespace_only": false,
+        "ar_tokens": 128,
+        "mtp_tokens": 128,
+        "ar_score": 0.0,
+        "mtp_score": 0.0,
+        "ar_key": "1898d7e826d95206f18d192ca31f881b749ba807c6bdd89a351708fdb377b981",
+        "mtp_key": "b7e3f9997ecefd8c7b15585a5268eb44011faaf1160db543c32f5aea0f1f5f43"
+      },
+      {
+        "case": "mmstar/1155@row1155",
+        "first_mismatch": 30,
+        "whitespace_only": false,
+        "ar_tokens": 128,
+        "mtp_tokens": 128,
+        "ar_score": 0.0,
+        "mtp_score": 0.0,
+        "ar_key": "e3e4107faf0b9ab53a466e395fdd7f36719f2536452a6d9da5fb89f129888812",
+        "mtp_key": "61b712c83d755ef4c2b499023a821459105034be7f2da2b20b7987affe026cfd"
+      },
+      {
+        "case": "omnidoc_ocr/page-9bcba6da-bdb0-4403-97cb-8874898ac8ab.png:box-7tj2f543",
+        "first_mismatch": 318,
+        "whitespace_only": false,
+        "ar_tokens": 322,
+        "mtp_tokens": 322,
+        "ar_score": 0.4672897196261682,
+        "mtp_score": 0.4681181959564541,
+        "ar_key": "8ae9a30a0de7e3c6cd8550dc517fb20459e391573b00685e7ca6663b35c51ce8",
+        "mtp_key": "e45ee41fc0d16202e5030e067c4ef8f2041bd421e80e377d40f41ef8cdef1db8"
+      },
+      {
+        "case": "omnidoc_ocr/color_textbook_zhonggaokao_小学_KET听说读写逐项突破_KET听说读写逐项突破之轻松搞定KET口语25分【10 褚连一】_第04讲第四课口语部分Part2详解下_第四课口语部分Part2详解下_page_001.png:10",
+        "first_mismatch": 4,
+        "whitespace_only": false,
+        "ar_tokens": 41,
+        "mtp_tokens": 41,
+        "ar_score": 0.09836065573770492,
+        "mtp_score": 0.12295081967213115,
+        "ar_key": "8af2a0856bd7cc0bb3fd4dad1ab7a2931d6ea2d0a53fd5344aef7ea626f8b70a",
+        "mtp_key": "b3bcff37e109bd5b9f4254f38b51d32a28bf991d27e2dccbe8dedbd7d4ce5ffa"
+      },
+      {
+        "case": "omnidoc_ocr/jiaocaineedrop_jiaocai_needrop_en_482.jpg:60",
+        "first_mismatch": 74,
+        "whitespace_only": true,
+        "ar_tokens": 76,
+        "mtp_tokens": 75,
+        "ar_score": 0.07975460122699386,
+        "mtp_score": 0.07407407407407407,
+        "ar_key": "b75d7ff3f913c2d444be5e359a5a2c1e9124338fe32f23a6aa2dbac9f4095076",
+        "mtp_key": "bed60dc31e6610ceb3a7f08957702f2b05cec256cf9824868c5c3b693b3dfbfe"
+      }
+    ],
+    "blocking_mismatches": [
+      {
+        "case": "mmstar/792@row792",
+        "first_mismatch": 3,
+        "whitespace_only": false,
+        "ar_tokens": 128,
+        "mtp_tokens": 128,
+        "ar_score": 0.0,
+        "mtp_score": 0.0,
+        "ar_key": "00e01346bb12ab6d0781eac2323e02ae6d53f9462c2ba0f2f5d777e13980149c",
+        "mtp_key": "0f3a0d2b832e5c0665a353cf813def27d832f7cad48e4bffc3aa40a470019b57"
+      },
+      {
+        "case": "mmstar/1295@row1295",
+        "first_mismatch": 37,
+        "whitespace_only": false,
+        "ar_tokens": 128,
+        "mtp_tokens": 128,
+        "ar_score": 1.0,
+        "mtp_score": 1.0,
+        "ar_key": "a84c7987708e90ba2c4cc1d4af653e904eb8d6e371adeb280ba8b22776c56c69",
+        "mtp_key": "51fc7119c2c057f0a007ea5c5b7a9ecadae6f3ccf709e514ebc170524effc3f1"
+      },
+      {
+        "case": "mmstar/1241@row1241",
+        "first_mismatch": 16,
+        "whitespace_only": false,
+        "ar_tokens": 128,
+        "mtp_tokens": 128,
+        "ar_score": 0.0,
+        "mtp_score": 0.0,
+        "ar_key": "c1d3041a122c5a5f2e4d46df90b0271c7c62fa79eeccdf1b5554d29a0c113be6",
+        "mtp_key": "367a2b15b8f779ce0287799ee0bb918598e0b94a7c4d01ab7f067e429d596e85"
+      },
+      {
+        "case": "mmstar/942@row942",
+        "first_mismatch": 18,
+        "whitespace_only": false,
+        "ar_tokens": 128,
+        "mtp_tokens": 128,
+        "ar_score": 0.0,
+        "mtp_score": 0.0,
+        "ar_key": "7ccd50597f4933cbc2818795b877138dd14cece8e08b8db68354dd9d25aa8fc0",
+        "mtp_key": "848c8e51880eb65131213a3392e3d2e44b046cd47bbfe4dd33734ed37cb14148"
+      },
+      {
+        "case": "mmstar/797@row797",
+        "first_mismatch": 33,
+        "whitespace_only": false,
+        "ar_tokens": 128,
+        "mtp_tokens": 128,
+        "ar_score": 0.0,
+        "mtp_score": 0.0,
+        "ar_key": "1898d7e826d95206f18d192ca31f881b749ba807c6bdd89a351708fdb377b981",
+        "mtp_key": "b7e3f9997ecefd8c7b15585a5268eb44011faaf1160db543c32f5aea0f1f5f43"
+      },
+      {
+        "case": "mmstar/1155@row1155",
+        "first_mismatch": 30,
+        "whitespace_only": false,
+        "ar_tokens": 128,
+        "mtp_tokens": 128,
+        "ar_score": 0.0,
+        "mtp_score": 0.0,
+        "ar_key": "e3e4107faf0b9ab53a466e395fdd7f36719f2536452a6d9da5fb89f129888812",
+        "mtp_key": "61b712c83d755ef4c2b499023a821459105034be7f2da2b20b7987affe026cfd"
+      },
+      {
+        "case": "omnidoc_ocr/page-9bcba6da-bdb0-4403-97cb-8874898ac8ab.png:box-7tj2f543",
+        "first_mismatch": 318,
+        "whitespace_only": false,
+        "ar_tokens": 322,
+        "mtp_tokens": 322,
+        "ar_score": 0.4672897196261682,
+        "mtp_score": 0.4681181959564541,
+        "ar_key": "8ae9a30a0de7e3c6cd8550dc517fb20459e391573b00685e7ca6663b35c51ce8",
+        "mtp_key": "e45ee41fc0d16202e5030e067c4ef8f2041bd421e80e377d40f41ef8cdef1db8"
+      },
+      {
+        "case": "omnidoc_ocr/color_textbook_zhonggaokao_小学_KET听说读写逐项突破_KET听说读写逐项突破之轻松搞定KET口语25分【10 褚连一】_第04讲第四课口语部分Part2详解下_第四课口语部分Part2详解下_page_001.png:10",
+        "first_mismatch": 4,
+        "whitespace_only": false,
+        "ar_tokens": 41,
+        "mtp_tokens": 41,
+        "ar_score": 0.09836065573770492,
+        "mtp_score": 0.12295081967213115,
+        "ar_key": "8af2a0856bd7cc0bb3fd4dad1ab7a2931d6ea2d0a53fd5344aef7ea626f8b70a",
+        "mtp_key": "b3bcff37e109bd5b9f4254f38b51d32a28bf991d27e2dccbe8dedbd7d4ce5ffa"
+      }
+    ],
+    "recorded_divergence": 9,
+    "whitespace_only_mismatches": 1,
+    "exact_token_match": false,
+    "exactness_required": true,
+    "repeat_instability": [],
+    "proposals": 6114,
+    "passed": false
+  },
+  {
+    "policy": "P2",
+    "k": 2,
+    "cases": 160,
+    "missing": [],
+    "mismatches": [
+      {
+        "case": "mmstar/1065@row1065",
+        "first_mismatch": 55,
+        "whitespace_only": false,
+        "ar_tokens": 128,
+        "mtp_tokens": 128,
+        "ar_score": 0.0,
+        "mtp_score": 0.0,
+        "ar_key": "083551592a56ef6028866cfc73f6ce5e10d775a0bd18e4282c4a338b65427527",
+        "mtp_key": "47e3514d6c30f064c22e2f501f65b8cc18e0a9a2d36b0b2a4adfce76e31bd20c"
+      },
+      {
+        "case": "mmstar/1097@row1097",
+        "first_mismatch": 77,
+        "whitespace_only": false,
+        "ar_tokens": 86,
+        "mtp_tokens": 95,
+        "ar_score": 1.0,
+        "mtp_score": 0.0,
+        "ar_key": "7b9ffb053e4dccd870cc9238043f38b487f261c4199440fbfa6ce495de4d2240",
+        "mtp_key": "3499867dd495f260837cb2b1f8709d3e15d9d7b5c74393fcd9055cf0ba226eb3"
+      },
+      {
+        "case": "mmstar/1295@row1295",
+        "first_mismatch": 9,
+        "whitespace_only": false,
+        "ar_tokens": 128,
+        "mtp_tokens": 128,
+        "ar_score": 0.0,
+        "mtp_score": 0.0,
+        "ar_key": "2d0c9cde29a9db6d65d09b16ee12860741ede156d0b88a8b132d492b768628a5",
+        "mtp_key": "dcec2ad325be1f4c4114ac22da90987c925e0c748ddf1fa0aebd76a3efe1f885"
+      },
+      {
+        "case": "mmstar/55@row55",
+        "first_mismatch": 101,
+        "whitespace_only": false,
+        "ar_tokens": 128,
+        "mtp_tokens": 128,
+        "ar_score": 0.0,
+        "mtp_score": 0.0,
+        "ar_key": "2a3c30abebcf04a4211bea861eeaf3f13a1956dd6f0473508e17f00970627638",
+        "mtp_key": "005372959372edf69da7ba626f8852121b8d8a5dc0a31ab2356aef13e0565409"
+      },
+      {
+        "case": "mmstar/942@row942",
+        "first_mismatch": 52,
+        "whitespace_only": false,
+        "ar_tokens": 128,
+        "mtp_tokens": 128,
+        "ar_score": 0.0,
+        "mtp_score": 0.0,
+        "ar_key": "f3bde0ac0699c138cd6ed7ae6f6bec9437b8d348d31835ea67b1bfbdec7163b1",
+        "mtp_key": "8803d9d28d9caa6ff2e252c54292cc7091dfab81da810886543f656cc5ae79db"
+      },
+      {
+        "case": "mmstar/1145@row1145",
+        "first_mismatch": 99,
+        "whitespace_only": false,
+        "ar_tokens": 128,
+        "mtp_tokens": 128,
+        "ar_score": 0.0,
+        "mtp_score": 0.0,
+        "ar_key": "1a4b06edf4e78701942e02ae8300a6f47e487e8c7bd1cacafcf3502215994274",
+        "mtp_key": "033c81dd37918bf0d956efacaa16e3715be3fb5cc0b6d7b2de5895c98d842a11"
+      }
+    ],
+    "blocking_mismatches": [],
+    "recorded_divergence": 6,
+    "whitespace_only_mismatches": 0,
+    "exact_token_match": false,
+    "exactness_required": false,
+    "repeat_instability": [],
+    "proposals": 6102,
+    "passed": true
+  },
+  {
+    "policy": "P3",
+    "k": 2,
+    "cases": 160,
+    "missing": [],
+    "mismatches": [
+      {
+        "case": "textvqa/38996@row4394",
+        "first_mismatch": 0,
+        "whitespace_only": false,
+        "ar_tokens": 4,
+        "mtp_tokens": 3,
+        "ar_score": 0.3,
+        "mtp_score": 0.3,
+        "ar_key": "73e88b1fc494fe5f291abf255979a8666612e0255b43e6e045d3fe3dffd31384",
+        "mtp_key": "e78298a7c3139a3e2815a37a42fcfa3877dea3a37e19a30edae8eb3eaf1f2ed8"
+      },
+      {
+        "case": "chartqa/218@row218",
+        "first_mismatch": 0,
+        "whitespace_only": true,
+        "ar_tokens": 5,
+        "mtp_tokens": 5,
+        "ar_score": 0.0,
+        "mtp_score": 1.0,
+        "ar_key": "b62d8222d86ab339e0a72496dad64807db64fb2990854704b948160e59b068d7",
+        "mtp_key": "4bc405131d0f82f83b9ee3e395ac8759638adda3e0ac3a6edd96177dd07b28ee"
+      },
+      {
+        "case": "mmstar/792@row792",
+        "first_mismatch": 29,
+        "whitespace_only": false,
+        "ar_tokens": 128,
+        "mtp_tokens": 128,
+        "ar_score": 0.0,
+        "mtp_score": 0.0,
+        "ar_key": "9ec7e03c3e00a4c6bb9f52bdb076c0b35b6e5807def2e7750611674a3904056e",
+        "mtp_key": "f4a273158740300e87af4335b0d60b3ce7fc7c11e81e10d1a118b6a258a5caf7"
+      },
+      {
+        "case": "mmstar/1065@row1065",
+        "first_mismatch": 81,
+        "whitespace_only": false,
+        "ar_tokens": 128,
+        "mtp_tokens": 128,
+        "ar_score": 0.0,
+        "mtp_score": 0.0,
+        "ar_key": "9101686d0315e85dc064bc3dba5ceed815d599ce438444b87134a61afdcfa95d",
+        "mtp_key": "34fdd91f637e62c9721943c6524a78f2a41722ddc751bce971eff2749ebb9c13"
+      },
+      {
+        "case": "mmstar/1295@row1295",
+        "first_mismatch": 123,
+        "whitespace_only": false,
+        "ar_tokens": 128,
+        "mtp_tokens": 128,
+        "ar_score": 0.0,
+        "mtp_score": 0.0,
+        "ar_key": "c4353c43892b504b4eab9cf2f614174dca1e3448f44693239cca41a864c44e1b",
+        "mtp_key": "3d7d2df8a1a97617518012a67b7dd242859c9ca6504a32c5a59800369ff305d1"
+      },
+      {
+        "case": "mmstar/1241@row1241",
+        "first_mismatch": 89,
+        "whitespace_only": false,
+        "ar_tokens": 128,
+        "mtp_tokens": 128,
+        "ar_score": 0.0,
+        "mtp_score": 0.0,
+        "ar_key": "021d864b8ab9ace39579ef08ef31909ebbe4c2a728538c2001308750f6c9fa42",
+        "mtp_key": "e85449305f574aa87741e814aa9b1eb3e0014c86cbb058798b2ca65eb9087f58"
+      },
+      {
+        "case": "mmstar/55@row55",
+        "first_mismatch": 115,
+        "whitespace_only": false,
+        "ar_tokens": 128,
+        "mtp_tokens": 128,
+        "ar_score": 0.0,
+        "mtp_score": 0.0,
+        "ar_key": "4283d3704bc28653a724093a251567198b75b89187f06bf3a6e4b37a138a04a3",
+        "mtp_key": "e183920baedd49204665cc1653b86b9a889ecef4546b2789613981f3da4773c6"
+      },
+      {
+        "case": "mmstar/942@row942",
+        "first_mismatch": 0,
+        "whitespace_only": false,
+        "ar_tokens": 128,
+        "mtp_tokens": 128,
+        "ar_score": 0.0,
+        "mtp_score": 0.0,
+        "ar_key": "089b14d381a54a94af4ede4511633fff73028f08374f2e7fd7ed4c36a6d0f5b7",
+        "mtp_key": "7269c296f3750562bcd9ee39c80c7f86c3f77daa58b7aeacfe5de278e25f1b69"
+      },
+      {
+        "case": "mmstar/1205@row1205",
+        "first_mismatch": 101,
+        "whitespace_only": false,
+        "ar_tokens": 128,
+        "mtp_tokens": 128,
+        "ar_score": 0.0,
+        "mtp_score": 0.0,
+        "ar_key": "57864909b3f8df3bc57bdafa544fbc1c48870c9fd7e0988e4a4c31a9f7674407",
+        "mtp_key": "e55b47fea9d69cdcbe932e310edc0567988d196160af10dae3c42fa0cb06a769"
+      },
+      {
+        "case": "mmstar/797@row797",
+        "first_mismatch": 33,
+        "whitespace_only": false,
+        "ar_tokens": 128,
+        "mtp_tokens": 128,
+        "ar_score": 0.0,
+        "mtp_score": 0.0,
+        "ar_key": "c689338a37f29efa47376efe63b2b147d7c65f623e832b8e0a6470434f6ee56b",
+        "mtp_key": "9cf3cc3edf18991f61c6f00c1113b5982ecaa3b433423cb68e820bacacc0701c"
+      },
+      {
+        "case": "mmstar/288@row288",
+        "first_mismatch": 4,
+        "whitespace_only": false,
+        "ar_tokens": 128,
+        "mtp_tokens": 128,
+        "ar_score": 0.0,
+        "mtp_score": 0.0,
+        "ar_key": "1bf090af7f1b5ede722ede8873bfa008fb16247bb4c03df3eddd4b18d3f514ec",
+        "mtp_key": "0c4a58d32d1377b8db73a0ef86a94c30a15834eb22ff932485222b426003ec98"
+      },
+      {
+        "case": "mmstar/1145@row1145",
+        "first_mismatch": 79,
+        "whitespace_only": false,
+        "ar_tokens": 128,
+        "mtp_tokens": 128,
+        "ar_score": 0.0,
+        "mtp_score": 0.0,
+        "ar_key": "704f00492b3b5f61244679e4d3968fa61aa3d656227e750ce38451299c213bff",
+        "mtp_key": "0c1fa94be19175b33486e8df568b27de6ba54f3ecf1bfdcf7acd043fad33d247"
+      },
+      {
+        "case": "omnidoc_ocr/page-9bcba6da-bdb0-4403-97cb-8874898ac8ab.png:box-7tj2f543",
+        "first_mismatch": 0,
+        "whitespace_only": false,
+        "ar_tokens": 224,
+        "mtp_tokens": 322,
+        "ar_score": 0.1475826972010178,
+        "mtp_score": 0.4672897196261682,
+        "ar_key": "e8ed6185744a1ed7838d9722b91762a1a793e9cf2e2cb41ba173dbcc87d3a438",
+        "mtp_key": "f7fce45317a26f3fe08e0ad2389e791584596f357618692104bdcb0b33f10758"
+      },
+      {
+        "case": "omnidoc_ocr/jiaocai_c1-cn-10-q-06-lys.pdf_2.jpg:3",
+        "first_mismatch": 7,
+        "whitespace_only": false,
+        "ar_tokens": 270,
+        "mtp_tokens": 270,
+        "ar_score": 0.08478802992518704,
+        "mtp_score": 0.004987531172069825,
+        "ar_key": "c3d93119f5e2ec4488c3fd3fd0abc155dc66d39d66961937d4eced2a56292e86",
+        "mtp_key": "03f9b0efd63110b5791c86185651b41478705da5b3cf5148c811e04968fef0f7"
+      },
+      {
+        "case": "omnidoc_ocr/notes_f7f010b78016aeebd76e56d9283eb67f_25.jpg:14",
+        "first_mismatch": 285,
+        "whitespace_only": true,
+        "ar_tokens": 335,
+        "mtp_tokens": 336,
+        "ar_score": 0.08680142687277051,
+        "mtp_score": 0.0855106888361045,
+        "ar_key": "1f35b3ce9b9705cdaad0a525fff232d3d9c190d9f297576336b1b11ed8fda7dc",
+        "mtp_key": "51382198635894651d20ec939a2ead95bcd16d0a93c4b01161913cec1b3f1429"
+      },
+      {
+        "case": "omnidoc_ocr/PPT_EnglishtoAmericanTransition_page_003.png:2",
+        "first_mismatch": 6,
+        "whitespace_only": true,
+        "ar_tokens": 70,
+        "mtp_tokens": 66,
+        "ar_score": 0.09274193548387097,
+        "mtp_score": 0.08064516129032258,
+        "ar_key": "f600b41562576c61011f3be7f08f0a81869c330941b6714b38d5c055dd95b044",
+        "mtp_key": "cff895603a783397b278fd227218b299764618aaaf45369afbdd1c1a2dae2b34"
+      }
+    ],
+    "blocking_mismatches": [],
+    "recorded_divergence": 16,
+    "whitespace_only_mismatches": 3,
+    "exact_token_match": false,
+    "exactness_required": false,
+    "repeat_instability": [],
+    "proposals": 6078,
+    "passed": true
+  }
+]
