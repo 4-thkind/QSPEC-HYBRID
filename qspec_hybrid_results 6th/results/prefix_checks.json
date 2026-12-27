@@ -1,0 +1,26 @@
+[
+  {
+    "case": "textvqa/35893@row1291",
+    "identical_tokenized_input_prefix": true,
+    "first_generated_token_identical": false,
+    "caveat": "Continuation is not full teacher-forced replay; only the initial input is controlled."
+  },
+  {
+    "case": "chartqa/2171@row2171",
+    "identical_tokenized_input_prefix": true,
+    "first_generated_token_identical": true,
+    "caveat": "Continuation is not full teacher-forced replay; only the initial input is controlled."
+  },
+  {
+    "case": "mmstar/226@row226",
+    "identical_tokenized_input_prefix": true,
+    "first_generated_token_identical": true,
+    "caveat": "Continuation is not full teacher-forced replay; only the initial input is controlled."
+  },
+  {
+    "case": "omnidoc_ocr/yanbaopptmerge_yanbaoPPT_120.jpg:10",
+    "identical_tokenized_input_prefix": true,
+    "first_generated_token_identical": false,
+    "caveat": "Continuation is not full teacher-forced replay; only the initial input is controlled."
+  }
+]
