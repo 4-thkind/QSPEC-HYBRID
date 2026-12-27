@@ -1,0 +1,11 @@
+{
+  "policies": [
+    "P0",
+    "P2",
+    "P3"
+  ],
+  "quality_screening_budget": 0.01,
+  "not_a_noninferiority_test": true,
+  "criterion": "At most 0.01 absolute mean-score loss on each development-screen task; rank by equal-task geometric mean speedup vs P0 AR",
+  "screen_digest": "82c260908754e90e8ecff34d114eeb2eec8ecd2e384ca249b25b7d946a1794e6"
+}
